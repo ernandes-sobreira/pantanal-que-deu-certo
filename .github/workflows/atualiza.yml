@@ -1,0 +1,39 @@
+name: Atualiza os dados
+
+on:
+  schedule:
+    # Dia 12 de cada mês, 09h17 UTC. O IPCA do mês anterior sai por volta do dia 10.
+    - cron: '17 9 12 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualiza
+  cancel-in-progress: false
+
+jobs:
+  atualiza:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Lê as fontes
+        run: node scripts/atualiza.mjs
+      - name: Refaz a página
+        run: |
+          cd fontes
+          python3 build_packs.py . atlas
+          python3 gen3.py . atlas
+          cp index.html ../index.html
+      - name: Registra a mudança
+        run: |
+          git config user.name "rotina-pantanal"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A index.html dados fontes
+          git diff --cached --quiet || git commit -m "Atualiza os dados em $(date -u +%F)"
+          git push
