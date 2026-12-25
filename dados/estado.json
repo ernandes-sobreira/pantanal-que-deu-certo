@@ -1,0 +1,25 @@
+{
+ "fontes": {
+  "ibge_pesquisas": {
+   "ok": true,
+   "lido_em": "2026-12-25",
+   "series": 752
+  },
+  "ibge_agregados": {
+   "ok": true,
+   "lido_em": "2026-12-25",
+   "series": 469
+  },
+  "ipca": {
+   "ok": true,
+   "lido_em": "2026-12-25",
+   "series": 16
+  },
+  "pronaf": {
+   "ok": true,
+   "lido_em": "2026-12-25",
+   "series": 94
+  }
+ },
+ "conferido_em": "2026-12-25"
+}
