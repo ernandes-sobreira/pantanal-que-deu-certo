@@ -1,2 +1,6 @@
-MT ERRO fetch failed
-MS ERRO fetch failed
+rede https://tabnet.datasus.gov.br/cgi/deftohtm.exe?sinasc/cnv/nv -> 200 37732 bytes em 1261 ms
+rede http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sinasc/cnv/nvm -> 200 37732 bytes em 857 ms
+rede https://datasus.saude.gov.br/ -> 200 89429 bytes em 880 ms
+rede https://terrabrasilis.dpi.inpe.br/app/prodes/dashboard/defor -> ERRO fetch failed | UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: terrabrasilis.dpi.inpe.br:443, timeout: 10000ms) em 10115 ms
+MT ERRO fetch failed | causa: UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: tabnet.datasus.gov.br:443, timeout: 10000ms)
+MS ERRO fetch failed | causa: UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: tabnet.datasus.gov.br:443, timeout: 10000ms)
