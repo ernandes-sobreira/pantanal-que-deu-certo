@@ -1,6 +1,6 @@
 // Sonda temporária: testa a leitura do SINASC no TabNet e compara com a cópia salva. Grava dados/sonda.txt.
 import fs from 'node:fs';
-import { sinascEstado, origem } from './sinasc.mjs';
+import { sinascEstado, origem, passos } from './sinasc.mjs';
 const out = []; const diz = s => { out.push(s); console.log(s); };
 const anos = []; for (let y = 2011; y <= 2025; y++) anos.push(y);
 const salvo = {};
@@ -27,5 +27,6 @@ for (const uf of ['MT', 'MS']) {
     }
     diz(uf + ' comparação com a cópia salva: iguais ' + ig + ', diferentes ' + dif + (dif ? ', maior diferença ' + mx.toFixed(2) + ' (' + pior + ')' : ''));
   } catch (e) { diz(uf + ' ERRO ' + String(e.message || e).slice(0, 900)); }
+  for (const p of passos.splice(0)) diz('   ' + p);
 }
 fs.writeFileSync('dados/sonda.txt', out.join('\n') + '\n');
