@@ -7,14 +7,14 @@ const BASE = 'https://tabnet.datasus.gov.br/cgi/';
 const latin1 = buf => new TextDecoder('latin1').decode(buf);
 const enc = s => [...String(s)].map(c => /[A-Za-z0-9_.\-*]/.test(c) ? c : c === ' ' ? '+' : '%' + (c.charCodeAt(0) < 256 ? c.charCodeAt(0) : 63).toString(16).toUpperCase().padStart(2, '0')).join('');
 const limpa = s => s.replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
-async function pede(url, opt = {}, vezes = 4) {
+async function pede(url, opt = {}, vezes = 2) {
   let erro;
   for (let i = 0; i < vezes; i++) {
     try {
       const r = await fetch(url, { ...opt, headers: { ...UA, ...(opt.headers || {}) }, signal: AbortSignal.timeout(120000) });
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return latin1(await r.arrayBuffer());
-    } catch (e) { erro = e; await new Promise(r => setTimeout(r, 5000 * (i + 1))); }
+    } catch (e) { erro = new Error(String(e.message || e) + (e.cause ? ' | causa: ' + (e.cause.code || '') + ' ' + String(e.cause.message || e.cause).slice(0, 160) : '')); await new Promise(r => setTimeout(r, 3000 * (i + 1))); }
   }
   throw erro;
 }

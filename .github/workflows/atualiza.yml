@@ -10,7 +10,10 @@ on:
   push:
     branches: [main]
     paths:
-      - 'scripts/**'
+      - 'scripts/atualiza.mjs'
+      - 'scripts/lib.mjs'
+      - 'scripts/tendencias.py'
+      - 'scripts/testes.py'
       - '.github/workflows/atualiza.yml'
 
 permissions:
