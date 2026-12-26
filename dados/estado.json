@@ -2,24 +2,24 @@
  "fontes": {
   "ibge_pesquisas": {
    "ok": true,
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "series": 752
   },
   "ibge_agregados": {
    "ok": true,
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "series": 469
   },
   "ipca": {
    "ok": true,
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "series": 16
   },
   "pronaf": {
    "ok": true,
-   "lido_em": "2026-12-25",
+   "lido_em": "2026-12-26",
    "series": 94
   }
  },
- "conferido_em": "2026-12-25"
+ "conferido_em": "2026-12-26"
 }

@@ -1,4 +1,4 @@
-Rotina de 2026-12-25
+Rotina de 2026-12-26
 certo  ibge_pesquisas: 752 séries
 certo  ibge_agregados: 469 séries
 certo  ipca: 16 séries
