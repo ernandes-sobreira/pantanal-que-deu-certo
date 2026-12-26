@@ -27,6 +27,6 @@ for (const uf of ['MT', 'MS']) {
     }
     diz(uf + ' comparação com a cópia salva: iguais ' + ig + ', diferentes ' + dif + (dif ? ', maior diferença ' + mx.toFixed(2) + ' (' + pior + ')' : ''));
   } catch (e) { diz(uf + ' ERRO ' + String(e.message || e).slice(0, 900)); }
-  for (const p of passos.splice(0)) diz('   ' + p);
+  { const P = passos.splice(0); diz('   tentativas ' + P.length + ', certas ' + P.filter(p => / certo /.test(p)).length + ' | ' + P.filter(p => / certo /.test(p)).map(p => p.slice(0, 60)).join(' ; ')); }
 }
 fs.writeFileSync('dados/sonda.txt', out.join('\n') + '\n');

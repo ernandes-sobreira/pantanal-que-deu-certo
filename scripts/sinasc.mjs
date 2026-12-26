@@ -3,7 +3,7 @@
 // O formulário é lido da própria página, para os nomes dos campos não ficarem fixos aqui.
 const UA = { 'user-agent': 'Mozilla/5.0 (compatible; pantanal-que-deu-certo; rotina de dados abertos)' };
 const DEF = { MT: 'sinasc/cnv/nvmt.def', MS: 'sinasc/cnv/nvms.def' };
-// O TabNet nem sempre aceita conexão segura a partir do GitHub. A rotina tenta https e, se não conectar, usa http.
+// O TabNet recusa boa parte das conexões que partem do GitHub. A rotina insiste, alternando https e http.
 // Os dados são públicos, e a leitura é conferida contra a cópia anterior e pelos testes.
 const BASES = ['https://tabnet.datasus.gov.br/cgi/', 'http://tabnet.datasus.gov.br/cgi/'];
 export let origem = null;
@@ -11,10 +11,10 @@ const latin1 = buf => new TextDecoder('latin1').decode(buf);
 const enc = s => [...String(s)].map(c => /[A-Za-z0-9_.\-*]/.test(c) ? c : c === ' ' ? '+' : '%' + (c.charCodeAt(0) < 256 ? c.charCodeAt(0) : 63).toString(16).toUpperCase().padStart(2, '0')).join('');
 const limpa = s => s.replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
 export const passos = [];
-async function pede(caminho, opt = {}, vezes = 3) {
+async function pede(caminho, opt = {}, vezes = 14) {
   let erro;
   for (let i = 0; i < vezes; i++) {
-    for (const base of (origem ? [origem] : BASES)) {
+    for (const base of (origem === BASES[1] ? [BASES[1], BASES[0]] : BASES)) {
       const rot = (opt.method || 'GET') + ' ' + base.split(':')[0] + ' ' + caminho.split('?')[0], t0 = Date.now();
       try {
         const h = { ...UA, ...(opt.headers || {}) }; if (opt.method === 'POST') h.referer = base + 'deftohtm.exe?' + caminho.split('?')[1];
@@ -24,7 +24,7 @@ async function pede(caminho, opt = {}, vezes = 3) {
         const t = latin1(await r.arrayBuffer()); origem = base; passos.push(rot + ' certo ' + t.length + ' em ' + (Date.now() - t0) + ' ms'); return t;
       } catch (e) { erro = new Error(String(e.message || e) + (e.cause ? ' | causa: ' + (e.cause.code || '') + ' ' + String(e.cause.message || e.cause).slice(0, 120) : '')); passos.push(rot + ' falhou em ' + (Date.now() - t0) + ' ms: ' + erro.message.slice(0, 150)); }
     }
-    await new Promise(r => setTimeout(r, 4000 * (i + 1)));
+    await new Promise(r => setTimeout(r, 1500));
   }
   throw erro;
 }
