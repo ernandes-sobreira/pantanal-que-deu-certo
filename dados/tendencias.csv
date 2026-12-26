@@ -2067,382 +2067,382 @@
 5108352;"Vale de São Domingos";MT;adol;"Mães adolescentes";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
 5108402;"Várzea Grande";MT;adol;"Mães adolescentes";2013;2025;5;19,74;13,13;sim;sim;sim;;;;;;;sem teste;"melhora descritiva";"";só as que passaram
 5108857;"Nova Marilândia";MT;adol;"Mães adolescentes";2013;2025;5;25,74;16,36;sim;sim;sim;;;;;;;sem teste;"melhora descritiva";"";só as que passaram
-5000252;"Alcinópolis";MS;queim;"Área queimada";2016;2025;10;49;1236;sim;;;7;0,592;1;5,5;-11,33;156,4;não;"melhora descritiva";"";só as que passaram
-5000708;"Anastácio";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5000906;"Antônio João";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5001102;"Aquidauana";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5001508;"Bandeirantes";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5002100;"Bela Vista";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5002159;"Bodoquena";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5002209;"Bonito";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5002605;"Camapuã";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5002704;"Campo Grande";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5002803;"Caracol";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5003108;"Corguinho";MS;queim;"Área queimada";2016;2025;10;34;54;sim;;;-11;0,371;1;-2,5;-7,5;5,167;não;"melhora descritiva";"";só as que passaram
-5003207;"Corumbá";MS;queim;"Área queimada";2016;2025;10;598611;75332;sim;;;-3;0,858;1;-2,668e+04;-1,788e+05;8,924e+04;não;"melhora descritiva";"";só as que passaram
-5003256;"Costa Rica";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5003306;"Coxim";MS;queim;"Área queimada";2016;2025;10;693;67;sim;;;-13;0,283;1;-69,56;-296,7;152,8;não;"melhora descritiva";"";só as que passaram
-5003488;"Dois Irmãos do Buriti";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5003900;"Figueirão";MS;queim;"Área queimada";2016;2025;10;3;66;sim;;;11;0,371;1;7;-46,86;100,6;não;"melhora descritiva";"";só as que passaram
-5004106;"Guia Lopes da Laguna";MS;queim;"Área queimada";2016;2025;10;1595;2260;sim;;;-1;1;1;-9,5;-158,2;173;não;"melhora descritiva";"";só as que passaram
-5004908;"Jaraguari";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5005004;"Jardim";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5005202;"Ladário";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5005400;"Maracaju";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5005608;"Miranda";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5005806;"Nioaque";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5006408;"Pedro Gomes";MS;queim;"Área queimada";2016;2025;10;11;141;sim;;;-5;0,721;1;-4,667;-47;24,75;não;"melhora descritiva";"";só as que passaram
-5006606;"Ponta Porã";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5006903;"Porto Murtinho";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5007109;"Ribas do Rio Pardo";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5007307;"Rio Negro";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5007406;"Rio Verde de Mato Grosso";MS;queim;"Área queimada";2016;2025;10;10521;233;sim;;;-29;0,0123;1;-1122;-1725;-517;não;"melhora descritiva";"";só as que passaram
-5007505;"Rochedo";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5007695;"São Gabriel do Oeste";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5007901;"Sidrolândia";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5007935;"Sonora";MS;queim;"Área queimada";2016;2025;10;1334;1098;sim;;;1;1;1;24,75;-249;252,2;não;"melhora descritiva";"";só as que passaram
-5008008;"Terenos";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5100102;"Acorizal";MT;queim;"Área queimada";2016;2025;10;578;570;sim;;;-1;1;1;-0,8889;-412;268,3;não;"melhora descritiva";"";só as que passaram
-5100300;"Alto Araguaia";MT;queim;"Área queimada";2016;2025;10;15299;1186;sim;;;-15;0,21;1;-1200;-2146;490,6;não;"melhora descritiva";"";só as que passaram
-5100409;"Alto Garças";MT;queim;"Área queimada";2016;2025;10;3371;488;sim;;;-11;0,371;1;-222,7;-711,5;381;não;"melhora descritiva";"";só as que passaram
-5100508;"Alto Paraguai";MT;queim;"Área queimada";2016;2025;10;1422;1125;sim;;;-17;0,152;1;-67,67;-1029;4266;não;"melhora descritiva";"";só as que passaram
-5100607;"Alto Taquari";MT;queim;"Área queimada";2016;2025;10;2350;1910;sim;;;3;0,858;1;54;-777;1313;não;"melhora descritiva";"";só as que passaram
-5101258;"Araputanga";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5101308;"Arenápolis";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5101605;"Barão de Melgaço";MT;queim;"Área queimada";2016;2025;10;18501;1290;sim;;;-1;1;1;-1405;-1,089e+04;1,98e+04;não;"melhora descritiva";"";só as que passaram
-5101704;"Barra do Bugres";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5102504;"Cáceres";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5102637;"Campo Novo do Parecis";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5102678;"Campo Verde";MT;queim;"Área queimada";2016;2025;10;4262;3174;sim;;;-13;0,283;1;-249;-781;305,7;não;"melhora descritiva";"";só as que passaram
-5103007;"Chapada dos Guimarães";MT;queim;"Área queimada";2016;2025;10;6640;5026;sim;;;-3;0,858;1;-237,7;-4918;6966;não;"melhora descritiva";"";só as que passaram
-5103403;"Cuiabá";MT;queim;"Área queimada";2016;2025;10;4686;3291;sim;;;-1;1;1;-83,43;-4946;7044;não;"melhora descritiva";"";só as que passaram
-5103437;"Curvelândia";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5103452;"Denise";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5103502;"Diamantino";MT;queim;"Área queimada";2016;2025;10;3516;3783;sim;;;5;0,721;1;78,29;-910,2;2242;não;"melhora descritiva";"";só as que passaram
-5103601;"Dom Aquino";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5103809;"Figueirópolis D'Oeste";MT;queim;"Área queimada";2016;2025;10;27;444;sim;;;1;1;1;4,25;-24,2;62,71;não;"melhora descritiva";"";só as que passaram
-5103957;"Glória D'Oeste";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5104203;"Guiratinga";MT;queim;"Área queimada";2016;2025;10;8764;932;sim;;;-21;0,0736;1;-656,3;-3504;65,67;não;"melhora descritiva";"";só as que passaram
-5104500;"Indiavaí";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5104609;"Itiquira";MT;queim;"Área queimada";2016;2025;10;4436;2542;sim;;;-9;0,474;1;-227,7;-2188;996,8;não;"melhora descritiva";"";só as que passaram
-5104807;"Jaciara";MT;queim;"Área queimada";2016;2025;10;4694;664;sim;;;-15;0,21;1;-418,8;-1113;558;não;"melhora descritiva";"";só as que passaram
-5104906;"Jangada";MT;queim;"Área queimada";2016;2025;10;1534;251;sim;;;-21;0,0736;1;-195,7;-1118;3,75;não;"melhora descritiva";"";só as que passaram
-5105002;"Jauru";MT;queim;"Área queimada";2016;2025;10;343;352;sim;;;1;1;1;1;-126,2;452;não;"melhora descritiva";"";só as que passaram
-5105200;"Juscimeira";MT;queim;"Área queimada";2016;2025;10;2477;699;sim;;;-9;0,474;1;-54;-701;373,9;não;"melhora descritiva";"";só as que passaram
-5105234;"Lambari D'Oeste";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5105507;"Vila Bela da Santíssima Trindade";MT;queim;"Área queimada";2016;2025;10;32496;20267;sim;;;-3;0,858;1;-346,9;-5935;6776;não;"melhora descritiva";"";só as que passaram
-5105622;"Mirassol d'Oeste";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5105903;"Nobres";MT;queim;"Área queimada";2016;2025;10;15381;1125;sim;;;-11;0,371;1;-626;-3118;1777;não;"melhora descritiva";"";só as que passaram
-5106000;"Nortelândia";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5106109;"Nossa Senhora do Livramento";MT;queim;"Área queimada";2016;2025;10;9274;2233;sim;;;-7;0,592;1;-782,3;-2757;2739;não;"melhora descritiva";"";só as que passaram
-5106208;"Nova Brasilândia";MT;queim;"Área queimada";2016;2025;10;7486;11656;sim;;;-3;0,858;1;-102;-1414;2260;não;"melhora descritiva";"";só as que passaram
-5106232;"Nova Olímpia";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5106372;"Pedra Preta";MT;queim;"Área queimada";2016;2025;10;6973;36;sim;;;-11;0,371;1;-372,1;-1105;1994;não;"melhora descritiva";"";só as que passaram
-5106455;"Planalto da Serra";MT;queim;"Área queimada";2016;2025;10;2700;7380;sim;;;3;0,858;1;84;-1277;1130;não;"melhora descritiva";"";só as que passaram
-5106505;"Poconé";MT;queim;"Área queimada";2016;2025;10;6654;9756;sim;;;15;0,21;1;1,666e+04;-7788;3,694e+04;não;"melhora descritiva";"";só as que passaram
-5106752;"Pontes e Lacerda";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5106828;"Porto Esperidião";MT;queim;"Área queimada";2016;2025;10;1571;3596;sim;;;1;1;1;168;-3833;2070;não;"melhora descritiva";"";só as que passaram
-5106851;"Porto Estrela";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5107008;"Poxoréu";MT;queim;"Área queimada";2016;2025;10;24632;10877;sim;;;-1;1;1;-302,5;-6484;5531;não;"melhora descritiva";"";só as que passaram
-5107040;"Primavera do Leste";MT;queim;"Área queimada";2016;2025;10;3785;1173;sim;;;-15;0,21;1;-368,6;-1638;291,5;não;"melhora descritiva";"";só as que passaram
-5107107;"São José dos Quatro Marcos";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5107156;"Reserva do Cabaçal";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5107206;"Rio Branco";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5107263;"Santo Afonso";MT;queim;"Área queimada";2016;2025;10;425;434;sim;;;-13;0,283;1;-7;-51;19;não;"melhora descritiva";"";só as que passaram
-5107297;"São José do Povo";MT;queim;"Área queimada";2016;2025;10;776;0;sim;;;-30;0,00921;1;-6;-98,83;-0,8571;não;"melhora descritiva";"";só as que passaram
-5107404;"São Pedro da Cipa";MT;queim;"Área queimada";2016;2025;10;326;109;sim;;;-13;0,283;1;-11,25;-43,5;18,75;não;"melhora descritiva";"";só as que passaram
-5107602;"Rondonópolis";MT;queim;"Área queimada";2016;2025;10;1193;761;sim;;;1;1;1;9;-427,2;1138;não;"melhora descritiva";"";só as que passaram
-5107701;"Rosário Oeste";MT;queim;"Área queimada";2016;2025;10;21388;15869;sim;;;-3;0,858;1;-613,2;-1,26e+04;1,487e+04;não;"melhora descritiva";"";só as que passaram
-5107750;"Salto do Céu";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5107768;"Santa Rita do Trivelato";MT;queim;"Área queimada";2016;2025;10;1686;1650;sim;;;5;0,721;1;71,75;-423;344,3;não;"melhora descritiva";"";só as que passaram
-5107800;"Santo Antônio de Leverger";MT;queim;"Área queimada";2016;2025;10;9907;9687;sim;;;-1;1;1;-24,44;-3956;5172;não;"melhora descritiva";"";só as que passaram
-5107958;"Tangará da Serra";MT;queim;"Área queimada";2016;2025;10;183089;85936;sim;;;-9;0,474;1;-2888;-1,777e+04;2,367e+04;não;"melhora descritiva";"";só as que passaram
-5108105;"Tesouro";MT;queim;"Área queimada";2016;2025;10;15306;8488;sim;;;-5;0,721;1;-339,8;-2108;1075;não;"melhora descritiva";"";só as que passaram
-5108352;"Vale de São Domingos";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5108402;"Várzea Grande";MT;queim;"Área queimada";2016;2025;10;1346;472;sim;;;-11;0,371;1;-97,11;-475,6;350,3;não;"melhora descritiva";"";só as que passaram
-5108857;"Nova Marilândia";MT;queim;"Área queimada";2016;2025;10;664;401;sim;;;3;0,858;1;13,5;-119,5;85,5;não;"melhora descritiva";"";só as que passaram
-5000252;"Alcinópolis";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5000708;"Anastácio";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5000906;"Antônio João";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5001102;"Aquidauana";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5001508;"Bandeirantes";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5002100;"Bela Vista";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5002159;"Bodoquena";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5002209;"Bonito";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5002605;"Camapuã";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5002704;"Campo Grande";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5002803;"Caracol";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5003108;"Corguinho";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5003207;"Corumbá";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5003256;"Costa Rica";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5003306;"Coxim";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5003488;"Dois Irmãos do Buriti";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5003900;"Figueirão";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5004106;"Guia Lopes da Laguna";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5004908;"Jaraguari";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5005004;"Jardim";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5005202;"Ladário";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5005400;"Maracaju";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5005608;"Miranda";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5005806;"Nioaque";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5006408;"Pedro Gomes";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;8,4;6,1;sim;;;-2;0,928;1;-0,01667;-0,3;0,65;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5006606;"Ponta Porã";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5006903;"Porto Murtinho";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5007109;"Ribas do Rio Pardo";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5007307;"Rio Negro";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5007406;"Rio Verde de Mato Grosso";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5007505;"Rochedo";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5007695;"São Gabriel do Oeste";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5007901;"Sidrolândia";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5007935;"Sonora";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;9,2;6,1;sim;;;-7;0,589;1;-0,1333;-0,4625;0,6;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5008008;"Terenos";MS;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5100102;"Acorizal";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5100300;"Alto Araguaia";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;8,4;5,6;sim;;;-13;0,274;1;-0,15;-0,4;0,3;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5100409;"Alto Garças";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;8,8;5,9;sim;;;-10;0,419;1;-0,2286;-0,4667;0,4375;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5100508;"Alto Paraguai";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12;7,9;sim;;;-3;0,858;1;-0,06;-0,95;2,275;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5100607;"Alto Taquari";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;8,9;5,6;sim;;;-3;0,858;1;-0,15;-0,8;0,8333;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5101258;"Araputanga";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5101308;"Arenápolis";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,2;7,7;sim;;;-1;1;1;-0,04;-1;1,988;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5101605;"Barão de Melgaço";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,8;6,9;sim;;;-3;0,858;1;-0,3333;-1,8;4,5;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5101704;"Barra do Bugres";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5102504;"Cáceres";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5102637;"Campo Novo do Parecis";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5102678;"Campo Verde";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5103007;"Chapada dos Guimarães";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5103403;"Cuiabá";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5103437;"Curvelândia";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5103452;"Denise";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12;7,7;sim;;;-3;0,858;1;-0,04;-1,05;2,3;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5103502;"Diamantino";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5103601;"Dom Aquino";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5103809;"Figueirópolis D'Oeste";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5103957;"Glória D'Oeste";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5104203;"Guiratinga";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;9,7;6,4;sim;;;-10;0,419;1;-0,3;-0,45;0,3286;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5104500;"Indiavaí";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5104609;"Itiquira";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;9,6;6,1;sim;;;-8;0,53;1;-0,125;-0,8;0,6;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5104807;"Jaciara";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,2;7,4;sim;;;-3;0,858;1;-0,05714;-1,017;1,975;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5104906;"Jangada";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5105002;"Jauru";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5105200;"Juscimeira";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;10,8;7,4;sim;;;-4;0,788;1;-0,04286;-0,8667;1,171;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5105234;"Lambari D'Oeste";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5105507;"Vila Bela da Santíssima Trindade";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5105622;"Mirassol d'Oeste";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5105903;"Nobres";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5106000;"Nortelândia";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,3;7,7;sim;;;-1;1;1;-0,02;-1;1,837;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5106109;"Nossa Senhora do Livramento";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,9;8,6;sim;;;1;1;1;0,18;-1,3;3,125;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5106208;"Nova Brasilândia";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;10,3;7,2;sim;;;-2;0,928;1;-0,02857;-0,9833;0,9857;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5106232;"Nova Olímpia";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5106372;"Pedra Preta";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;9,5;6,6;sim;;;-9;0,474;1;-0,175;-0,5375;0,525;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5106455;"Planalto da Serra";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;10,8;7,5;sim;;;-7;0,592;1;-0,2714;-0,7;0,7;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5106505;"Poconé";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,9;7;sim;;;7;0,592;1;1,233;-1,433;5,414;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5106752;"Pontes e Lacerda";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5106828;"Porto Esperidião";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5106851;"Porto Estrela";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5107008;"Poxoréu";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;10;6,6;sim;;;-11;0,371;1;-0,1667;-0,55;0,7286;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5107040;"Primavera do Leste";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;10,1;6,7;sim;;;-7;0,589;1;-0,06667;-0,5667;0,7;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5107107;"São José dos Quatro Marcos";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5107156;"Reserva do Cabaçal";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5107206;"Rio Branco";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5107263;"Santo Afonso";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5107297;"São José do Povo";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;9,9;7,1;sim;;;-9;0,474;1;-0,16;-0,5;0,5;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5107404;"São Pedro da Cipa";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;10,1;7,2;sim;;;-3;0,858;1;-0,08333;-0,8;0,8714;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5107602;"Rondonópolis";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;10,3;7,3;sim;;;-8;0,526;1;-0,075;-0,6667;0,9;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5107701;"Rosário Oeste";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,8;7,7;sim;;;-3;0,858;1;-0,1857;-1,283;1,925;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5107750;"Salto do Céu";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5107768;"Santa Rita do Trivelato";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;13,3;7,6;sim;;;-7;0,592;1;-0,35;-1,25;1,05;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5107800;"Santo Antônio de Leverger";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,7;7,3;sim;;;-5;0,721;1;-0,2;-1,133;1,775;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5107958;"Tangará da Serra";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5108105;"Tesouro";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,2;6,5;sim;;;-10;0,419;1;-0,3;-0,625;0,45;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5108352;"Vale de São Domingos";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5108402;"Várzea Grande";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5108857;"Nova Marilândia";MT;pm;"Poeira fina e fumaça no ar";;;0;;;;;;;;;;;;;"sem série no repositório";"Estimativa de modelo global. O resultado depende do ano de 2025.";só as que passaram
-5000252;"Alcinópolis";MS;asup;"Superfície de água";2016;2025;10;610;677;sim;;;15;0,21;1;9,25;-7;15,25;não;"comparabilidade comprometida";"";só as que passaram
-5000708;"Anastácio";MS;asup;"Superfície de água";2016;2025;10;528;511;sim;;;1;1;1;1,25;-16,25;12,67;não;"melhora descritiva";"";só as que passaram
-5000906;"Antônio João";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5001102;"Aquidauana";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5001508;"Bandeirantes";MS;asup;"Superfície de água";2016;2025;10;174;189;sim;;;15;0,21;1;1,75;-3,333;4,8;não;"comparabilidade comprometida";"";só as que passaram
-5002100;"Bela Vista";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5002159;"Bodoquena";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5002209;"Bonito";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5002605;"Camapuã";MS;asup;"Superfície de água";2016;2025;10;1022;1279;sim;;;9;0,474;1;33,14;-26,25;62,2;não;"comparabilidade comprometida";"";só as que passaram
-5002704;"Campo Grande";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5002803;"Caracol";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5003108;"Corguinho";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5003207;"Corumbá";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5003256;"Costa Rica";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5003306;"Coxim";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5003488;"Dois Irmãos do Buriti";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5003900;"Figueirão";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5004106;"Guia Lopes da Laguna";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5004908;"Jaraguari";MS;asup;"Superfície de água";2016;2025;10;157;164;sim;;;10;0,419;1;1,429;-4,333;4;não;"comparabilidade comprometida";"";só as que passaram
-5005004;"Jardim";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5005202;"Ladário";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5005400;"Maracaju";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5005608;"Miranda";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5005806;"Nioaque";MS;asup;"Superfície de água";2016;2025;10;576;676;sim;;;19;0,107;1;15,4;-2,75;29,25;não;"comparabilidade comprometida";"";só as que passaram
-5006408;"Pedro Gomes";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5006606;"Ponta Porã";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5006903;"Porto Murtinho";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5007109;"Ribas do Rio Pardo";MS;asup;"Superfície de água";2016;2025;10;4753;5086;sim;;;17;0,152;1;46,12;-20,6;80,67;não;"comparabilidade comprometida";"";só as que passaram
-5007307;"Rio Negro";MS;asup;"Superfície de água";2016;2025;10;47;70;sim;;;9;0,474;1;3,125;-2,75;6,8;não;"comparabilidade comprometida";"";só as que passaram
-5007406;"Rio Verde de Mato Grosso";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5007505;"Rochedo";MS;asup;"Superfície de água";2016;2025;10;162;181;sim;;;5;0,721;1;2;-5;6,2;não;"melhora descritiva";"";só as que passaram
-5007695;"São Gabriel do Oeste";MS;asup;"Superfície de água";2016;2025;10;615;671;sim;;;19;0,107;1;6,222;-5;12,75;não;"comparabilidade comprometida";"";só as que passaram
-5007901;"Sidrolândia";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5007935;"Sonora";MS;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5008008;"Terenos";MS;asup;"Superfície de água";2016;2025;10;539;540;sim;;;3;0,858;1;0,875;-9,667;11;não;"melhora descritiva";"";só as que passaram
-5100102;"Acorizal";MT;asup;"Superfície de água";2016;2025;10;403;459;sim;;;15;0,21;1;7,375;-1,667;12;não;"comparabilidade comprometida";"";só as que passaram
-5100300;"Alto Araguaia";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5100409;"Alto Garças";MT;asup;"Superfície de água";2016;2025;10;69;87;sim;;;15;0,21;1;3,143;-1,5;5;não;"comparabilidade comprometida";"";só as que passaram
-5100508;"Alto Paraguai";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5100607;"Alto Taquari";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5101258;"Araputanga";MT;asup;"Superfície de água";2016;2025;10;125;147;sim;;;18;0,127;1;2,25;-1,333;5,75;não;"melhora descritiva";"";só as que passaram
-5101308;"Arenápolis";MT;asup;"Superfície de água";2016;2025;10;83;95;sim;;;6;0,653;1;1,333;-4;4,4;não;"melhora descritiva";"";só as que passaram
-5101605;"Barão de Melgaço";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5101704;"Barra do Bugres";MT;asup;"Superfície de água";2016;2025;10;2577;2760;sim;;;8;0,53;1;20,33;-27,5;47,6;não;"melhora descritiva";"";só as que passaram
-5102504;"Cáceres";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5102637;"Campo Novo do Parecis";MT;asup;"Superfície de água";2016;2025;10;394;554;sim;;;36;0,00167;1;19,83;8;26;não;"comparabilidade comprometida";"";só as que passaram
-5102678;"Campo Verde";MT;asup;"Superfície de água";2016;2025;10;356;351;sim;;;1;1;1;0,1667;-8;5,4;não;"melhora descritiva";"";só as que passaram
-5103007;"Chapada dos Guimarães";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5103403;"Cuiabá";MT;asup;"Superfície de água";2016;2025;10;1658;1695;sim;;;11;0,371;1;4,25;-30,75;20;não;"melhora descritiva";"";só as que passaram
-5103437;"Curvelândia";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5103452;"Denise";MT;asup;"Superfície de água";2016;2025;10;285;301;sim;;;2;0,928;1;0,3333;-4;6,286;não;"melhora descritiva";"";só as que passaram
-5103502;"Diamantino";MT;asup;"Superfície de água";2016;2025;10;419;456;sim;;;5;0,721;1;4,286;-13;16;não;"melhora descritiva";"";só as que passaram
-5103601;"Dom Aquino";MT;asup;"Superfície de água";2016;2025;10;161;189;sim;;;13;0,283;1;4,2;-3;9,25;não;"comparabilidade comprometida";"";só as que passaram
-5103809;"Figueirópolis D'Oeste";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5103957;"Glória D'Oeste";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5104203;"Guiratinga";MT;asup;"Superfície de água";2016;2025;10;580;721;sim;;;9;0,474;1;18,75;-19,75;44,4;não;"comparabilidade comprometida";"";só as que passaram
-5104500;"Indiavaí";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5104609;"Itiquira";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5104807;"Jaciara";MT;asup;"Superfície de água";2016;2025;10;338;344;sim;;;12;0,323;1;2;-10;5,6;não;"comparabilidade comprometida";"";só as que passaram
-5104906;"Jangada";MT;asup;"Superfície de água";2016;2025;10;290;349;sim;;;20;0,088;1;6;-0,75;9,4;não;"comparabilidade comprometida";"";só as que passaram
-5105002;"Jauru";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5105200;"Juscimeira";MT;asup;"Superfície de água";2016;2025;10;1250;1300;sim;;;21;0,0736;1;9,625;-3;12;não;"comparabilidade comprometida";"";só as que passaram
-5105234;"Lambari D'Oeste";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5105507;"Vila Bela da Santíssima Trindade";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5105622;"Mirassol d'Oeste";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5105903;"Nobres";MT;asup;"Superfície de água";2016;2025;10;709;802;sim;;;13;0,283;1;13,62;-22,5;33;não;"comparabilidade comprometida";"";só as que passaram
-5106000;"Nortelândia";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5106109;"Nossa Senhora do Livramento";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5106208;"Nova Brasilândia";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5106232;"Nova Olímpia";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5106372;"Pedra Preta";MT;asup;"Superfície de água";2016;2025;10;468;521;sim;;;11;0,371;1;10;-12,5;19,8;não;"comparabilidade comprometida";"";só as que passaram
-5106455;"Planalto da Serra";MT;asup;"Superfície de água";2016;2025;10;235;259;sim;;;11;0,371;1;3,375;-4;9;não;"melhora descritiva";"";só as que passaram
-5106505;"Poconé";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5106752;"Pontes e Lacerda";MT;asup;"Superfície de água";2016;2025;10;538;584;sim;;;3;0,858;1;3,4;-34,4;36,67;não;"melhora descritiva";"";só as que passaram
-5106828;"Porto Esperidião";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5106851;"Porto Estrela";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5107008;"Poxoréu";MT;asup;"Superfície de água";2016;2025;10;1477;1561;sim;;;5;0,721;1;11,25;-24,5;33,6;não;"comparabilidade comprometida";"";só as que passaram
-5107040;"Primavera do Leste";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5107107;"São José dos Quatro Marcos";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5107156;"Reserva do Cabaçal";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5107206;"Rio Branco";MT;asup;"Superfície de água";2016;2025;10;44;78;sim;;;16;0,178;1;2,333;-1;6,5;não;"comparabilidade comprometida";"";só as que passaram
-5107263;"Santo Afonso";MT;asup;"Superfície de água";2016;2025;10;80;109;sim;;;20;0,088;1;2,833;-1;5;não;"comparabilidade comprometida";"";só as que passaram
-5107297;"São José do Povo";MT;asup;"Superfície de água";2016;2025;10;258;295;sim;;;16;0,178;1;5;-2;8,4;não;"comparabilidade comprometida";"";só as que passaram
-5107404;"São Pedro da Cipa";MT;asup;"Superfície de água";2016;2025;10;86;84;sim;;;4;0,788;1;0,6667;-4;2,6;não;"melhora descritiva";"";só as que passaram
-5107602;"Rondonópolis";MT;asup;"Superfície de água";2016;2025;10;1858;1958;sim;;;19;0,107;1;16,57;-9,5;28;não;"comparabilidade comprometida";"";só as que passaram
-5107701;"Rosário Oeste";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5107750;"Salto do Céu";MT;asup;"Superfície de água";2016;2025;10;107;134;sim;;;7;0,589;1;0,6667;-1,25;5,333;não;"melhora descritiva";"";só as que passaram
-5107768;"Santa Rita do Trivelato";MT;asup;"Superfície de água";2016;2025;10;821;992;sim;;;25;0,0318;1;11,5;6;26;não;"comparabilidade comprometida";"";só as que passaram
-5107800;"Santo Antônio de Leverger";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5107958;"Tangará da Serra";MT;asup;"Superfície de água";2016;2025;10;1301;1569;sim;;;27;0,02;1;25,5;8;40,2;não;"comparabilidade comprometida";"";só as que passaram
-5108105;"Tesouro";MT;asup;"Superfície de água";2016;2025;10;971;1090;sim;;;7;0,592;1;18;-14,5;36,8;não;"comparabilidade comprometida";"";só as que passaram
-5108352;"Vale de São Domingos";MT;asup;"Superfície de água";2016;2025;10;394;402;sim;;;10;0,414;1;0,8889;-1,667;2,5;não;"melhora descritiva";"";só as que passaram
-5108402;"Várzea Grande";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5108857;"Nova Marilândia";MT;asup;"Superfície de água";2016;2025;10;71;95;sim;;;31;0,00729;1;2,2;1;3,333;não;"melhora descritiva";"";só as que passaram
-5000252;"Alcinópolis";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5000708;"Anastácio";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5000906;"Antônio João";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5001102;"Aquidauana";MS;vsec;"Vegetação em regeneração";2016;2025;10;13365;18597;sim;;;39;0,000677;1;550;384,8;644;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5001508;"Bandeirantes";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5002100;"Bela Vista";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5002159;"Bodoquena";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5002209;"Bonito";MS;vsec;"Vegetação em regeneração";2016;2025;10;13387;14058;sim;;;23;0,0491;1;38;3;107;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5002605;"Camapuã";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5002704;"Campo Grande";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5002803;"Caracol";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5003108;"Corguinho";MS;vsec;"Vegetação em regeneração";2016;2025;10;12083;14096;sim;;;43;0,000172;1;229,6;185,2;258,3;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5003207;"Corumbá";MS;vsec;"Vegetação em regeneração";2016;2025;10;18762;34424;sim;;;45;8,3e-05;1;1244;1106;1740;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5003256;"Costa Rica";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5003306;"Coxim";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5003488;"Dois Irmãos do Buriti";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5003900;"Figueirão";MS;vsec;"Vegetação em regeneração";2016;2025;10;21771;24397;sim;;;25;0,0318;1;203;66;395;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5004106;"Guia Lopes da Laguna";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5004908;"Jaraguari";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5005004;"Jardim";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5005202;"Ladário";MS;vsec;"Vegetação em regeneração";2016;2025;10;1105;1913;sim;;;43;0,000172;1;77;63,86;90,43;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5005400;"Maracaju";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5005608;"Miranda";MS;vsec;"Vegetação em regeneração";2016;2025;10;16625;20541;sim;;;41;0,000347;1;237;143;504;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5005806;"Nioaque";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5006408;"Pedro Gomes";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5006606;"Ponta Porã";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5006903;"Porto Murtinho";MS;vsec;"Vegetação em regeneração";2016;2025;10;46325;53125;sim;;;23;0,0491;1;444,8;41,2;1144;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5007109;"Ribas do Rio Pardo";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5007307;"Rio Negro";MS;vsec;"Vegetação em regeneração";2016;2025;10;9679;10728;sim;;;35;0,00236;1;100;60;145,7;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5007406;"Rio Verde de Mato Grosso";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5007505;"Rochedo";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5007695;"São Gabriel do Oeste";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5007901;"Sidrolândia";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5007935;"Sonora";MS;vsec;"Vegetação em regeneração";2016;2025;10;17947;19091;sim;;;3;0,858;1;256,9;-1081;1483;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5008008;"Terenos";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5100102;"Acorizal";MT;vsec;"Vegetação em regeneração";2016;2025;10;4461;5466;sim;;;31;0,00729;1;170;48;232;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5100300;"Alto Araguaia";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5100409;"Alto Garças";MT;vsec;"Vegetação em regeneração";2016;2025;10;17377;17958;sim;;;11;0,371;1;141,7;-137,2;411;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5100508;"Alto Paraguai";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5100607;"Alto Taquari";MT;vsec;"Vegetação em regeneração";2016;2025;10;4699;4776;sim;;;1;1;1;8,556;-95,67;111;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5101258;"Araputanga";MT;vsec;"Vegetação em regeneração";2016;2025;10;2684;5293;sim;;;45;8,3e-05;1;223,8;140,6;323,8;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5101308;"Arenápolis";MT;vsec;"Vegetação em regeneração";2016;2025;10;1231;1499;sim;;;15;0,21;1;16,33;-10;38;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5101605;"Barão de Melgaço";MT;vsec;"Vegetação em regeneração";2016;2025;10;4419;9891;sim;;;39;0,000677;1;569,8;439;686,5;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5101704;"Barra do Bugres";MT;vsec;"Vegetação em regeneração";2016;2025;10;11032;14028;sim;;;41;0,000347;1;265;160;402,8;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5102504;"Cáceres";MT;vsec;"Vegetação em regeneração";2016;2025;10;20448;27517;sim;;;45;8,3e-05;1;674;353,5;905;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5102637;"Campo Novo do Parecis";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5102678;"Campo Verde";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5103007;"Chapada dos Guimarães";MT;vsec;"Vegetação em regeneração";2016;2025;10;48083;58274;sim;;;25;0,0318;1;1373;428,5;2498;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5103403;"Cuiabá";MT;vsec;"Vegetação em regeneração";2016;2025;10;23675;25222;sim;;;29;0,0123;1;248;105,5;559,6;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5103437;"Curvelândia";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5103452;"Denise";MT;vsec;"Vegetação em regeneração";2016;2025;10;1937;2557;sim;;;23;0,0491;1;50,12;0,6;95;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5103502;"Diamantino";MT;vsec;"Vegetação em regeneração";2016;2025;10;19942;20102;sim;;;11;0,371;1;55,67;-48,75;111;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5103601;"Dom Aquino";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5103809;"Figueirópolis D'Oeste";MT;vsec;"Vegetação em regeneração";2016;2025;10;711;2145;sim;;;45;8,3e-05;1;110,9;88;161;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5103957;"Glória D'Oeste";MT;vsec;"Vegetação em regeneração";2016;2025;10;2046;2328;sim;;;17;0,152;1;31,33;-20;59,25;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5104203;"Guiratinga";MT;vsec;"Vegetação em regeneração";2016;2025;10;24929;26033;sim;;;17;0,152;1;125,5;-41;380;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5104500;"Indiavaí";MT;vsec;"Vegetação em regeneração";2016;2025;10;622;2198;sim;;;45;8,3e-05;1;151,3;115;189;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5104609;"Itiquira";MT;vsec;"Vegetação em regeneração";2016;2025;10;31387;30498;sim;;;1;1;1;16,5;-550,5;483;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5104807;"Jaciara";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5104906;"Jangada";MT;vsec;"Vegetação em regeneração";2016;2025;10;7342;7473;sim;;;5;0,721;1;28;-142,5;177,7;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5105002;"Jauru";MT;vsec;"Vegetação em regeneração";2016;2025;10;1166;2254;sim;;;45;8,3e-05;1;97;77;129,3;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5105200;"Juscimeira";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5105234;"Lambari D'Oeste";MT;vsec;"Vegetação em regeneração";2016;2025;10;3790;7162;sim;;;41;0,000347;1;297,9;193,2;374,7;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5105507;"Vila Bela da Santíssima Trindade";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5105622;"Mirassol d'Oeste";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5105903;"Nobres";MT;vsec;"Vegetação em regeneração";2016;2025;10;11387;14295;sim;;;37;0,00128;1;350,6;179;480,7;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5106000;"Nortelândia";MT;vsec;"Vegetação em regeneração";2016;2025;10;3935;4543;sim;;;21;0,0736;1;35,57;-2,5;85;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5106109;"Nossa Senhora do Livramento";MT;vsec;"Vegetação em regeneração";2016;2025;10;32650;35975;sim;;;17;0,152;1;260,4;-30,67;693,5;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5106208;"Nova Brasilândia";MT;vsec;"Vegetação em regeneração";2016;2025;10;18842;23783;sim;;;39;0,000677;1;554,3;473,7;711;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5106232;"Nova Olímpia";MT;vsec;"Vegetação em regeneração";2016;2025;10;2228;3272;sim;;;37;0,00128;1;109,1;65,17;140;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5106372;"Pedra Preta";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5106455;"Planalto da Serra";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5106505;"Poconé";MT;vsec;"Vegetação em regeneração";2016;2025;10;20878;27059;sim;;;43;0,000172;1;712,2;626,8;844,7;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5106752;"Pontes e Lacerda";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5106828;"Porto Esperidião";MT;vsec;"Vegetação em regeneração";2016;2025;10;9912;12725;sim;;;29;0,0123;1;299,2;240,5;346;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5106851;"Porto Estrela";MT;vsec;"Vegetação em regeneração";2016;2025;10;5898;6393;sim;;;16;0,173;1;13;-3,2;55,14;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5107008;"Poxoréu";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5107040;"Primavera do Leste";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5107107;"São José dos Quatro Marcos";MT;vsec;"Vegetação em regeneração";2016;2025;10;1595;2969;sim;;;45;8,3e-05;1;87,43;76,6;114,5;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5107156;"Reserva do Cabaçal";MT;vsec;"Vegetação em regeneração";2016;2025;10;3269;3944;sim;;;39;0,000677;1;108,3;77;116,2;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5107206;"Rio Branco";MT;vsec;"Vegetação em regeneração";2016;2025;10;1215;2062;sim;;;45;8,3e-05;1;71,2;61,25;94,11;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5107263;"Santo Afonso";MT;vsec;"Vegetação em regeneração";2016;2025;10;1157;2373;sim;;;37;0,00128;1;113,8;75,8;157;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5107297;"São José do Povo";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5107404;"São Pedro da Cipa";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5107602;"Rondonópolis";MT;vsec;"Vegetação em regeneração";2016;2025;10;17607;18219;sim;;;35;0,00236;1;163,2;67;201,3;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5107701;"Rosário Oeste";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5107750;"Salto do Céu";MT;vsec;"Vegetação em regeneração";2016;2025;10;2871;6614;sim;;;45;8,3e-05;1;366,3;262,7;451,3;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5107768;"Santa Rita do Trivelato";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5107800;"Santo Antônio de Leverger";MT;vsec;"Vegetação em regeneração";2016;2025;10;16995;30189;sim;;;45;8,3e-05;1;1346;1243;1467;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5107958;"Tangará da Serra";MT;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5108105;"Tesouro";MT;vsec;"Vegetação em regeneração";2016;2025;10;18950;17665;sim;;;3;0,858;1;49;-367;402,2;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5108352;"Vale de São Domingos";MT;vsec;"Vegetação em regeneração";2016;2025;10;5185;4278;sim;;;-3;0,858;1;-8;-114;35,5;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5108402;"Várzea Grande";MT;vsec;"Vegetação em regeneração";2016;2025;10;6809;7333;sim;;;3;0,858;1;7,25;-58;147;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
-5108857;"Nova Marilândia";MT;vsec;"Vegetação em regeneração";2016;2025;10;3503;6719;sim;;;43;0,000172;1;328,3;242,5;433;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
+5000252;"Alcinópolis";MS;queim;"Área queimada";2016;2025;10;49;1236;sim;;;7;0,592;1;5,5;-11,33;156,4;não;"melhora descritiva";"";completa
+5000708;"Anastácio";MS;queim;"Área queimada";2016;2025;10;162;1401;não;;;25;0,0318;1;131,7;19,2;219,8;não;"estabilidade ou evidência insuficiente";"";completa
+5000906;"Antônio João";MS;queim;"Área queimada";2016;2025;10;907;2853;não;;;11;0,371;1;164,2;-99,86;460,2;não;"estabilidade ou evidência insuficiente";"";completa
+5001102;"Aquidauana";MS;queim;"Área queimada";2016;2025;10;23091;2117;não;;;-3;0,858;1;-1360;-7606;2,475e+04;não;"estabilidade ou evidência insuficiente";"";completa
+5001508;"Bandeirantes";MS;queim;"Área queimada";2016;2025;10;705;4258;não;;;35;0,00236;1;362;209;493,2;não;"estabilidade ou evidência insuficiente";"";completa
+5002100;"Bela Vista";MS;queim;"Área queimada";2016;2025;10;1194;1042;não;;;13;0,283;1;32,86;-102,8;337,6;não;"estabilidade ou evidência insuficiente";"";completa
+5002159;"Bodoquena";MS;queim;"Área queimada";2016;2025;10;224;217;não;;;15;0,21;1;35,2;-50,5;319,3;não;"estabilidade ou evidência insuficiente";"";completa
+5002209;"Bonito";MS;queim;"Área queimada";2016;2025;10;597;866;não;;;17;0,152;1;33;-35,67;217,6;não;"estabilidade ou evidência insuficiente";"";completa
+5002605;"Camapuã";MS;queim;"Área queimada";2016;2025;10;307;793;não;;;17;0,152;1;61,5;-9,333;270,7;não;"estabilidade ou evidência insuficiente";"";completa
+5002704;"Campo Grande";MS;queim;"Área queimada";2016;2025;10;1126;6323;não;;;29;0,0123;1;306,9;125,8;635;não;"estabilidade ou evidência insuficiente";"";completa
+5002803;"Caracol";MS;queim;"Área queimada";2016;2025;10;99;150;não;;;7;0,592;1;4;-23,67;35;não;"estabilidade ou evidência insuficiente";"";completa
+5003108;"Corguinho";MS;queim;"Área queimada";2016;2025;10;34;54;sim;;;-11;0,371;1;-2,5;-7,5;5,167;não;"melhora descritiva";"";completa
+5003207;"Corumbá";MS;queim;"Área queimada";2016;2025;10;598611;75332;sim;;;-3;0,858;1;-2,668e+04;-1,788e+05;8,924e+04;não;"melhora descritiva";"";completa
+5003256;"Costa Rica";MS;queim;"Área queimada";2016;2025;10;3543;2977;não;;;5;0,721;1;190,6;-706,5;1932;não;"estabilidade ou evidência insuficiente";"";completa
+5003306;"Coxim";MS;queim;"Área queimada";2016;2025;10;693;67;sim;;;-13;0,283;1;-69,56;-296,7;152,8;não;"melhora descritiva";"";completa
+5003488;"Dois Irmãos do Buriti";MS;queim;"Área queimada";2016;2025;10;188;995;não;;;30;0,00921;1;79,29;38;114,2;não;"estabilidade ou evidência insuficiente";"";completa
+5003900;"Figueirão";MS;queim;"Área queimada";2016;2025;10;3;66;sim;;;11;0,371;1;7;-46,86;100,6;não;"melhora descritiva";"";completa
+5004106;"Guia Lopes da Laguna";MS;queim;"Área queimada";2016;2025;10;1595;2260;sim;;;-1;1;1;-9,5;-158,2;173;não;"melhora descritiva";"";completa
+5004908;"Jaraguari";MS;queim;"Área queimada";2016;2025;10;385;3113;não;;;33;0,00421;1;241,6;102;361,7;não;"estabilidade ou evidência insuficiente";"";completa
+5005004;"Jardim";MS;queim;"Área queimada";2016;2025;10;106;817;não;;;13;0,283;1;71,67;-25,5;146;não;"estabilidade ou evidência insuficiente";"";completa
+5005202;"Ladário";MS;queim;"Área queimada";2016;2025;10;192;3531;não;;;17;0,152;1;79;-62,5;440,5;não;"estabilidade ou evidência insuficiente";"";completa
+5005400;"Maracaju";MS;queim;"Área queimada";2016;2025;10;2025;16233;não;;;7;0,592;1;175,5;-367,5;1453;não;"estabilidade ou evidência insuficiente";"";completa
+5005608;"Miranda";MS;queim;"Área queimada";2016;2025;10;815;875;não;;;19;0,107;1;3073;-607,7;9530;não;"estabilidade ou evidência insuficiente";"";completa
+5005806;"Nioaque";MS;queim;"Área queimada";2016;2025;10;471;1969;não;;;29;0,0123;1;138,5;31,4;287,2;não;"estabilidade ou evidência insuficiente";"";completa
+5006408;"Pedro Gomes";MS;queim;"Área queimada";2016;2025;10;11;141;sim;;;-5;0,721;1;-4,667;-47;24,75;não;"melhora descritiva";"";completa
+5006606;"Ponta Porã";MS;queim;"Área queimada";2016;2025;10;7540;17124;não;;;3;0,858;1;245,7;-824,8;1897;não;"estabilidade ou evidência insuficiente";"";completa
+5006903;"Porto Murtinho";MS;queim;"Área queimada";2016;2025;10;96445;22779;não;;;-1;1;1;-107,8;-2,258e+04;3,82e+04;não;"estabilidade ou evidência insuficiente";"";completa
+5007109;"Ribas do Rio Pardo";MS;queim;"Área queimada";2016;2025;10;581;1832;não;;;13;0,283;1;112,4;-67,29;232;não;"estabilidade ou evidência insuficiente";"";completa
+5007307;"Rio Negro";MS;queim;"Área queimada";2016;2025;10;0;7;não;;;2;0,928;1;0,7778;-15,67;50,5;não;"estabilidade ou evidência insuficiente";"";completa
+5007406;"Rio Verde de Mato Grosso";MS;queim;"Área queimada";2016;2025;10;10521;233;sim;;;-29;0,0123;1;-1122;-1725;-517;não;"melhora descritiva";"";completa
+5007505;"Rochedo";MS;queim;"Área queimada";2016;2025;10;45;248;não;;;17;0,152;1;24;-6,6;45,43;não;"estabilidade ou evidência insuficiente";"";completa
+5007695;"São Gabriel do Oeste";MS;queim;"Área queimada";2016;2025;10;546;912;não;;;9;0,474;1;40,67;-28,67;320;não;"estabilidade ou evidência insuficiente";"";completa
+5007901;"Sidrolândia";MS;queim;"Área queimada";2016;2025;10;2548;23127;não;;;11;0,371;1;142;-687,3;2287;não;"estabilidade ou evidência insuficiente";"";completa
+5007935;"Sonora";MS;queim;"Área queimada";2016;2025;10;1334;1098;sim;;;1;1;1;24,75;-249;252,2;não;"melhora descritiva";"";completa
+5008008;"Terenos";MS;queim;"Área queimada";2016;2025;10;639;4416;não;;;31;0,00729;1;208,5;87;419,7;não;"estabilidade ou evidência insuficiente";"";completa
+5100102;"Acorizal";MT;queim;"Área queimada";2016;2025;10;578;570;sim;;;-1;1;1;-0,8889;-412;268,3;não;"melhora descritiva";"";completa
+5100300;"Alto Araguaia";MT;queim;"Área queimada";2016;2025;10;15299;1186;sim;;;-15;0,21;1;-1200;-2146;490,6;não;"melhora descritiva";"";completa
+5100409;"Alto Garças";MT;queim;"Área queimada";2016;2025;10;3371;488;sim;;;-11;0,371;1;-222,7;-711,5;381;não;"melhora descritiva";"";completa
+5100508;"Alto Paraguai";MT;queim;"Área queimada";2016;2025;10;1422;1125;sim;;;-17;0,152;1;-67,67;-1029;4266;não;"melhora descritiva";"";completa
+5100607;"Alto Taquari";MT;queim;"Área queimada";2016;2025;10;2350;1910;sim;;;3;0,858;1;54;-777;1313;não;"melhora descritiva";"";completa
+5101258;"Araputanga";MT;queim;"Área queimada";2016;2025;10;229;427;não;;;-1;1;1;-3,667;-62;1956;não;"estabilidade ou evidência insuficiente";"";completa
+5101308;"Arenápolis";MT;queim;"Área queimada";2016;2025;10;6;769;não;;;-8;0,515;1;-0,5;-1;77,83;não;"estabilidade ou evidência insuficiente";"";completa
+5101605;"Barão de Melgaço";MT;queim;"Área queimada";2016;2025;10;18501;1290;sim;;;-1;1;1;-1405;-1,089e+04;1,98e+04;não;"melhora descritiva";"";completa
+5101704;"Barra do Bugres";MT;queim;"Área queimada";2016;2025;10;9523;1286;não;;;1;1;1;6,25;-2028;7279;não;"estabilidade ou evidência insuficiente";"";completa
+5102504;"Cáceres";MT;queim;"Área queimada";2016;2025;10;6595;9972;não;;;11;0,371;1;6397;-1,344e+04;7,226e+04;não;"estabilidade ou evidência insuficiente";"";completa
+5102637;"Campo Novo do Parecis";MT;queim;"Área queimada";2016;2025;10;25962;4563;não;;;1;1;1;171,8;-4203;9419;não;"estabilidade ou evidência insuficiente";"";completa
+5102678;"Campo Verde";MT;queim;"Área queimada";2016;2025;10;4262;3174;sim;;;-13;0,283;1;-249;-781;305,7;não;"melhora descritiva";"";completa
+5103007;"Chapada dos Guimarães";MT;queim;"Área queimada";2016;2025;10;6640;5026;sim;;;-3;0,858;1;-237,7;-4918;6966;não;"melhora descritiva";"";completa
+5103403;"Cuiabá";MT;queim;"Área queimada";2016;2025;10;4686;3291;sim;;;-1;1;1;-83,43;-4946;7044;não;"melhora descritiva";"";completa
+5103437;"Curvelândia";MT;queim;"Área queimada";2016;2025;10;4;12;não;;;8;0,53;1;1,2;-17;59,33;não;"estabilidade ou evidência insuficiente";"";completa
+5103452;"Denise";MT;queim;"Área queimada";2016;2025;10;78;79;não;;;13;0,283;1;14,5;-26,67;61,33;não;"estabilidade ou evidência insuficiente";"";completa
+5103502;"Diamantino";MT;queim;"Área queimada";2016;2025;10;3516;3783;sim;;;5;0,721;1;78,29;-910,2;2242;não;"melhora descritiva";"";completa
+5103601;"Dom Aquino";MT;queim;"Área queimada";2016;2025;10;653;1900;não;;;7;0,592;1;82,62;-164,5;586;não;"estabilidade ou evidência insuficiente";"";completa
+5103809;"Figueirópolis D'Oeste";MT;queim;"Área queimada";2016;2025;10;27;444;sim;;;1;1;1;4,25;-24,2;62,71;não;"melhora descritiva";"";completa
+5103957;"Glória D'Oeste";MT;queim;"Área queimada";2016;2025;10;25;571;não;;;17;0,152;1;56,4;-7;146,2;não;"estabilidade ou evidência insuficiente";"";completa
+5104203;"Guiratinga";MT;queim;"Área queimada";2016;2025;10;8764;932;sim;;;-21;0,0736;1;-656,3;-3504;65,67;não;"melhora descritiva";"";completa
+5104500;"Indiavaí";MT;queim;"Área queimada";2016;2025;10;896;0;não;;;-17;0,152;1;-55;-177,6;174;não;"estabilidade ou evidência insuficiente";"";completa
+5104609;"Itiquira";MT;queim;"Área queimada";2016;2025;10;4436;2542;sim;;;-9;0,474;1;-227,7;-2188;996,8;não;"melhora descritiva";"";completa
+5104807;"Jaciara";MT;queim;"Área queimada";2016;2025;10;4694;664;sim;;;-15;0,21;1;-418,8;-1113;558;não;"melhora descritiva";"";completa
+5104906;"Jangada";MT;queim;"Área queimada";2016;2025;10;1534;251;sim;;;-21;0,0736;1;-195,7;-1118;3,75;não;"melhora descritiva";"";completa
+5105002;"Jauru";MT;queim;"Área queimada";2016;2025;10;343;352;sim;;;1;1;1;1;-126,2;452;não;"melhora descritiva";"";completa
+5105200;"Juscimeira";MT;queim;"Área queimada";2016;2025;10;2477;699;sim;;;-9;0,474;1;-54;-701;373,9;não;"melhora descritiva";"";completa
+5105234;"Lambari D'Oeste";MT;queim;"Área queimada";2016;2025;10;197;308;não;;;11;0,371;1;22,2;-30;106,5;não;"estabilidade ou evidência insuficiente";"";completa
+5105507;"Vila Bela da Santíssima Trindade";MT;queim;"Área queimada";2016;2025;10;32496;20267;sim;;;-3;0,858;1;-346,9;-5935;6776;não;"melhora descritiva";"";completa
+5105622;"Mirassol d'Oeste";MT;queim;"Área queimada";2016;2025;10;32;620;não;;;15;0,21;1;65,33;-21,6;134,9;não;"estabilidade ou evidência insuficiente";"";completa
+5105903;"Nobres";MT;queim;"Área queimada";2016;2025;10;15381;1125;sim;;;-11;0,371;1;-626;-3118;1777;não;"melhora descritiva";"";completa
+5106000;"Nortelândia";MT;queim;"Área queimada";2016;2025;10;66;556;não;;;10;0,419;1;31,43;-11,5;201;não;"estabilidade ou evidência insuficiente";"";completa
+5106109;"Nossa Senhora do Livramento";MT;queim;"Área queimada";2016;2025;10;9274;2233;sim;;;-7;0,592;1;-782,3;-2757;2739;não;"melhora descritiva";"";completa
+5106208;"Nova Brasilândia";MT;queim;"Área queimada";2016;2025;10;7486;11656;sim;;;-3;0,858;1;-102;-1414;2260;não;"melhora descritiva";"";completa
+5106232;"Nova Olímpia";MT;queim;"Área queimada";2016;2025;10;256;312;não;;;3;0,858;1;14,5;-366,2;1062;não;"estabilidade ou evidência insuficiente";"";completa
+5106372;"Pedra Preta";MT;queim;"Área queimada";2016;2025;10;6973;36;sim;;;-11;0,371;1;-372,1;-1105;1994;não;"melhora descritiva";"";completa
+5106455;"Planalto da Serra";MT;queim;"Área queimada";2016;2025;10;2700;7380;sim;;;3;0,858;1;84;-1277;1130;não;"melhora descritiva";"";completa
+5106505;"Poconé";MT;queim;"Área queimada";2016;2025;10;6654;9756;sim;;;15;0,21;1;1,666e+04;-7788;3,694e+04;não;"melhora descritiva";"";completa
+5106752;"Pontes e Lacerda";MT;queim;"Área queimada";2016;2025;10;9505;42181;não;;;11;0,371;1;3631;-3163;1,134e+04;não;"estabilidade ou evidência insuficiente";"";completa
+5106828;"Porto Esperidião";MT;queim;"Área queimada";2016;2025;10;1571;3596;sim;;;1;1;1;168;-3833;2070;não;"melhora descritiva";"";completa
+5106851;"Porto Estrela";MT;queim;"Área queimada";2016;2025;10;162;214;não;;;7;0,592;1;41,33;-143;2352;não;"estabilidade ou evidência insuficiente";"";completa
+5107008;"Poxoréu";MT;queim;"Área queimada";2016;2025;10;24632;10877;sim;;;-1;1;1;-302,5;-6484;5531;não;"melhora descritiva";"";completa
+5107040;"Primavera do Leste";MT;queim;"Área queimada";2016;2025;10;3785;1173;sim;;;-15;0,21;1;-368,6;-1638;291,5;não;"melhora descritiva";"";completa
+5107107;"São José dos Quatro Marcos";MT;queim;"Área queimada";2016;2025;10;53;76;não;;;3;0,857;1;2,556;-10,6;45,67;não;"estabilidade ou evidência insuficiente";"";completa
+5107156;"Reserva do Cabaçal";MT;queim;"Área queimada";2016;2025;10;37;32;não;;;3;0,858;1;16;-48,5;1065;não;"estabilidade ou evidência insuficiente";"";completa
+5107206;"Rio Branco";MT;queim;"Área queimada";2016;2025;10;115;26;não;;;-3;0,858;1;-3,6;-39,83;82;não;"estabilidade ou evidência insuficiente";"";completa
+5107263;"Santo Afonso";MT;queim;"Área queimada";2016;2025;10;425;434;sim;;;-13;0,283;1;-7;-51;19;não;"melhora descritiva";"";completa
+5107297;"São José do Povo";MT;queim;"Área queimada";2016;2025;10;776;0;sim;;;-30;0,00921;1;-6;-98,83;-0,8571;não;"melhora descritiva";"";completa
+5107404;"São Pedro da Cipa";MT;queim;"Área queimada";2016;2025;10;326;109;sim;;;-13;0,283;1;-11,25;-43,5;18,75;não;"melhora descritiva";"";completa
+5107602;"Rondonópolis";MT;queim;"Área queimada";2016;2025;10;1193;761;sim;;;1;1;1;9;-427,2;1138;não;"melhora descritiva";"";completa
+5107701;"Rosário Oeste";MT;queim;"Área queimada";2016;2025;10;21388;15869;sim;;;-3;0,858;1;-613,2;-1,26e+04;1,487e+04;não;"melhora descritiva";"";completa
+5107750;"Salto do Céu";MT;queim;"Área queimada";2016;2025;10;135;121;não;;;1;1;1;9,8;-90;374;não;"estabilidade ou evidência insuficiente";"";completa
+5107768;"Santa Rita do Trivelato";MT;queim;"Área queimada";2016;2025;10;1686;1650;sim;;;5;0,721;1;71,75;-423;344,3;não;"melhora descritiva";"";completa
+5107800;"Santo Antônio de Leverger";MT;queim;"Área queimada";2016;2025;10;9907;9687;sim;;;-1;1;1;-24,44;-3956;5172;não;"melhora descritiva";"";completa
+5107958;"Tangará da Serra";MT;queim;"Área queimada";2016;2025;10;183089;85936;sim;;;-9;0,474;1;-2888;-1,777e+04;2,367e+04;não;"melhora descritiva";"";completa
+5108105;"Tesouro";MT;queim;"Área queimada";2016;2025;10;15306;8488;sim;;;-5;0,721;1;-339,8;-2108;1075;não;"melhora descritiva";"";completa
+5108352;"Vale de São Domingos";MT;queim;"Área queimada";2016;2025;10;4497;1928;não;;;3;0,858;1;130,5;-1084;7360;não;"estabilidade ou evidência insuficiente";"";completa
+5108402;"Várzea Grande";MT;queim;"Área queimada";2016;2025;10;1346;472;sim;;;-11;0,371;1;-97,11;-475,6;350,3;não;"melhora descritiva";"";completa
+5108857;"Nova Marilândia";MT;queim;"Área queimada";2016;2025;10;664;401;sim;;;3;0,858;1;13,5;-119,5;85,5;não;"melhora descritiva";"";completa
+5000252;"Alcinópolis";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;8;5,7;não;;;-4;0,788;1;-0,05;-0,6;0,6875;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5000708;"Anastácio";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;8,1;6;não;;;7;0,592;1;0,3714;-0,6;1,4;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5000906;"Antônio João";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;8,3;6;não;;;7;0,592;1;0,3571;-0,425;1,32;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5001102;"Aquidauana";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;9,6;6,3;não;;;7;0,589;1;0,1;-1,067;2,067;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5001508;"Bandeirantes";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;6,6;5,6;não;;;15;0,21;1;0,225;-0,1111;0,8;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5002100;"Bela Vista";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;8,9;6,2;não;;;8;0,53;1;0,6;-0,45;1,46;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5002159;"Bodoquena";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,7;6,8;não;;;2;0,928;1;0,3;-1,1;2,68;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5002209;"Bonito";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;9,7;6,3;não;;;3;0,858;1;0,3;-0,85;1,725;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5002605;"Camapuã";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;6,3;5,1;não;;;13;0,283;1;0,2;-0,1333;0,725;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5002704;"Campo Grande";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;6,8;5,6;não;;;16;0,178;1;0,3;-0,1;0,775;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5002803;"Caracol";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;10,1;6,5;não;;;5;0,721;1;0,4;-0,8;1,48;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5003108;"Corguinho";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;8;6,2;não;;;13;0,283;1;0,3;-0,2429;1,038;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5003207;"Corumbá";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;14,1;6,6;sim;;;4;0,788;1;0,2429;-2,267;3,667;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5003256;"Costa Rica";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;8,3;5,2;não;;;-2;0,928;1;-0,025;-0,65;0,775;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5003306;"Coxim";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;9;6,2;não;;;1;1;1;0;-0,4167;0,675;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5003488;"Dois Irmãos do Buriti";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;7,8;6,1;não;;;7;0,592;1;0,34;-0,2;0,975;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5003900;"Figueirão";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;7,2;5,4;não;;;4;0,788;1;0,1;-0,2167;0,6;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5004106;"Guia Lopes da Laguna";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;7,9;5,8;não;;;11;0,371;1;0,4;-0,4;1,15;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5004908;"Jaraguari";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;6,7;5,7;não;;;15;0,21;1;0,2333;-0,1111;0,8;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5005004;"Jardim";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;8,6;6;não;;;10;0,419;1;0,4;-0,45;1,329;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5005202;"Ladário";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;16;7,4;não;;;-1;1;1;-0,15;-4,483;7,157;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5005400;"Maracaju";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;7,5;5,5;não;;;6;0,653;1;0,3143;-0,4;0,9857;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5005608;"Miranda";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,3;6,6;não;;;4;0,788;1;0,4;-1,65;3,6;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5005806;"Nioaque";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;7,9;5,9;não;;;9;0,474;1;0,35;-0,5;1,133;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5006408;"Pedro Gomes";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;8,3;6,1;sim;;;0;1;1;0;-0,3;0,6625;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5006606;"Ponta Porã";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;7,8;5,7;não;;;11;0,367;1;0,35;-0,45;1,04;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5006903;"Porto Murtinho";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;13,5;7;não;;;5;0,721;1;0,4167;-1,933;2,575;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5007109;"Ribas do Rio Pardo";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;5,7;4,9;não;;;13;0,283;1;0,25;-0,08889;0,7333;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5007307;"Rio Negro";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;8;6,3;não;;;13;0,283;1;0,2;-0,2286;1,062;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5007406;"Rio Verde de Mato Grosso";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;9,9;6,4;não;;;3;0,858;1;0,1;-0,3889;0,775;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5007505;"Rochedo";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;7,4;6,2;não;;;15;0,21;1;0,3;-0,1333;0,9125;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5007695;"São Gabriel do Oeste";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;7,1;6;não;;;15;0,207;1;0,2333;-0,1222;0,7;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5007901;"Sidrolândia";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;7,7;6,1;não;;;10;0,419;1;0,4;-0,2667;1;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5007935;"Sonora";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;9,2;6,1;sim;;;-7;0,584;1;-0,1333;-0,4375;0,5875;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5008008;"Terenos";MS;pm;"Poeira fina e fumaça no ar";2016;2025;10;7,8;6,2;não;;;11;0,371;1;0,3;-0,1778;1;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5100102;"Acorizal";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,5;8,8;não;;;3;0,858;1;0,05714;-0,9;2,45;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5100300;"Alto Araguaia";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;8,4;5,6;sim;;;-13;0,274;1;-0,15;-0,4;0,3;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5100409;"Alto Garças";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;8,8;5,9;sim;;;-11;0,371;1;-0,2429;-0,45;0,425;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5100508;"Alto Paraguai";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12;7,8;sim;;;-3;0,858;1;-0,08;-0,975;2,3;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5100607;"Alto Taquari";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;8,9;5,6;sim;;;-3;0,858;1;-0,15;-0,8;0,85;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5101258;"Araputanga";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,9;7;não;;;5;0,721;1;0,1667;-0,9;2,5;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5101308;"Arenápolis";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,1;7,7;sim;;;-1;1;1;-0,04;-1;2,025;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5101605;"Barão de Melgaço";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,8;6,9;sim;;;-3;0,858;1;-0,3333;-1,8;4,5;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5101704;"Barra do Bugres";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,2;7,4;não;;;3;0,858;1;0,16;-1,083;2,8;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5102504;"Cáceres";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,2;7,1;não;;;11;0,371;1;0,9;-1,383;6,2;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5102637;"Campo Novo do Parecis";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,7;7,4;não;;;0;1;1;0;-0,8833;1,5;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5102678;"Campo Verde";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;10;7,2;não;;;0;1;1;0;-0,7833;1,35;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5103007;"Chapada dos Guimarães";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,1;7,6;não;;;-3;0,858;1;-0,1143;-1,3;1,9;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5103403;"Cuiabá";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,6;8,8;não;;;3;0,858;1;0,06;-1,025;2,6;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5103437;"Curvelândia";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,8;7,2;não;;;4;0,785;1;0,08333;-1;3,187;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5103452;"Denise";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12;7,7;sim;;;-2;0,928;1;-0,04;-1,075;2,312;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5103502;"Diamantino";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,8;8;não;;;1;1;1;0,06;-0,9833;2,025;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5103601;"Dom Aquino";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;9,9;7;não;;;-2;0,928;1;-0,04;-0,8667;1,043;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5103809;"Figueirópolis D'Oeste";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,3;7,2;não;;;5;0,721;1;0,18;-0,95;2,433;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5103957;"Glória D'Oeste";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,2;7,3;não;;;7;0,592;1;0,2167;-1,017;2,813;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5104203;"Guiratinga";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;9,7;6,4;sim;;;-11;0,371;1;-0,28;-0,475;0,3286;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5104500;"Indiavaí";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,7;7,1;não;;;6;0,653;1;0,1;-0,9333;2,5;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5104609;"Itiquira";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;9,6;6,1;sim;;;-8;0,53;1;-0,15;-0,7875;0,6;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5104807;"Jaciara";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,2;7,4;sim;;;-3;0,858;1;-0,05714;-1,017;1,962;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5104906;"Jangada";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,4;8,5;não;;;4;0,788;1;0,1;-1;2,725;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5105002;"Jauru";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,7;7,2;não;;;7;0,592;1;0,3;-1,1;2,833;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5105200;"Juscimeira";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;10,8;7,4;sim;;;-4;0,788;1;-0,04286;-0,8667;1,2;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5105234;"Lambari D'Oeste";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,1;7,3;não;;;4;0,788;1;0,15;-0,9;2,933;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5105507;"Vila Bela da Santíssima Trindade";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;14;8,8;não;;;7;0,592;1;0,74;-1,8;3,3;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5105622;"Mirassol d'Oeste";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,6;7,2;não;;;7;0,592;1;0,1333;-1,1;2,95;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5105903;"Nobres";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,2;7,3;não;;;-5;0,721;1;-0,1429;-1,333;1,6;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5106000;"Nortelândia";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,3;7,7;sim;;;-1;1;1;-0,02;-1;1,837;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5106109;"Nossa Senhora do Livramento";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,9;8,6;sim;;;1;1;1;0,16;-1,275;3,125;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5106208;"Nova Brasilândia";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;10,3;7,2;sim;;;-1;1;1;-0,02857;-1,017;1;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5106232;"Nova Olímpia";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,3;7,6;não;;;4;0,788;1;0,14;-1;2,337;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5106372;"Pedra Preta";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;9,5;6,6;sim;;;-9;0,474;1;-0,175;-0,5375;0,5125;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5106455;"Planalto da Serra";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;10,8;7,5;sim;;;-7;0,592;1;-0,2714;-0,7;0,7;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5106505;"Poconé";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,9;6,9;sim;;;7;0,592;1;1,233;-1,45;5,5;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5106752;"Pontes e Lacerda";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,5;8,2;não;;;5;0,721;1;0,54;-1,65;3,167;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5106828;"Porto Esperidião";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,3;8,1;não;;;7;0,592;1;0,4167;-1,567;3,05;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5106851;"Porto Estrela";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,7;7,2;não;;;1;1;1;0,02857;-1,1;3,212;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5107008;"Poxoréu";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;10;6,6;sim;;;-11;0,371;1;-0,15;-0,55;0,7429;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5107040;"Primavera do Leste";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;10,1;6,7;sim;;;-7;0,589;1;-0,06667;-0,5667;0,7;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5107107;"São José dos Quatro Marcos";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,4;7,1;não;;;6;0,653;1;0,1833;-0,9;2,4;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5107156;"Reserva do Cabaçal";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,6;7;não;;;-1;1;1;-0,05;-0,9;2,367;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5107206;"Rio Branco";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,1;7,1;não;;;3;0,858;1;0,1667;-0,9167;2,467;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5107263;"Santo Afonso";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12;7,5;não;;;1;1;1;0,02;-0,9667;2,1;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5107297;"São José do Povo";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;9,8;7;sim;;;-11;0,367;1;-0,16;-0,475;0,5;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5107404;"São Pedro da Cipa";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;10,1;7,1;sim;;;-3;0,858;1;-0,08333;-0,8333;0,8714;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5107602;"Rondonópolis";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;10,3;7,3;sim;;;-8;0,526;1;-0,075;-0,6667;0,9;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5107701;"Rosário Oeste";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,8;7,7;sim;;;-3;0,858;1;-0,1714;-1,283;1,938;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5107750;"Salto do Céu";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,5;7,2;não;;;6;0,653;1;0,2;-0,9333;2,267;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5107768;"Santa Rita do Trivelato";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;13,3;7,6;sim;;;-7;0,592;1;-0,3;-1,25;1,062;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5107800;"Santo Antônio de Leverger";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,7;7,3;sim;;;-5;0,721;1;-0,2;-1,133;1,738;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5107958;"Tangará da Serra";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,9;7,3;não;;;-1;1;1;-0,05;-0,95;1,8;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5108105;"Tesouro";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;11,2;6,5;sim;;;-12;0,323;1;-0,3;-0,625;0,45;não;"melhora descritiva";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5108352;"Vale de São Domingos";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12,3;7,1;não;;;5;0,718;1;0,16;-1,217;3,033;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5108402;"Várzea Grande";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;13,7;10;não;;;3;0,858;1;0,16;-1,033;2,688;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5108857;"Nova Marilândia";MT;pm;"Poeira fina e fumaça no ar";2016;2025;10;12;7,5;não;;;2;0,928;1;0,08;-0,9667;1,925;não;"estabilidade ou evidência insuficiente";"Estimativa de modelo global. O resultado depende do ano de 2025.";completa
+5000252;"Alcinópolis";MS;asup;"Superfície de água";2016;2025;10;611;678;sim;;;15;0,21;1;9,25;-7;15,25;não;"comparabilidade comprometida";"";completa
+5000708;"Anastácio";MS;asup;"Superfície de água";2016;2025;10;527;510;sim;;;1;1;1;1,25;-16,25;12,67;não;"melhora descritiva";"";completa
+5000906;"Antônio João";MS;asup;"Superfície de água";2016;2025;10;39;27;não;;;-30;0,00921;1;-1,571;-2,6;-0,6667;não;"estabilidade ou evidência insuficiente";"";completa
+5001102;"Aquidauana";MS;asup;"Superfície de água";2016;2025;10;98694;30814;não;;;-23;0,0491;1;-7542;-1,687e+04;-1610;não;"estabilidade ou evidência insuficiente";"";completa
+5001508;"Bandeirantes";MS;asup;"Superfície de água";2016;2025;10;174;190;sim;;;15;0,21;1;1,857;-3;5;não;"comparabilidade comprometida";"";completa
+5002100;"Bela Vista";MS;asup;"Superfície de água";2016;2025;10;589;555;não;;;-18;0,127;1;-7,25;-24;11;não;"estabilidade ou evidência insuficiente";"";completa
+5002159;"Bodoquena";MS;asup;"Superfície de água";2016;2025;10;662;394;não;;;-29;0,0123;1;-40;-50,67;-22,5;não;"estabilidade ou evidência insuficiente";"";completa
+5002209;"Bonito";MS;asup;"Superfície de água";2016;2025;10;701;692;não;;;-1;1;1;-0,625;-12,6;11,83;não;"estabilidade ou evidência insuficiente";"";completa
+5002605;"Camapuã";MS;asup;"Superfície de água";2016;2025;10;1021;1277;sim;;;9;0,474;1;33,14;-26,25;62;não;"comparabilidade comprometida";"";completa
+5002704;"Campo Grande";MS;asup;"Superfície de água";2016;2025;10;1321;1220;não;;;-5;0,721;1;-2;-38,67;12,83;não;"estabilidade ou evidência insuficiente";"";completa
+5002803;"Caracol";MS;asup;"Superfície de água";2016;2025;10;583;537;não;;;-19;0,107;1;-7,375;-19;3,333;não;"estabilidade ou evidência insuficiente";"";completa
+5003108;"Corguinho";MS;asup;"Superfície de água";2016;2025;10;190;195;não;;;-1;1;1;0;-4,2;4,4;não;"estabilidade ou evidência insuficiente";"";completa
+5003207;"Corumbá";MS;asup;"Superfície de água";2016;2025;10;602249;362781;não;;;-25;0,0318;1;-3,839e+04;-6,77e+04;-7794;não;"estabilidade ou evidência insuficiente";"";completa
+5003256;"Costa Rica";MS;asup;"Superfície de água";2016;2025;10;266;285;não;;;-4;0,788;1;-1;-10,33;8,333;não;"estabilidade ou evidência insuficiente";"";completa
+5003306;"Coxim";MS;asup;"Superfície de água";2016;2025;10;5907;4756;não;;;-23;0,0491;1;-186;-348,8;-27,83;não;"estabilidade ou evidência insuficiente";"";completa
+5003488;"Dois Irmãos do Buriti";MS;asup;"Superfície de água";2016;2025;10;412;381;não;;;-1;1;1;0;-16;6;não;"estabilidade ou evidência insuficiente";"";completa
+5003900;"Figueirão";MS;asup;"Superfície de água";2016;2025;10;661;637;não;;;-17;0,152;1;-2,25;-13;2,5;não;"estabilidade ou evidência insuficiente";"";completa
+5004106;"Guia Lopes da Laguna";MS;asup;"Superfície de água";2016;2025;10;279;256;não;;;-13;0,283;1;-2;-6,5;2;não;"estabilidade ou evidência insuficiente";"";completa
+5004908;"Jaraguari";MS;asup;"Superfície de água";2016;2025;10;158;164;sim;;;10;0,419;1;1,375;-4,667;4;não;"comparabilidade comprometida";"";completa
+5005004;"Jardim";MS;asup;"Superfície de água";2016;2025;10;355;323;não;;;-22;0,0593;1;-3,75;-10,8;0;não;"estabilidade ou evidência insuficiente";"";completa
+5005202;"Ladário";MS;asup;"Superfície de água";2016;2025;10;2724;1111;não;;;-37;0,00128;1;-232,5;-325;-149;não;"estabilidade ou evidência insuficiente";"";completa
+5005400;"Maracaju";MS;asup;"Superfície de água";2016;2025;10;626;606;não;;;-8;0,53;1;-1,167;-8,4;4,5;não;"estabilidade ou evidência insuficiente";"";completa
+5005608;"Miranda";MS;asup;"Superfície de água";2016;2025;10;3809;2652;não;;;-29;0,0123;1;-155,2;-256,5;-98;não;"estabilidade ou evidência insuficiente";"";completa
+5005806;"Nioaque";MS;asup;"Superfície de água";2016;2025;10;578;677;sim;;;18;0,127;1;15,2;-2,75;29;não;"comparabilidade comprometida";"";completa
+5006408;"Pedro Gomes";MS;asup;"Superfície de água";2016;2025;10;752;726;não;;;-13;0,283;1;-3,333;-12;5,333;não;"estabilidade ou evidência insuficiente";"";completa
+5006606;"Ponta Porã";MS;asup;"Superfície de água";2016;2025;10;702;598;não;;;-21;0,0736;1;-11,8;-18,2;0,5;não;"estabilidade ou evidência insuficiente";"";completa
+5006903;"Porto Murtinho";MS;asup;"Superfície de água";2016;2025;10;10663;7877;não;;;-21;0,0736;1;-583,6;-987,6;51,33;não;"estabilidade ou evidência insuficiente";"";completa
+5007109;"Ribas do Rio Pardo";MS;asup;"Superfície de água";2016;2025;10;4748;5080;sim;;;17;0,152;1;46;-20,6;80,67;não;"comparabilidade comprometida";"";completa
+5007307;"Rio Negro";MS;asup;"Superfície de água";2016;2025;10;47;70;sim;;;9;0,474;1;3,125;-2,75;6,8;não;"comparabilidade comprometida";"";completa
+5007406;"Rio Verde de Mato Grosso";MS;asup;"Superfície de água";2016;2025;10;10305;5240;não;;;-21;0,0736;1;-752,4;-1481;77;não;"estabilidade ou evidência insuficiente";"";completa
+5007505;"Rochedo";MS;asup;"Superfície de água";2016;2025;10;163;182;sim;;;5;0,721;1;1,875;-5;6,2;não;"melhora descritiva";"";completa
+5007695;"São Gabriel do Oeste";MS;asup;"Superfície de água";2016;2025;10;617;670;sim;;;18;0,127;1;6;-5,333;12,25;não;"comparabilidade comprometida";"";completa
+5007901;"Sidrolândia";MS;asup;"Superfície de água";2016;2025;10;834;716;não;;;-21;0,0736;1;-13,33;-38,5;2;não;"estabilidade ou evidência insuficiente";"";completa
+5007935;"Sonora";MS;asup;"Superfície de água";2016;2025;10;1707;2158;não;;;3;0,858;1;29;-79,67;103;não;"estabilidade ou evidência insuficiente";"";completa
+5008008;"Terenos";MS;asup;"Superfície de água";2016;2025;10;541;541;sim;;;2;0,928;1;0,75;-9,667;10,75;não;"melhora descritiva";"";completa
+5100102;"Acorizal";MT;asup;"Superfície de água";2016;2025;10;405;461;sim;;;15;0,21;1;7,375;-1,667;12,4;não;"comparabilidade comprometida";"";completa
+5100300;"Alto Araguaia";MT;asup;"Superfície de água";2016;2025;10;525;448;não;;;-29;0,0123;1;-10,83;-17,75;-1;não;"estabilidade ou evidência insuficiente";"";completa
+5100409;"Alto Garças";MT;asup;"Superfície de água";2016;2025;10;69;88;sim;;;16;0,178;1;3,143;-1,5;5;não;"comparabilidade comprometida";"";completa
+5100508;"Alto Paraguai";MT;asup;"Superfície de água";2016;2025;10;399;396;não;;;-2;0,928;1;-0,3333;-12,75;6,667;não;"estabilidade ou evidência insuficiente";"";completa
+5100607;"Alto Taquari";MT;asup;"Superfície de água";2016;2025;10;81;83;não;;;-1;1;1;0;-1,5;1,25;não;"estabilidade ou evidência insuficiente";"";completa
+5101258;"Araputanga";MT;asup;"Superfície de água";2016;2025;10;125;147;sim;;;18;0,127;1;2,25;-1,333;5,75;não;"melhora descritiva";"";completa
+5101308;"Arenápolis";MT;asup;"Superfície de água";2016;2025;10;84;96;sim;;;6;0,653;1;1,333;-4;4,6;não;"melhora descritiva";"";completa
+5101605;"Barão de Melgaço";MT;asup;"Superfície de água";2016;2025;10;31603;28601;não;;;-9;0,474;1;-368,6;-1549;989;não;"estabilidade ou evidência insuficiente";"";completa
+5101704;"Barra do Bugres";MT;asup;"Superfície de água";2016;2025;10;2573;2759;sim;;;9;0,474;1;20,67;-27,5;48,4;não;"melhora descritiva";"";completa
+5102504;"Cáceres";MT;asup;"Superfície de água";2016;2025;10;259455;155892;não;;;-23;0,0491;1;-2,11e+04;-3,594e+04;-2106;não;"estabilidade ou evidência insuficiente";"";completa
+5102637;"Campo Novo do Parecis";MT;asup;"Superfície de água";2016;2025;10;395;556;sim;;;36;0,00167;1;20;7;26;não;"comparabilidade comprometida";"";completa
+5102678;"Campo Verde";MT;asup;"Superfície de água";2016;2025;10;356;351;sim;;;1;1;1;0,1667;-8;5,4;não;"melhora descritiva";"";completa
+5103007;"Chapada dos Guimarães";MT;asup;"Superfície de água";2016;2025;10;29067;28740;não;;;-5;0,721;1;-56,83;-348;137;não;"estabilidade ou evidência insuficiente";"";completa
+5103403;"Cuiabá";MT;asup;"Superfície de água";2016;2025;10;1655;1693;sim;;;11;0,371;1;4,25;-30,5;20;não;"melhora descritiva";"";completa
+5103437;"Curvelândia";MT;asup;"Superfície de água";2016;2025;10;321;276;não;;;-21;0,0736;1;-10;-23,6;2;não;"estabilidade ou evidência insuficiente";"";completa
+5103452;"Denise";MT;asup;"Superfície de água";2016;2025;10;285;300;sim;;;2;0,928;1;0,3333;-4;6,2;não;"melhora descritiva";"";completa
+5103502;"Diamantino";MT;asup;"Superfície de água";2016;2025;10;421;457;sim;;;5;0,721;1;4,286;-13;16,2;não;"melhora descritiva";"";completa
+5103601;"Dom Aquino";MT;asup;"Superfície de água";2016;2025;10;160;189;sim;;;13;0,283;1;4,4;-2,5;9,25;não;"comparabilidade comprometida";"";completa
+5103809;"Figueirópolis D'Oeste";MT;asup;"Superfície de água";2016;2025;10;592;583;não;;;-6;0,653;1;-1,857;-6,25;2;não;"estabilidade ou evidência insuficiente";"";completa
+5103957;"Glória D'Oeste";MT;asup;"Superfície de água";2016;2025;10;341;341;não;;;-15;0,207;1;-3,667;-7,2;1;não;"estabilidade ou evidência insuficiente";"";completa
+5104203;"Guiratinga";MT;asup;"Superfície de água";2016;2025;10;581;721;sim;;;9;0,474;1;18,62;-19,75;44,2;não;"comparabilidade comprometida";"";completa
+5104500;"Indiavaí";MT;asup;"Superfície de água";2016;2025;10;491;484;não;;;-9;0,467;1;-1,25;-4;1,857;não;"estabilidade ou evidência insuficiente";"";completa
+5104609;"Itiquira";MT;asup;"Superfície de água";2016;2025;10;5166;3696;não;;;-21;0,0736;1;-203,2;-371,5;12;não;"estabilidade ou evidência insuficiente";"";completa
+5104807;"Jaciara";MT;asup;"Superfície de água";2016;2025;10;338;344;sim;;;12;0,323;1;1,875;-9;5,4;não;"comparabilidade comprometida";"";completa
+5104906;"Jangada";MT;asup;"Superfície de água";2016;2025;10;289;348;sim;;;20;0,088;1;6;-0,5;9,4;não;"comparabilidade comprometida";"";completa
+5105002;"Jauru";MT;asup;"Superfície de água";2016;2025;10;402;380;não;;;-22;0,0566;1;-2,5;-5;0;não;"estabilidade ou evidência insuficiente";"";completa
+5105200;"Juscimeira";MT;asup;"Superfície de água";2016;2025;10;1252;1301;sim;;;21;0,0736;1;9,5;-3;12;não;"comparabilidade comprometida";"";completa
+5105234;"Lambari D'Oeste";MT;asup;"Superfície de água";2016;2025;10;824;881;não;;;-1;1;1;-0,25;-18,6;11,5;não;"estabilidade ou evidência insuficiente";"";completa
+5105507;"Vila Bela da Santíssima Trindade";MT;asup;"Superfície de água";2016;2025;10;10237;8131;não;;;-35;0,00236;1;-313,8;-461;-117,3;não;"estabilidade ou evidência insuficiente";"";completa
+5105622;"Mirassol d'Oeste";MT;asup;"Superfície de água";2016;2025;10;167;142;não;;;-16;0,178;1;-5,75;-11,8;2;não;"estabilidade ou evidência insuficiente";"";completa
+5105903;"Nobres";MT;asup;"Superfície de água";2016;2025;10;708;800;sim;;;13;0,283;1;13,5;-22;32,6;não;"comparabilidade comprometida";"";completa
+5106000;"Nortelândia";MT;asup;"Superfície de água";2016;2025;10;257;248;não;;;-9;0,541;1,368;-1,571;-8,333;3,4;não;"estabilidade ou evidência insuficiente";"";completa
+5106109;"Nossa Senhora do Livramento";MT;asup;"Superfície de água";2016;2025;10;8245;3839;não;;;-21;0,0736;1;-626,1;-1162;13;não;"estabilidade ou evidência insuficiente";"";completa
+5106208;"Nova Brasilândia";MT;asup;"Superfície de água";2016;2025;10;4789;4797;não;;;-3;0,858;1;-6;-89,25;48;não;"estabilidade ou evidência insuficiente";"";completa
+5106232;"Nova Olímpia";MT;asup;"Superfície de água";2016;2025;10;260;267;não;;;-4;0,788;1;-0,8333;-6,667;5;não;"estabilidade ou evidência insuficiente";"";completa
+5106372;"Pedra Preta";MT;asup;"Superfície de água";2016;2025;10;467;521;sim;;;12;0,323;1;10;-12;19,6;não;"comparabilidade comprometida";"";completa
+5106455;"Planalto da Serra";MT;asup;"Superfície de água";2016;2025;10;234;259;sim;;;11;0,371;1;3,5;-4;9,333;não;"melhora descritiva";"";completa
+5106505;"Poconé";MT;asup;"Superfície de água";2016;2025;10;116034;65897;não;;;-21;0,0736;1;-1,121e+04;-2,189e+04;1302;não;"estabilidade ou evidência insuficiente";"";completa
+5106752;"Pontes e Lacerda";MT;asup;"Superfície de água";2016;2025;10;538;584;sim;;;3;0,858;1;3,4;-34,4;36,67;não;"melhora descritiva";"";completa
+5106828;"Porto Esperidião";MT;asup;"Superfície de água";2016;2025;10;2311;1130;não;;;-31;0,00729;1;-142,7;-182,5;-83,5;não;"estabilidade ou evidência insuficiente";"";completa
+5106851;"Porto Estrela";MT;asup;"Superfície de água";2016;2025;10;846;875;não;;;3;0,858;1;0,6667;-8;9,8;não;"estabilidade ou evidência insuficiente";"";completa
+5107008;"Poxoréu";MT;asup;"Superfície de água";2016;2025;10;1476;1561;sim;;;5;0,721;1;11,38;-24,5;33,8;não;"comparabilidade comprometida";"";completa
+5107040;"Primavera do Leste";MT;asup;"Superfície de água";2016;2025;10;813;563;não;;;-39;0,000677;1;-27,78;-36,71;-20,75;não;"estabilidade ou evidência insuficiente";"";completa
+5107107;"São José dos Quatro Marcos";MT;asup;"Superfície de água";2016;2025;10;108;105;não;;;-8;0,53;1;-2,25;-5;5,333;não;"estabilidade ou evidência insuficiente";"";completa
+5107156;"Reserva do Cabaçal";MT;asup;"Superfície de água";2016;2025;10;8;29;não;;;27;0,0181;1;2,75;0,5;3,8;não;"estabilidade ou evidência insuficiente";"";completa
+5107206;"Rio Branco";MT;asup;"Superfície de água";2016;2025;10;45;78;sim;;;16;0,178;1;2,333;-1;6,5;não;"comparabilidade comprometida";"";completa
+5107263;"Santo Afonso";MT;asup;"Superfície de água";2016;2025;10;81;110;sim;;;20;0,088;1;2,833;-0,5;4,333;não;"comparabilidade comprometida";"";completa
+5107297;"São José do Povo";MT;asup;"Superfície de água";2016;2025;10;258;295;sim;;;16;0,178;1;5;-2;8,4;não;"comparabilidade comprometida";"";completa
+5107404;"São Pedro da Cipa";MT;asup;"Superfície de água";2016;2025;10;86;84;sim;;;4;0,788;1;0,5;-4;2,6;não;"melhora descritiva";"";completa
+5107602;"Rondonópolis";MT;asup;"Superfície de água";2016;2025;10;1857;1957;sim;;;19;0,107;1;16,71;-9;28;não;"comparabilidade comprometida";"";completa
+5107701;"Rosário Oeste";MT;asup;"Superfície de água";2016;2025;10;2703;2651;não;;;1;1;1;0,75;-58;19,75;não;"estabilidade ou evidência insuficiente";"";completa
+5107750;"Salto do Céu";MT;asup;"Superfície de água";2016;2025;10;106;134;sim;;;9;0,471;1;1;-1;5,333;não;"melhora descritiva";"";completa
+5107768;"Santa Rita do Trivelato";MT;asup;"Superfície de água";2016;2025;10;822;993;sim;;;25;0,0318;1;12;6;27;não;"comparabilidade comprometida";"";completa
+5107800;"Santo Antônio de Leverger";MT;asup;"Superfície de água";2016;2025;10;14905;10650;não;;;-15;0,21;1;-823;-1901;609,3;não;"estabilidade ou evidência insuficiente";"";completa
+5107958;"Tangará da Serra";MT;asup;"Superfície de água";2016;2025;10;1302;1568;sim;;;27;0,02;1;25,5;8;39,8;não;"comparabilidade comprometida";"";completa
+5108105;"Tesouro";MT;asup;"Superfície de água";2016;2025;10;970;1091;sim;;;7;0,592;1;17;-14,67;37,2;não;"comparabilidade comprometida";"";completa
+5108352;"Vale de São Domingos";MT;asup;"Superfície de água";2016;2025;10;394;402;sim;;;12;0,323;1;0,7143;-1,667;2,6;não;"melhora descritiva";"";completa
+5108402;"Várzea Grande";MT;asup;"Superfície de água";2016;2025;10;1327;1417;não;;;12;0,323;1;9,5;-7,667;33;não;"estabilidade ou evidência insuficiente";"";completa
+5108857;"Nova Marilândia";MT;asup;"Superfície de água";2016;2025;10;71;95;sim;;;31;0,00729;1;2,2;1;3,333;não;"melhora descritiva";"";completa
+5000252;"Alcinópolis";MS;vsec;"Vegetação em regeneração";2016;2025;10;13625;13564;não;;;-15;0,21;1;-62,5;-158,2;73;não;"estabilidade ou evidência insuficiente";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5000708;"Anastácio";MS;vsec;"Vegetação em regeneração";2016;2025;10;6665;5737;não;;;-35;0,00236;1;-98,71;-132,5;-46,5;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5000906;"Antônio João";MS;vsec;"Vegetação em regeneração";2016;2025;10;2628;2436;não;;;-43;0,000172;1;-24,5;-26,25;-21;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5001102;"Aquidauana";MS;vsec;"Vegetação em regeneração";2016;2025;10;13365;18597;sim;;;39;0,000677;1;550;384,8;644;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5001508;"Bandeirantes";MS;vsec;"Vegetação em regeneração";2016;2025;10;12159;11171;não;;;-41;0,000347;1;-120,7;-155,5;-93,2;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5002100;"Bela Vista";MS;vsec;"Vegetação em regeneração";2016;2025;10;6808;5945;não;;;-39;0,000677;1;-93;-115,3;-74;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5002159;"Bodoquena";MS;vsec;"Vegetação em regeneração";2016;2025;10;11089;10913;não;;;-23;0,0491;1;-69,67;-130,5;-1;não;"estabilidade ou evidência insuficiente";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5002209;"Bonito";MS;vsec;"Vegetação em regeneração";2016;2025;10;13387;14058;sim;;;23;0,0491;1;38;3;107;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5002605;"Camapuã";MS;vsec;"Vegetação em regeneração";2016;2025;10;29900;25702;não;;;-43;0,000172;1;-470,6;-530,6;-392,3;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5002704;"Campo Grande";MS;vsec;"Vegetação em regeneração";2016;2025;10;29950;27879;não;;;-33;0,00421;1;-256,7;-370,3;-185,9;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5002803;"Caracol";MS;vsec;"Vegetação em regeneração";2016;2025;10;5518;4755;não;;;-27;0,02;1;-69,14;-108,2;-27,25;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5003108;"Corguinho";MS;vsec;"Vegetação em regeneração";2016;2025;10;12083;14096;sim;;;43;0,000172;1;229,6;185,2;258,3;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5003207;"Corumbá";MS;vsec;"Vegetação em regeneração";2016;2025;10;18762;34424;sim;;;45;8,3e-05;1;1244;1106;1740;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5003256;"Costa Rica";MS;vsec;"Vegetação em regeneração";2016;2025;10;11942;10869;não;;;-23;0,0491;1;-115,3;-228,5;-9;não;"estabilidade ou evidência insuficiente";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5003306;"Coxim";MS;vsec;"Vegetação em regeneração";2016;2025;10;22053;21000;não;;;-25;0,0318;1;-159,5;-265,6;-24;não;"estabilidade ou evidência insuficiente";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5003488;"Dois Irmãos do Buriti";MS;vsec;"Vegetação em regeneração";2016;2025;10;7812;6143;não;;;-45;8,3e-05;1;-181;-200;-166;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5003900;"Figueirão";MS;vsec;"Vegetação em regeneração";2016;2025;10;21771;24397;sim;;;25;0,0318;1;203;66;395;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5004106;"Guia Lopes da Laguna";MS;vsec;"Vegetação em regeneração";2016;2025;10;2471;2130;não;;;-45;8,3e-05;1;-43,67;-53,67;-37,5;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5004908;"Jaraguari";MS;vsec;"Vegetação em regeneração";2016;2025;10;11832;11154;não;;;-45;8,3e-05;1;-67,57;-80,75;-58,2;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5005004;"Jardim";MS;vsec;"Vegetação em regeneração";2016;2025;10;3868;3653;não;;;-33;0,00421;1;-21,25;-35;-8,833;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5005202;"Ladário";MS;vsec;"Vegetação em regeneração";2016;2025;10;1105;1913;sim;;;43;0,000172;1;77;63,86;90,43;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5005400;"Maracaju";MS;vsec;"Vegetação em regeneração";2016;2025;10;9602;8806;não;;;-43;0,000172;1;-79;-91;-51,33;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5005608;"Miranda";MS;vsec;"Vegetação em regeneração";2016;2025;10;16625;20541;sim;;;41;0,000347;1;237;143;504;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5005806;"Nioaque";MS;vsec;"Vegetação em regeneração";2016;2025;10;6605;5612;não;;;-45;8,3e-05;1;-112;-124;-99,86;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5006408;"Pedro Gomes";MS;vsec;"Vegetação em regeneração";2016;2025;10;11617;11678;não;;;-5;0,721;1;-6,857;-94,8;57;não;"estabilidade ou evidência insuficiente";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5006606;"Ponta Porã";MS;vsec;"Vegetação em regeneração";2016;2025;10;11076;10117;não;;;-45;8,3e-05;1;-109,8;-117,8;-100,3;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5006903;"Porto Murtinho";MS;vsec;"Vegetação em regeneração";2016;2025;10;46325;53125;sim;;;23;0,0491;1;444,8;41,2;1144;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5007109;"Ribas do Rio Pardo";MS;vsec;"Vegetação em regeneração";2016;2025;10;65049;66503;não;;;-9;0,474;1;-185,3;-586;370;não;"estabilidade ou evidência insuficiente";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5007307;"Rio Negro";MS;vsec;"Vegetação em regeneração";2016;2025;10;9679;10728;sim;;;35;0,00236;1;100;60;145,7;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5007406;"Rio Verde de Mato Grosso";MS;vsec;"Vegetação em regeneração";2016;2025;10;26320;24801;não;;;-27;0,02;1;-202;-339,3;-70;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5007505;"Rochedo";MS;vsec;"Vegetação em regeneração";2016;2025;10;4058;3121;não;;;-43;0,000172;1;-114,3;-140,7;-96;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5007695;"São Gabriel do Oeste";MS;vsec;"Vegetação em regeneração";2016;2025;10;16722;13655;não;;;-45;8,3e-05;1;-351,7;-404,2;-303,5;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5007901;"Sidrolândia";MS;vsec;"Vegetação em regeneração";2016;2025;10;10920;9610;não;;;-45;8,3e-05;1;-152,7;-172,6;-133,6;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5007935;"Sonora";MS;vsec;"Vegetação em regeneração";2016;2025;10;17947;19091;sim;;;3;0,858;1;256,9;-1081;1483;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5008008;"Terenos";MS;vsec;"Vegetação em regeneração";2016;2025;10;8796;6877;não;;;-41;0,000347;1;-196,5;-279,3;-87,67;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5100102;"Acorizal";MT;vsec;"Vegetação em regeneração";2016;2025;10;4461;5466;sim;;;31;0,00729;1;170;48;232;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5100300;"Alto Araguaia";MT;vsec;"Vegetação em regeneração";2016;2025;10;33198;30158;não;;;-15;0,21;1;-475;-1131;272;não;"estabilidade ou evidência insuficiente";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5100409;"Alto Garças";MT;vsec;"Vegetação em regeneração";2016;2025;10;17377;17958;sim;;;11;0,371;1;141,7;-137,2;411;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5100508;"Alto Paraguai";MT;vsec;"Vegetação em regeneração";2016;2025;10;7847;7660;não;;;-21;0,0736;1;-62,2;-109;5;não;"estabilidade ou evidência insuficiente";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5100607;"Alto Taquari";MT;vsec;"Vegetação em regeneração";2016;2025;10;4699;4776;sim;;;1;1;1;8,556;-95,67;111;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5101258;"Araputanga";MT;vsec;"Vegetação em regeneração";2016;2025;10;2684;5293;sim;;;45;8,3e-05;1;223,8;140,6;323,8;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5101308;"Arenápolis";MT;vsec;"Vegetação em regeneração";2016;2025;10;1231;1499;sim;;;15;0,21;1;16,33;-10;38;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5101605;"Barão de Melgaço";MT;vsec;"Vegetação em regeneração";2016;2025;10;4419;9891;sim;;;39;0,000677;1;569,8;439;686,5;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5101704;"Barra do Bugres";MT;vsec;"Vegetação em regeneração";2016;2025;10;11032;14028;sim;;;41;0,000347;1;265;160;402,8;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5102504;"Cáceres";MT;vsec;"Vegetação em regeneração";2016;2025;10;20448;27517;sim;;;45;8,3e-05;1;674;353,5;905;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5102637;"Campo Novo do Parecis";MT;vsec;"Vegetação em regeneração";2016;2025;10;36605;35318;não;;;-43;0,000172;1;-156,4;-214;-102,5;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5102678;"Campo Verde";MT;vsec;"Vegetação em regeneração";2016;2025;10;13162;10888;não;;;-43;0,000172;1;-240;-280,7;-203;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5103007;"Chapada dos Guimarães";MT;vsec;"Vegetação em regeneração";2016;2025;10;48083;58274;sim;;;25;0,0318;1;1373;428,5;2498;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5103403;"Cuiabá";MT;vsec;"Vegetação em regeneração";2016;2025;10;23675;25222;sim;;;29;0,0123;1;248;105,5;559,6;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5103437;"Curvelândia";MT;vsec;"Vegetação em regeneração";2016;2025;10;636;629;não;;;-19;0,107;1;-5,4;-8,333;3;não;"estabilidade ou evidência insuficiente";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5103452;"Denise";MT;vsec;"Vegetação em regeneração";2016;2025;10;1937;2557;sim;;;23;0,0491;1;50,12;0,6;95;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5103502;"Diamantino";MT;vsec;"Vegetação em regeneração";2016;2025;10;19942;20102;sim;;;11;0,371;1;55,67;-48,75;111;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5103601;"Dom Aquino";MT;vsec;"Vegetação em regeneração";2016;2025;10;18879;12208;não;;;-45;8,3e-05;1;-833,4;-950,5;-688,5;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5103809;"Figueirópolis D'Oeste";MT;vsec;"Vegetação em regeneração";2016;2025;10;711;2145;sim;;;45;8,3e-05;1;110,9;88;161;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5103957;"Glória D'Oeste";MT;vsec;"Vegetação em regeneração";2016;2025;10;2046;2328;sim;;;17;0,152;1;31,33;-20;59,25;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5104203;"Guiratinga";MT;vsec;"Vegetação em regeneração";2016;2025;10;24929;26033;sim;;;17;0,152;1;125,5;-41;380;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5104500;"Indiavaí";MT;vsec;"Vegetação em regeneração";2016;2025;10;622;2198;sim;;;45;8,3e-05;1;151,3;115;189;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5104609;"Itiquira";MT;vsec;"Vegetação em regeneração";2016;2025;10;31387;30498;sim;;;1;1;1;16,5;-550,5;483;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5104807;"Jaciara";MT;vsec;"Vegetação em regeneração";2016;2025;10;11393;11308;não;;;-9;0,474;1;-42,12;-201,7;109,7;não;"estabilidade ou evidência insuficiente";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5104906;"Jangada";MT;vsec;"Vegetação em regeneração";2016;2025;10;7342;7473;sim;;;5;0,721;1;28;-142,5;177,7;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5105002;"Jauru";MT;vsec;"Vegetação em regeneração";2016;2025;10;1166;2254;sim;;;45;8,3e-05;1;97;77;129,3;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5105200;"Juscimeira";MT;vsec;"Vegetação em regeneração";2016;2025;10;13196;10513;não;;;-41;0,000347;1;-357,8;-435;-285;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5105234;"Lambari D'Oeste";MT;vsec;"Vegetação em regeneração";2016;2025;10;3790;7162;sim;;;41;0,000347;1;297,9;193,2;374,7;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5105507;"Vila Bela da Santíssima Trindade";MT;vsec;"Vegetação em regeneração";2016;2025;10;68430;54886;não;;;-39;0,000677;1;-2800;-3174;-1888;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5105622;"Mirassol d'Oeste";MT;vsec;"Vegetação em regeneração";2016;2025;10;1864;2073;não;;;-19;0,107;1;-36;-54,5;23,22;não;"estabilidade ou evidência insuficiente";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5105903;"Nobres";MT;vsec;"Vegetação em regeneração";2016;2025;10;11387;14295;sim;;;37;0,00128;1;350,6;179;480,7;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5106000;"Nortelândia";MT;vsec;"Vegetação em regeneração";2016;2025;10;3935;4543;sim;;;21;0,0736;1;35,57;-2,5;85;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5106109;"Nossa Senhora do Livramento";MT;vsec;"Vegetação em regeneração";2016;2025;10;32650;35975;sim;;;17;0,152;1;260,4;-30,67;693,5;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5106208;"Nova Brasilândia";MT;vsec;"Vegetação em regeneração";2016;2025;10;18842;23783;sim;;;39;0,000677;1;554,3;473,7;711;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5106232;"Nova Olímpia";MT;vsec;"Vegetação em regeneração";2016;2025;10;2228;3272;sim;;;37;0,00128;1;109,1;65,17;140;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5106372;"Pedra Preta";MT;vsec;"Vegetação em regeneração";2016;2025;10;15952;15147;não;;;-15;0,21;1;-51,83;-153,2;32,4;não;"estabilidade ou evidência insuficiente";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5106455;"Planalto da Serra";MT;vsec;"Vegetação em regeneração";2016;2025;10;12608;13039;sim;;;19;0,107;1;135,3;-29,71;259;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5106505;"Poconé";MT;vsec;"Vegetação em regeneração";2016;2025;10;20878;27059;sim;;;43;0,000172;1;712,2;626,8;844,7;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5106752;"Pontes e Lacerda";MT;vsec;"Vegetação em regeneração";2016;2025;10;32678;31101;não;;;-29;0,0123;1;-628,7;-1074;-186,5;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5106828;"Porto Esperidião";MT;vsec;"Vegetação em regeneração";2016;2025;10;9912;12725;sim;;;29;0,0123;1;299,2;240,5;346;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5106851;"Porto Estrela";MT;vsec;"Vegetação em regeneração";2016;2025;10;5898;6393;sim;;;16;0,173;1;13;-3,2;55,14;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5107008;"Poxoréu";MT;vsec;"Vegetação em regeneração";2016;2025;10;34201;31774;não;;;-7;0,592;1;-249,4;-694;405,3;não;"estabilidade ou evidência insuficiente";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5107040;"Primavera do Leste";MT;vsec;"Vegetação em regeneração";2016;2025;10;13951;12015;não;;;-23;0,0491;1;-328,2;-602,7;-10;não;"estabilidade ou evidência insuficiente";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5107107;"São José dos Quatro Marcos";MT;vsec;"Vegetação em regeneração";2016;2025;10;1595;2969;sim;;;45;8,3e-05;1;87,43;76,6;114,5;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5107156;"Reserva do Cabaçal";MT;vsec;"Vegetação em regeneração";2016;2025;10;3269;3944;sim;;;39;0,000677;1;108,3;77;116,2;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5107206;"Rio Branco";MT;vsec;"Vegetação em regeneração";2016;2025;10;1215;2062;sim;;;45;8,3e-05;1;71,2;61,25;94,11;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5107263;"Santo Afonso";MT;vsec;"Vegetação em regeneração";2016;2025;10;1157;2373;sim;;;37;0,00128;1;113,8;75,8;157;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5107297;"São José do Povo";MT;vsec;"Vegetação em regeneração";2016;2025;10;1293;1078;não;;;-11;0,371;1;-5;-27;4,333;não;"estabilidade ou evidência insuficiente";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5107404;"São Pedro da Cipa";MT;vsec;"Vegetação em regeneração";2016;2025;10;2391;1771;não;;;-43;0,000172;1;-68,25;-84;-56,4;sim;"deterioração";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5107602;"Rondonópolis";MT;vsec;"Vegetação em regeneração";2016;2025;10;17607;18219;sim;;;35;0,00236;1;163,2;67;201,3;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5107701;"Rosário Oeste";MT;vsec;"Vegetação em regeneração";2016;2025;10;34380;33817;não;;;1;1;1;3;-263,1;416,5;não;"estabilidade ou evidência insuficiente";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5107750;"Salto do Céu";MT;vsec;"Vegetação em regeneração";2016;2025;10;2871;6614;sim;;;45;8,3e-05;1;366,3;262,7;451,3;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5107768;"Santa Rita do Trivelato";MT;vsec;"Vegetação em regeneração";2016;2025;10;7444;7217;não;;;-23;0,0491;1;-106,8;-226,5;-20;não;"estabilidade ou evidência insuficiente";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5107800;"Santo Antônio de Leverger";MT;vsec;"Vegetação em regeneração";2016;2025;10;16995;30189;sim;;;45;8,3e-05;1;1346;1243;1467;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5107958;"Tangará da Serra";MT;vsec;"Vegetação em regeneração";2016;2025;10;55703;57131;não;;;5;0,721;1;94,67;-206,4;341;não;"estabilidade ou evidência insuficiente";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5108105;"Tesouro";MT;vsec;"Vegetação em regeneração";2016;2025;10;18950;17665;sim;;;3;0,858;1;49;-367;402,2;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5108352;"Vale de São Domingos";MT;vsec;"Vegetação em regeneração";2016;2025;10;5185;4278;sim;;;-3;0,858;1;-8;-114;35,5;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5108402;"Várzea Grande";MT;vsec;"Vegetação em regeneração";2016;2025;10;6809;7333;sim;;;3;0,858;1;7,25;-58;147;não;"melhora descritiva";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
+5108857;"Nova Marilândia";MT;vsec;"Vegetação em regeneração";2016;2025;10;3503;6719;sim;;;43;0,000172;1;328,3;242,5;433;sim;"melhora com evidência estatística";"Erros dos mapas anuais geram falsos eventos de regeneração.";completa
 5000252;"Alcinópolis";MS;alfa;"Gente que sabe ler e escrever";2010;2022;2;88,96;91,26;sim;;;;;;;;;sem teste;"melhora descritiva";"";completa
 5000708;"Anastácio";MS;alfa;"Gente que sabe ler e escrever";2010;2022;2;88,46;91,02;sim;;;;;;;;;sem teste;"melhora descritiva";"";completa
 5000906;"Antônio João";MS;alfa;"Gente que sabe ler e escrever";2010;2022;2;86,55;89,2;sim;;;;;;;;;sem teste;"melhora descritiva";"";completa

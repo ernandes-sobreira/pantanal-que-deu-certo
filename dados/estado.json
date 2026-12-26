@@ -19,6 +19,11 @@
    "ok": true,
    "lido_em": "2026-12-26",
    "series": 94
+  },
+  "mapbiomas": {
+   "ok": true,
+   "lido_em": "2026-12-26",
+   "series": 376
   }
  },
  "conferido_em": "2026-12-26"
