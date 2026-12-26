@@ -18,7 +18,8 @@ export async function ibgePesquisas(get, ids, inds) {
       const o = out[p[0]] = out[p[0]] || {};
       for (const x of it.res || []) {
         const id = c6[String(x.localidade).slice(0, 6)]; if (!id) continue;
-        const s = {}; for (const y in x.res || {}) { const v = x.res[y]; if (v !== null && NUM.test(String(v))) s[y] = +v; }
+        // Mesma leitura da página: a API traz alguns anos com vírgula decimal.
+        const s = {}; for (const y in x.res || {}) { const f = parseFloat(String(x.res[y]).replace(',', '.')); if (isFinite(f)) s[y] = f; }
         if (Object.keys(s).length) o[id] = s;
       }
     }
