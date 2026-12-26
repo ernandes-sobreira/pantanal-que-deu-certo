@@ -1,21 +1,16 @@
 // Sonda temporária: testa a leitura do SINASC no TabNet e compara com a cópia salva. Grava dados/sonda.txt.
 import fs from 'node:fs';
-import { sinascEstado } from './sinasc.mjs';
+import { sinascEstado, origem } from './sinasc.mjs';
 const out = []; const diz = s => { out.push(s); console.log(s); };
 const anos = []; for (let y = 2011; y <= 2025; y++) anos.push(y);
 const salvo = {};
 for (const l of fs.readFileSync('fontes/sinasc/all.txt', 'utf8').trim().split('\n')) {
   const p = l.split(' '); for (const s of p.slice(1)) (salvo[p[0].slice(1)] = salvo[p[0].slice(1)] || {})[s[0]] = Object.fromEntries(s.slice(1).split(',').map(q => [2000 + +q.split(':')[0], +q.split(':')[1]]));
 }
-// Diagnóstico de rede: o que responde a partir do GitHub
-for (const u of ['https://tabnet.datasus.gov.br/cgi/deftohtm.exe?sinasc/cnv/nvmt.def', 'http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sinasc/cnv/nvmt.def', 'https://datasus.saude.gov.br/', 'https://terrabrasilis.dpi.inpe.br/app/prodes/dashboard/deforestation/files/config/loinames/prodes_pantanal.json']) {
-  const t0 = Date.now();
-  try { const r = await fetch(u, { signal: AbortSignal.timeout(40000), headers: { 'user-agent': 'Mozilla/5.0' } }); const b = await r.arrayBuffer(); diz('rede ' + u.slice(0, 60) + ' -> ' + r.status + ' ' + b.byteLength + ' bytes em ' + (Date.now() - t0) + ' ms'); }
-  catch (e) { diz('rede ' + u.slice(0, 60) + ' -> ERRO ' + String(e.message || e) + (e.cause ? ' | ' + (e.cause.code || '') + ' ' + String(e.cause.message || e.cause).slice(0, 140) : '') + ' em ' + (Date.now() - t0) + ' ms'); }
-}
 for (const uf of ['MT', 'MS']) {
   try {
     const r = await sinascEstado(uf, anos);
+    diz(uf + ' origem ' + origem);
     diz(uf + ' campos ' + r.escolhas.campos + ' consultas ' + r.escolhas.cCons + ' = ' + r.escolhas.v7 + ' | idade ' + r.escolhas.cIdade + ' = ' + r.escolhas.vAd);
     diz(uf + ' municípios: total ' + Object.keys(r.total).length + ', cons7 ' + Object.keys(r.cons7).length + ', adol ' + Object.keys(r.adol).length + ' | anos ' + Object.keys(Object.values(r.total)[0]).join(','));
     let ig = 0, dif = 0, pior = '', mx = 0;

@@ -3,18 +3,25 @@
 // O formulário é lido da própria página, para os nomes dos campos não ficarem fixos aqui.
 const UA = { 'user-agent': 'Mozilla/5.0 (compatible; pantanal-que-deu-certo; rotina de dados abertos)' };
 const DEF = { MT: 'sinasc/cnv/nvmt.def', MS: 'sinasc/cnv/nvms.def' };
-const BASE = 'https://tabnet.datasus.gov.br/cgi/';
+// O TabNet nem sempre aceita conexão segura a partir do GitHub. A rotina tenta https e, se não conectar, usa http.
+// Os dados são públicos, e a leitura é conferida contra a cópia anterior e pelos testes.
+const BASES = ['https://tabnet.datasus.gov.br/cgi/', 'http://tabnet.datasus.gov.br/cgi/'];
+export let origem = null;
 const latin1 = buf => new TextDecoder('latin1').decode(buf);
 const enc = s => [...String(s)].map(c => /[A-Za-z0-9_.\-*]/.test(c) ? c : c === ' ' ? '+' : '%' + (c.charCodeAt(0) < 256 ? c.charCodeAt(0) : 63).toString(16).toUpperCase().padStart(2, '0')).join('');
 const limpa = s => s.replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
-async function pede(url, opt = {}, vezes = 7) {
+async function pede(caminho, opt = {}, vezes = 4) {
   let erro;
   for (let i = 0; i < vezes; i++) {
-    try {
-      const r = await fetch(url, { ...opt, headers: { ...UA, ...(opt.headers || {}) }, signal: AbortSignal.timeout(120000) });
-      if (!r.ok) throw new Error('HTTP ' + r.status);
-      return latin1(await r.arrayBuffer());
-    } catch (e) { erro = new Error(String(e.message || e) + (e.cause ? ' | causa: ' + (e.cause.code || '') + ' ' + String(e.cause.message || e.cause).slice(0, 160) : '')); await new Promise(r => setTimeout(r, 3000 * (i + 1))); }
+    for (const base of (origem ? [origem] : BASES)) {
+      try {
+        const h = { ...UA, ...(opt.headers || {}) }; if (opt.method === 'POST') h.referer = base + 'deftohtm.exe?' + caminho.split('?')[1];
+        const r = await fetch(base + caminho, { ...opt, headers: h, signal: AbortSignal.timeout(180000) });
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        const t = latin1(await r.arrayBuffer()); origem = base; return t;
+      } catch (e) { erro = new Error(String(e.message || e) + (e.cause ? ' | causa: ' + (e.cause.code || '') + ' ' + String(e.cause.message || e.cause).slice(0, 160) : '')); }
+    }
+    await new Promise(r => setTimeout(r, 4000 * (i + 1)));
   }
   throw erro;
 }
@@ -65,15 +72,15 @@ export function tabela(html) {
 }
 // Lê as três tabelas de um estado. Devolve {total, cons7, adol, escolhas}
 export async function sinascEstado(uf, anos) {
-  const html = await pede(BASE + 'deftohtm.exe?' + DEF[uf]);
+  const html = await pede('deftohtm.exe?' + DEF[uf]);
   const F = formulario(html);
   const cCons = Object.keys(F).find(n => /^S.*Cons/i.test(n)), cIdade = Object.keys(F).find(n => /^SIdade_da_m/i.test(n));
   if (!cCons || !cIdade) throw new Error('campos de consultas ou de idade da mãe não achados: ' + Object.keys(F).filter(n => /^S/.test(n)).join(' ').slice(0, 300));
   const v7 = F[cCons].opcoes.filter(o => /7\s*(ou|e)\s*mais|sete/i.test(o[1])).map(o => o[0]);
   const vAd = F[cIdade].opcoes.filter(o => /^(10 a 14|15 a 19)/i.test(o[1])).map(o => o[0]);
   if (v7.length !== 1 || vAd.length !== 2) throw new Error('opções inesperadas: consultas ' + JSON.stringify(F[cCons].opcoes) + ' idade ' + JSON.stringify(F[cIdade].opcoes.slice(0, 8)));
-  const url = BASE + 'tabcgi.exe?' + DEF[uf], h = { 'content-type': 'application/x-www-form-urlencoded', referer: BASE + 'deftohtm.exe?' + DEF[uf] };
-  const manda = async filtros => tabela(await pede(url, { method: 'POST', headers: h, body: corpo(F, anos, filtros) }));
+  const h = { 'content-type': 'application/x-www-form-urlencoded' };
+  const manda = async filtros => tabela(await pede('tabcgi.exe?' + DEF[uf], { method: 'POST', headers: h, body: corpo(F, anos, filtros) }));
   const total = await manda({});
   const cons7 = await manda({ [cCons]: v7 });
   const adol = await manda({ [cIdade]: vAd });
