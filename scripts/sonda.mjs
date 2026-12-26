@@ -13,6 +13,11 @@ for (const uf of ['MT', 'MS']) {
     diz(uf + ' origem ' + origem);
     diz(uf + ' campos ' + r.escolhas.campos + ' consultas ' + r.escolhas.cCons + ' = ' + r.escolhas.v7 + ' | idade ' + r.escolhas.cIdade + ' = ' + r.escolhas.vAd);
     diz(uf + ' municípios: total ' + Object.keys(r.total).length + ', cons7 ' + Object.keys(r.cons7).length + ', adol ' + Object.keys(r.adol).length + ' | anos ' + Object.keys(Object.values(r.total)[0]).join(','));
+    diz('   opções de consultas: ' + r.F[r.escolhas.cCons].opcoes.map(o => o[0] + '~' + o[1]).join(' ; ').slice(0, 400));
+    diz('   opções de idade: ' + r.F[r.escolhas.cIdade].opcoes.slice(0, 9).map(o => o[0] + '~' + o[1]).join(' ; ').slice(0, 400));
+    diz('   campos S: ' + Object.keys(r.F).filter(n => /^S/.test(n)).join(' ').slice(0, 700));
+    { const c = uf === 'MT' ? '510250' : '500320'; const f = t => [2011, 2012, 2013, 2023, 2024, 2025].map(y => y + ':' + (t[c] || {})[y]).join(' ');
+      diz('   ' + c + ' total ' + f(r.total) + ' | cons7 ' + f(r.cons7) + ' | adol ' + f(r.adol) + ' | salvo ' + JSON.stringify(salvo[Object.keys(salvo).find(i => i.startsWith(c))] || {})); }
     let ig = 0, dif = 0, pior = '', mx = 0;
     for (const id in salvo) {
       const c = id.slice(0, 6); if (!r.total[c]) continue;
