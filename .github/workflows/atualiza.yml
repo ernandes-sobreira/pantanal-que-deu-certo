@@ -5,13 +5,12 @@ on:
     # Dia 12 de cada mês, 09h17 UTC. O IPCA do mês anterior sai por volta do dia 10.
     - cron: '17 9 12 * *'
   workflow_dispatch:
-  # Também roda quando a rotina, os programas ou as fontes mudam na versão principal.
+  # Também roda quando a rotina ou os programas dela mudam na versão principal.
   # O commit da própria rotina não dispara outra rodada.
   push:
     branches: [main]
     paths:
       - 'scripts/**'
-      - 'fontes/**'
       - '.github/workflows/atualiza.yml'
 
 permissions:

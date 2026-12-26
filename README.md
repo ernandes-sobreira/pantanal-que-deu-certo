@@ -21,8 +21,8 @@ Autor: Ernandes Sobreira Oliveira Junior (UNEMAT, Cáceres, MT).
 ## Como os dados se atualizam
 
 1. **A cada abertura da página.** Treze indicadores são lidos direto da API do IBGE: IDEB, mortalidade infantil, PIB per capita, pessoal ocupado, salário médio, receitas, creche, rebanho bovino, leite, mel, mandioca e peixe de cultivo.
-2. **Uma vez por mês.** No dia 12, a rotina relê o IBGE e o Banco Central (crédito do Pronaf), grava as séries completas em `dados/`, atualiza o IPCA, refaz as cópias salvas do IBGE, roda o teste de tendência e os testes automáticos e refaz o `index.html`. Se um teste falha, a rotina para e a página fica como estava. Também dá para rodar na hora, na aba Actions, em Atualiza os dados, botão Run workflow.
-3. **Cópias salvas.** Saneamento (SNIS), pré-natal e gravidez na adolescência (SINASC), área queimada, ar, água e vegetação secundária (MapBiomas), focos de calor e desmatamento (INPE) só mudam com nova leitura. A data de cada leitura está na página, em Dados e fontes, Origem e conferência.
+2. **Uma vez por mês.** No dia 12, a rotina relê o IBGE, o Banco Central (crédito do Pronaf) e o MapBiomas (área queimada, ar, água e vegetação secundária), grava as séries completas em `dados/`, atualiza o IPCA, refaz as cópias salvas do IBGE, roda o teste de tendência e os testes automáticos e refaz o `index.html`. Se um teste falha, a rotina para e a página fica como estava. Também dá para rodar na hora, na aba Actions, em Atualiza os dados, botão Run workflow. A rotina também roda sozinha quando um programa dela muda na versão principal.
+3. **Cópias salvas.** Saneamento (SNIS), pré-natal e gravidez na adolescência (SINASC), focos de calor e desmatamento (INPE) só mudam com nova leitura. A data de cada leitura está na página, em Dados e fontes, Origem e conferência.
 4. **Censo.** Os quatro indicadores do Censo comparam 2010 e 2022 e ficam fixos até o próximo.
 
 ## Como conferir
@@ -49,10 +49,10 @@ Passar na regra da página é melhora descritiva: o último valor ficou melhor q
 
 ## Limites
 
-- Para as fontes de cópia salva, os arquivos guardam só as séries que passaram na regra de melhora. As séries completas existem aqui para o IBGE e para o Pronaf.
+- Para as fontes de cópia salva, os arquivos guardam só as séries que passaram na regra de melhora. As séries completas existem aqui para o IBGE, o Pronaf e o MapBiomas.
 - `fontes/amb.txt` (focos de calor e desmatamento) veio de arquivos do INPE tratados em outro projeto do autor. Os arquivos brutos não estão neste repositório, e por isso `build_amb.py` fica só como registro do método.
-- Em 14 indicadores o repositório só tem as séries que passaram na regra. Neles não dá para dizer quantos municípios ficaram estáveis ou pioraram.
-- A auditoria de dezembro de 2026 deixou 44 itens pendentes. Eles estão em `auditoria/matriz.csv`.
+- Em 10 indicadores (SNIS, SINASC e INPE) o repositório só tem as séries que passaram na regra. Neles não dá para dizer quantos municípios ficaram estáveis ou pioraram.
+- A auditoria de dezembro de 2026 deixou 32 itens pendentes. Eles estão em `auditoria/matriz.csv`.
 - O mapa não tem relevo.
 
 ## Créditos

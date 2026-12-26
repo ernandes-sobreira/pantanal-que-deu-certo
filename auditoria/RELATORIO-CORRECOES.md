@@ -1,14 +1,14 @@
 # Relatório das correções
 
-Rodada de 25 de dezembro de 2026. A auditoria externa foi feita pelo ChatGPT com o pedido em `PROMPT-AUDITORIA.md`. Ela conferiu 232 itens: 136 fontes de casos e 96 séries de indicadores. Este relatório diz o que foi refeito depois dela. O detalhe de cada item está em `matriz.csv`.
+Rodada de 25 e 26 de dezembro de 2026. A auditoria externa foi feita pelo ChatGPT com o pedido em `PROMPT-AUDITORIA.md`. Ela conferiu 232 itens: 136 fontes de casos e 96 séries de indicadores. Este relatório diz o que foi refeito depois dela. O detalhe de cada item está em `matriz.csv`.
 
 ## Resumo
 
 | Situação | Itens |
 |---|---|
 | Corrigido | 65 |
-| Validado | 122 |
-| Pendente | 44 |
+| Validado | 134 |
+| Pendente | 32 |
 | Retirado | 1 |
 | Total | 232 |
 
@@ -53,6 +53,8 @@ A divergência do rebanho bovino, 54 contra 55, não era erro de conta. A págin
 ## Dados e rotina
 
 - A cópia salva das séries do IBGE passou a ser gerada de `dados/` (`fontes/build_ibge.py`). A página mostra o mesmo com ou sem a leitura ao vivo.
+- O MapBiomas entrou na rotina mensal, com a série completa dos 94 municípios para área queimada, ar, superfície de água e vegetação secundária (`dados/mapbiomas.csv`). A releitura confirmou as séries da página: área queimada e vegetação secundária são iguais valor por valor, e água e MP2,5 diferem em até 2%, porque a API devolve valores um pouco diferentes de uma consulta para outra. Com a releitura, um município a mais passou no ar e um na vegetação secundária.
+- As contagens citadas nas ressalvas do MapBiomas passaram a ser calculadas pela página.
 - Entraram os testes automáticos (`scripts/testes.py`). Se um falha, a rotina para.
 - Entrou `dados/indicadores.csv`, com fonte, endereço, regra e limites de cada indicador.
 - Entraram dois avisos nos indicadores: rede de esgoto não garante tratamento, e superfície de água não mede água disponível.
@@ -63,13 +65,13 @@ A regra da página continua a mesma. Entrou um teste de tendência por série, d
 
 | Grupo | Séries |
 |---|---|
-| Melhoras mostradas | 1.824 |
-| Tendência confirmada (Mann-Kendall, com correção para muitos testes) | 686 |
-| Testadas, sem confirmação | 562 |
+| Melhoras mostradas | 1.826 |
+| Tendência confirmada (Mann-Kendall, com correção para muitos testes por indicador) | 673 |
+| Testadas, sem confirmação | 577 |
 | Série curta, sem teste | 481 |
 | Comparação frágil | 95 |
 
-Nos 18 indicadores com série completa dos 94 municípios, o teste também mostra o outro lado: 341 séries estáveis ou sem evidência e 120 com piora confirmada. A piora se concentra em leite (56), rebanho (16), mandioca (13), mel (11) e peixe (9).
+Nos 22 indicadores com série completa dos 94 municípios, o teste também mostra o outro lado: 532 séries estáveis ou sem evidência e 137 com piora confirmada. A piora se concentra em leite (58), vegetação secundária (26), rebanho (18), peixe (9), mel (9) e mandioca (7).
 
 Sensibilidade: 77 melhoras não passariam sem o primeiro ano da série, e 124 não passariam sem o último. Nos focos de calor são 36 das 55.
 
@@ -79,14 +81,16 @@ Sensibilidade: 77 melhoras não passariam sem o primeiro ano da série, e 124 n�
 |---|---|---|
 | Casos | 68 | 67 |
 | Casos com resultado medido | 16 | 11, como efeito em estudo ou resultado observado |
-| Melhoras na cópia salva | 1.825 | 1.824, igual à leitura ao vivo |
-| Melhoras com tendência confirmada | sem teste | 686 |
+| Melhoras na cópia salva | 1.825 | 1.826, igual à leitura ao vivo |
+| Melhoras com tendência confirmada | sem teste | 673 |
+| Indicadores com série completa no repositório | 18 | 22 |
+| Indicadores atualizados pela rotina | 14 | 18 |
 | Testes automáticos | nenhum | 8 grupos |
 | Fontes de casos com endereço | 130 | 133 |
 
 ## O que ficou pendente
 
-1. Vinte e quatro séries sem conferência no portal de origem: seis do INPE, seis do SINASC e doze do MapBiomas. Para elas falta também gravar a série completa dos 94 municípios, e não só as que passaram.
+1. Doze séries sem conferência no portal de origem: seis do INPE e seis do SINASC. Para SNIS, SINASC e INPE falta também gravar a série completa dos 94 municípios, e não só as que passaram.
 2. Vinte fontes de casos que nenhum leitor automático abriu. A lista está em `matriz.csv`, com o motivo.
 3. Focos de calor não têm data de leitura registrada. A série veio de outro projeto do autor.
 4. Parque Estadual Dom Osório Stoffel ainda usa a Wikipedia. Três unidades federais usam só o serviço de mapas do ICMBio.

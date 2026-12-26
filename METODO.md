@@ -80,8 +80,8 @@ Meta não é resultado. Quando a fonte traz uma meta, o texto diz que é meta.
 
 A rotina mensal (`.github/workflows/atualiza.yml`) faz, nesta ordem:
 
-1. `scripts/atualiza.mjs` lê o IBGE e o Banco Central e grava as séries completas em `dados/`.
-2. `fontes/build_ibge.py` refaz as cópias salvas do IBGE a partir de `dados/`. Assim a página mostra o mesmo com ou sem a leitura ao vivo.
+1. `scripts/atualiza.mjs` lê o IBGE, o Banco Central e o MapBiomas e grava as séries completas em `dados/`.
+2. `fontes/build_ibge.py` e `fontes/build_mapb.py` refazem as cópias salvas do IBGE e do MapBiomas a partir de `dados/`. Assim a página mostra o mesmo com ou sem a leitura ao vivo.
 3. `fontes/build_packs.py` monta os pacotes das demais fontes.
 4. `scripts/tendencias.py` roda o teste de tendência.
 5. `fontes/gen3.py` monta a página.
@@ -98,6 +98,8 @@ O que os testes conferem:
 - A página montada não tem marcador vazio.
 - As cópias salvas à mão não mudam sem registro (`dados/arquivos_fixos.json`).
 - Mudanças desde a rotina anterior vão para `dados/mudancas.txt`. Se uma fonte perde mais de 10 séries, a rotina para.
+
+Algumas ressalvas dos cartões citam contagens, como quantos municípios têm degrau na água. Quando a contagem de um indicador muda, o aviso sai em `dados/mudancas.txt` e a frase precisa ser revista.
 
 Mudança de método numa fonte não é detectada por teste automático. O sinal disponível é a mudança no número de séries ou de anos.
 

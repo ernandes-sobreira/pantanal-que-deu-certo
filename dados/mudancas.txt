@@ -1,8 +1,2 @@
-Mudanças desde a rotina anterior, em 2026-12-26
-queim: series_no_repositorio foi de 47 para 94
-pm: series_no_repositorio foi de 28 para 94
-pm: passaram_na_regra foi de 28 para 29
-asup: series_no_repositorio foi de 42 para 94
-vsec: series_no_repositorio foi de 49 para 94
-vsec: passaram_na_regra foi de 49 para 50
-vsec: deterioracao foi de 0 para 26
+Mudanças desde a rotina anterior, em 2026-12-25
+nenhuma
