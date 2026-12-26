@@ -14,10 +14,11 @@ confere(len(ids) == 94, "a malha não tem 94 municípios")
 ANO = datetime.date.today().year
 
 # 1. Séries completas em dados/: cabeçalho, municípios, duplicatas, valores impossíveis
-FAIXA = {"ideb_ai": (0, 10), "ideb_af": (0, 10), "mort": (0, 1000), "sal": (0, 60)}
-MINIMO = {"peixe": 80, "pronaf": 85}
+FAIXA = {"ideb_ai": (0, 10), "ideb_af": (0, 10), "mort": (0, 1000), "sal": (0, 60), "pm": (0, 500)}
+MINIMO = {"peixe": 80, "pronaf": 85, "queim": 90, "pm": 90, "asup": 90, "vsec": 90}
 vistos = {}
-for arq in ("ibge_pesquisas.csv", "ibge_agregados.csv", "pronaf.csv"):
+ARQS = ["ibge_pesquisas.csv", "ibge_agregados.csv", "pronaf.csv"] + (["mapbiomas.csv"] if os.path.exists(D + "/mapbiomas.csv") else [])
+for arq in ARQS:
     t = open(D + "/" + arq, "rb").read().decode("utf-8-sig")
     L = list(csv.reader(io.StringIO(t), delimiter=";"))
     confere(L[0] == ["codigo_ibge", "municipio", "uf", "indicador", "ano", "valor", "fonte"], arq + ": cabeçalho mudou")
@@ -106,6 +107,8 @@ if os.path.exists(p):
 
 # 7. Cópias salvas à mão não podem mudar sem registro
 FIXOS = ["amb.txt", "snis/all.txt", "sinasc/all.txt", "mapb/fogo.txt", "mapb/pm.txt", "mapb/agua.txt", "mapb/vsec.txt", "censo/all.txt", "prodes/all.txt"]
+if os.path.exists(D + "/mapbiomas.csv"):
+    FIXOS = [f for f in FIXOS if not f.startswith("mapb/")]
 agora = {f: hashlib.sha256(open(F + "/" + f, "rb").read()).hexdigest() for f in FIXOS}
 reg = D + "/arquivos_fixos.json"
 if "--registra" in sys.argv or not os.path.exists(reg):
@@ -113,7 +116,7 @@ if "--registra" in sys.argv or not os.path.exists(reg):
 else:
     antes = json.load(open(reg, encoding="utf-8"))
     for f in FIXOS:
-        confere(antes.get(f) == agora[f], "a cópia salva " + f + " mudou sem registro. Se a nova leitura foi conferida, rode testes.py com --registra")
+        confere(antes.get(f) == agora[f] or f not in antes, "a cópia salva " + f + " mudou sem registro. Se a nova leitura foi conferida, rode testes.py com --registra")
 
 # 8. Mudanças desde a última rotina: avisa, e para se uma fonte perdeu muitas séries
 def resumo(txt):

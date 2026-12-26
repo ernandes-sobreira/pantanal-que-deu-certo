@@ -101,3 +101,48 @@ export function linhasPronaf(series, ate) {
   }
   return out;
 }
+
+// MapBiomas, API da plataforma: área queimada, superfície de água e vegetação secundária em hectares, e MP2,5 em média anual.
+// Os municípios são a categoria 230 de territories. A consulta pede um parâmetro year para cada ano.
+const MB = 'https://prd.plataforma.mapbiomas.org/api/v1/brazil/', MBH = { 'tenant-id': 'mapbiomas' };
+export const MAPBIOMAS = {
+  queim: { rota: 'statistics/area', sub: 'fogo-copia-1h7mac_annual-t5v51p', leg: 'total-burned-2yo2gt', px: 1, zero: 1, nome: 'MapBiomas Fogo, área queimada anual, hectares' },
+  pm: { rota: 'statistics/subtheme', sub: 'atmosfera-copia-pv0jeu_annual-fine-particulate-matter-pm2-5-59as8a', leg: 'annual-fine-particulate-matter-pm2-5-9uj0g6', media: 1, nome: 'MapBiomas Atmosfera, MP2,5 médio anual, microgramas por metro cúbico' },
+  asup: { rota: 'statistics/area', sub: 'water_water_surface', leg: 'water_water_surface_mapbiomas_water_surface', px: 1, nome: 'MapBiomas Água, superfície de água, hectares' },
+  vsec: { rota: 'statistics/area', sub: 'secondary-vegetation-copy-t41ydh_consolidada-hy4k1a', leg: 'secondary-vegetation-wqxz3s', px: 3, nome: 'MapBiomas, vegetação secundária, hectares' },
+};
+const semAcento = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+// Acha o território pelo nome com a UF. Devolve o identificador, ou null.
+export async function mapbTerritorio(get, nome, uf) {
+  const alvo = semAcento(nome + ' - ' + uf);
+  for (const busca of [nome + ' - ' + uf, nome]) for (let pg = 1; pg <= 6; pg++) {
+    const j = JSON.parse(await get(MB + 'territories?categoryId=230&page=' + pg + '&search=' + encodeURIComponent(busca), 5, MBH));
+    const m = (j.territories || []).filter(t => semAcento(t.name) === alvo);
+    if (m.length === 1) return m[0].id;
+    if (m.length > 1) throw new Error('mais de um território para ' + nome + ' - ' + uf);
+    if (pg >= (j.numberOfPages || 1)) break;
+  }
+  return null;
+}
+// Série anual de um território. Devolve {ano: valor}. Consulta lenta vira tarefa: espera a tarefa e repete.
+export async function mapbSerie(get, espera, tid, k, de, ate) {
+  const a = MAPBIOMAS[k]; let anos = ''; for (let y = de; y <= ate; y++) anos += '&year=' + y;
+  const url = MB + a.rota + '?territoryId=' + tid + '&subthemeKey=' + a.sub + '&legendKey=' + a.leg + (a.px ? '&pixelValue=' + a.px : '') + (a.media ? '&statMethod=mean' : '') + anos;
+  for (let vez = 0; vez < 10; vez++) {
+    const j = JSON.parse(await get(url, 5, MBH));
+    if (Array.isArray(j.statistic)) {
+      const o = {};
+      for (const s of j.statistic) {
+        const y = Array.isArray(s.year) ? s.year[0] : s.year; let v;
+        if (a.px) { const it = (s.items || []).find(i => i.pixelValue === a.px); v = it ? it.value : undefined; }
+        else v = s.items && s.items.length ? s.items[0].value : s.total;
+        if (typeof v === 'number' && isFinite(v) && y >= de && y <= ate) o[y] = v;
+      }
+      return o;
+    }
+    const tarefa = j.taskID || j.taskId || j.task_id || (j.task && j.task.id);
+    if (!tarefa) throw new Error('resposta sem estatística e sem tarefa: ' + JSON.stringify(j).slice(0, 120));
+    for (let w = 0; w < 36; w++) { await espera(5000); const r = await get(MB + 'statistics/task/' + tarefa, 3, MBH); if (/success/i.test(r)) break; if (/fail|error/i.test(r)) throw new Error('a tarefa do MapBiomas falhou'); }
+  }
+  throw new Error('a tarefa do MapBiomas não terminou');
+}

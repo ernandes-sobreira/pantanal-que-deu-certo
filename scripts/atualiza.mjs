@@ -2,17 +2,17 @@
 // e atualiza os arquivos de fontes/ que a montagem da página usa. Roda com Node 20, sem dependências.
 // Uma fonte que falha não derruba as outras: o arquivo antigo fica como está e o erro vai para dados/log.txt.
 import fs from 'node:fs';
-import { ibgePesquisas, ibgeAgregado, AGREGADOS, ipcaMedias, pronafMunicipio, linhasCreche, linhasPronaf } from './lib.mjs';
+import { ibgePesquisas, ibgeAgregado, AGREGADOS, ipcaMedias, pronafMunicipio, linhasCreche, linhasPronaf, MAPBIOMAS, mapbTerritorio, mapbSerie } from './lib.mjs';
 
 const F = 'fontes', D = 'dados';
 const log = [], diz = t => { log.push(t); console.log(t); };
 const espera = ms => new Promise(r => setTimeout(r, ms));
-async function get(url, vezes = 5) {
+async function get(url, vezes = 5, extra = {}) {
   let erro;
   for (let k = 0; k < vezes; k++) {
     const c = new AbortController(), t = setTimeout(() => c.abort(), 180000);
     try {
-      const r = await fetch(url, { signal: c.signal, headers: { 'user-agent': 'pantanal-que-deu-certo (rotina de dados abertos)' } });
+      const r = await fetch(url, { signal: c.signal, headers: { 'user-agent': 'pantanal-que-deu-certo (rotina de dados abertos)', ...extra } });
       const x = await r.text(); clearTimeout(t);
       if (r.ok) return x;
       erro = new Error('HTTP ' + r.status + ' em ' + url.slice(0, 110));
@@ -78,6 +78,42 @@ await fonte('pronaf', async () => {
   guarda('pronaf.csv', 'pronaf', S, FONTE.pronaf);
   fs.writeFileSync(F + '/pronaf/all.txt', linhasPronaf(S, ate).join('\n') + '\n'); lido['pronaf/all.txt'] = dia;
   return Object.keys(S).length;
+});
+
+// MapBiomas: séries completas dos 94 municípios, de 2016 ao último ano publicado.
+await fonte('mapbiomas', async () => {
+  const arqT = F + '/mapb/territorios.json', T = le(arqT, {});
+  for (const id of ids) if (!T[id]) { const t = await mapbTerritorio(get, CID[id].nome, CID[id].uf); if (t) T[id] = t; await espera(120); }
+  const faltam = ids.filter(i => !T[i]);
+  if (faltam.length) throw new Error('território do MapBiomas não achado: ' + faltam.join(' '));
+  fs.writeFileSync(arqT, JSON.stringify(T) + '\n');
+  const de = 2016, ate = ano - 1, S = {}; let n = 0;
+  for (const k of Object.keys(MAPBIOMAS)) {
+    S[k] = {}; let falhas = 0;
+    for (let i = 0; i < ids.length; i += 4) {
+      await Promise.all(ids.slice(i, i + 4).map(async id => {
+        try { const o = await mapbSerie(get, espera, T[id], k, de, ate); if (Object.keys(o).length) S[k][id] = o; }
+        catch (e) { falhas++; diz('       mapbiomas ' + k + ' ' + id + ': ' + String(e.message || e).slice(0, 160)); }
+      }));
+      if (falhas > 4) throw new Error('muitas falhas no MapBiomas em ' + k);
+      await espera(150);
+    }
+    const cont = {}; for (const id in S[k]) for (const y in S[k][id]) cont[y] = (cont[y] || 0) + 1;
+    const cheios = Object.keys(cont).filter(y => cont[y] >= 40).map(Number);
+    if (!cheios.length) throw new Error('MapBiomas sem dado em ' + k);
+    const ult = Math.max(...cheios);
+    for (const id of ids) {
+      const o = S[k][id] = S[k][id] || {};
+      for (const y of Object.keys(o)) if (+y > ult) delete o[y];
+      if (MAPBIOMAS[k].zero) for (let y = de; y <= ult; y++) if (o[y] === undefined) o[y] = 0;
+      if (!Object.keys(o).length) delete S[k][id];
+    }
+    if (falhas || Object.keys(S[k]).length < 90) throw new Error('MapBiomas incompleto em ' + k + ': ' + Object.keys(S[k]).length + ' municípios, ' + falhas + ' falhas');
+    n += Object.keys(S[k]).length;
+  }
+  for (const k of Object.keys(MAPBIOMAS)) guarda('mapbiomas.csv', k, S[k], MAPBIOMAS[k].nome + ', API da plataforma MapBiomas Brasil');
+  for (const f of ['mapb/fogo.txt', 'mapb/pm.txt', 'mapb/agua.txt', 'mapb/vsec.txt']) lido[f] = dia;
+  return n;
 });
 
 fs.mkdirSync(D, { recursive: true });

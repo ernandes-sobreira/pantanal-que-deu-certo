@@ -47,7 +47,7 @@ for fn,k in (("fogo.txt","q"),("pm.txt","u"),("agua.txt","w"),("vsec.txt","v")):
     for l in open(f,encoding="utf-8").read().strip().split("\n"):
         p=l.split(" ");assert re.fullmatch(r"m\d{7}",p[0]) and p[0][1:] in ids and len(p)==2 and p[1][0]==k,l
         qs=p[1][1:].split(",");y=[int(q.split(":")[0]) for q in qs];v=[float(q.split(":")[1]) for q in qs]
-        assert y==list(range(16,26)) and (sum(v[5:])>sum(v[:5]) if k in "wv" else sum(v[5:])<sum(v[:5])),l
+        assert len(y)==10 and y==list(range(y[0],y[0]+10)) and (sum(v[5:])>sum(v[:5]) if k in "wv" else sum(v[5:])<sum(v[:5])),l
         M.setdefault(p[0][1:],[]).append(p[1])
 open(B+"/mapb.txt","w",encoding="utf-8").write("\n".join(i+" "+" ".join(M[i]) for i in sorted(M))+"\n")
 n={k:sum(1 for i in M for s in M[i] if s[0]==k) for k in "quwv"}

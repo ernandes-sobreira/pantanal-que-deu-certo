@@ -10,7 +10,7 @@
 5002605;"Camapuã";MS;fogo;"Focos de calor";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
 5002704;"Campo Grande";MS;fogo;"Focos de calor";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
 5002803;"Caracol";MS;fogo;"Focos de calor";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5003108;"Corguinho";MS;fogo;"Focos de calor";2003;2025;23;18;2;sim;;sim;-88;0,0214;1;-0,6;-1,056;-0,1429;sim;"melhora com evidência estatística";"";só as que passaram
+5003108;"Corguinho";MS;fogo;"Focos de calor";2003;2025;23;18;2;sim;;sim;-88;0,0214;1;-0,6;-1,056;-0,1429;não;"melhora descritiva";"";só as que passaram
 5003207;"Corumbá";MS;fogo;"Focos de calor";2003;2025;23;1526;354;sim;;não;-21;0,597;1;-42;-181,8;138,5;não;"melhora descritiva";"";só as que passaram
 5003256;"Costa Rica";MS;fogo;"Focos de calor";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
 5003306;"Coxim";MS;fogo;"Focos de calor";2003;2025;23;159;31;sim;;sim;-95;0,013;1;-2,55;-6;-0,4545;sim;"melhora com evidência estatística";"";só as que passaram
@@ -28,7 +28,7 @@
 5006903;"Porto Murtinho";MS;fogo;"Focos de calor";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
 5007109;"Ribas do Rio Pardo";MS;fogo;"Focos de calor";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
 5007307;"Rio Negro";MS;fogo;"Focos de calor";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5007406;"Rio Verde de Mato Grosso";MS;fogo;"Focos de calor";2003;2025;23;184;21;sim;;sim;-89;0,02;1;-4,333;-8,833;-0,5714;sim;"melhora com evidência estatística";"";só as que passaram
+5007406;"Rio Verde de Mato Grosso";MS;fogo;"Focos de calor";2003;2025;23;184;21;sim;;sim;-89;0,02;1;-4,333;-8,833;-0,5714;não;"melhora descritiva";"";só as que passaram
 5007505;"Rochedo";MS;fogo;"Focos de calor";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
 5007695;"São Gabriel do Oeste";MS;fogo;"Focos de calor";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
 5007901;"Sidrolândia";MS;fogo;"Focos de calor";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
@@ -70,7 +70,7 @@
 5106208;"Nova Brasilândia";MT;fogo;"Focos de calor";2003;2025;23;122;51;sim;;não;-79;0,0391;1;-3,222;-7,158;0;não;"melhora descritiva";"";só as que passaram
 5106232;"Nova Olímpia";MT;fogo;"Focos de calor";2003;2025;23;83;9;sim;;não;-46;0,234;1;-0,6667;-1,8;0,5385;não;"melhora descritiva";"";só as que passaram
 5106372;"Pedra Preta";MT;fogo;"Focos de calor";2003;2025;23;114;3;sim;;não;-85;0,0264;1;-2,556;-5,556;-0,5556;não;"melhora descritiva";"";só as que passaram
-5106455;"Planalto da Serra";MT;fogo;"Focos de calor";2003;2025;23;101;30;sim;;sim;-109;0,0213;1,536;-2,5;-5,4;-0,3636;sim;"melhora com evidência estatística";"";só as que passaram
+5106455;"Planalto da Serra";MT;fogo;"Focos de calor";2003;2025;23;101;30;sim;;sim;-109;0,0213;1,536;-2,5;-5,4;-0,3636;não;"melhora descritiva";"";só as que passaram
 5106505;"Poconé";MT;fogo;"Focos de calor";2003;2025;23;230;42;sim;;não;9;0,833;1;4,25;-16,92;42,33;não;"melhora descritiva";"";só as que passaram
 5106752;"Pontes e Lacerda";MT;fogo;"Focos de calor";2003;2025;23;575;71;sim;;não;-83;0,0303;1;-15,05;-27,5;-0,8333;não;"melhora descritiva";"";só as que passaram
 5106828;"Porto Esperidião";MT;fogo;"Focos de calor";2003;2025;23;270;17;sim;;sim;-140;0,00024;1;-9;-13,12;-4,8;sim;"melhora com evidência estatística";"";só as que passaram
@@ -221,7 +221,7 @@
 5007695;"São Gabriel do Oeste";MS;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,9;5,9;sim;sim;sim;44;0,000786;1;0,1;0,05;0,125;sim;"melhora com evidência estatística";"";completa
 5007901;"Sidrolândia";MS;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,6;4,7;sim;sim;sim;26;0,0509;1;0,055;0;0,1;não;"melhora descritiva";"";completa
 5007935;"Sonora";MS;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,9;6,4;sim;sim;sim;47;0,000342;1;0,125;0,1;0,15;sim;"melhora com evidência estatística";"";completa
-5008008;"Terenos";MS;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,2;5,4;sim;sim;sim;29;0,0283;1;0,1071;0,025;0,2;não;"melhora descritiva";"";completa
+5008008;"Terenos";MS;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,2;5,4;sim;sim;sim;29;0,0283;1;0,1071;0,025;0,2;sim;"melhora com evidência estatística";"";completa
 5100102;"Acorizal";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;4,1;6;sim;sim;sim;40;0,00232;1;0,1;0,06667;0,2;sim;"melhora com evidência estatística";"";completa
 5100300;"Alto Araguaia";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;2,9;6,8;sim;sim;sim;42;0,00137;1;0,15;0,08333;0,2375;sim;"melhora com evidência estatística";"";completa
 5100409;"Alto Garças";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,7;6,2;sim;sim;sim;44;0,000786;1;0,1;0,05;0,15;sim;"melhora com evidência estatística";"";completa
@@ -242,7 +242,7 @@
 5103601;"Dom Aquino";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,8;6,1;sim;sim;sim;41;0,00185;1;0,1;0,05;0,1429;sim;"melhora com evidência estatística";"";completa
 5103809;"Figueirópolis D'Oeste";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,3;6,3;sim;sim;sim;39;0,00269;1;0,1071;0,04167;0,175;sim;"melhora com evidência estatística";"";completa
 5103957;"Glória D'Oeste";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,5;6,5;sim;sim;sim;40;0,00214;1;0,1;0,05;0,1714;sim;"melhora com evidência estatística";"";completa
-5104203;"Guiratinga";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;10;4;5,7;sim;sim;sim;25;0,0305;1;0,05556;0,007143;0,125;não;"melhora descritiva";"";completa
+5104203;"Guiratinga";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;10;4;5,7;sim;sim;sim;25;0,0305;1;0,05556;0,007143;0,125;sim;"melhora com evidência estatística";"";completa
 5104500;"Indiavaí";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;9;1,9;6,1;sim;sim;sim;29;0,00333;1;0,1646;0,075;0,2125;sim;"melhora com evidência estatística";"";completa
 5104609;"Itiquira";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,5;5,9;sim;sim;sim;37;0,00481;1;0,0875;0,03333;0,1667;sim;"melhora com evidência estatística";"";completa
 5104807;"Jaciara";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,8;6,3;sim;sim;sim;36;0,00628;1;0,1;0,03333;0,17;sim;"melhora com evidência estatística";"";completa
@@ -257,17 +257,17 @@
 5106109;"Nossa Senhora do Livramento";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;4,3;5,7;sim;sim;sim;33;0,0115;1;0,07778;0,025;0,1375;sim;"melhora com evidência estatística";"";completa
 5106208;"Nova Brasilândia";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;10;3,3;5,7;sim;sim;sim;31;0,00683;1;0,1125;0,05;0,1833;sim;"melhora com evidência estatística";"";completa
 5106232;"Nova Olímpia";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,6;6,3;sim;sim;sim;52;5,94e-05;1;0,1;0,075;0,15;sim;"melhora com evidência estatística";"";completa
-5106372;"Pedra Preta";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,5;6;sim;sim;sim;40;0,0259;1,899;0,0875;0,01;0,175;não;"melhora descritiva";"";completa
+5106372;"Pedra Preta";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,5;6;sim;sim;sim;40;0,0259;1,899;0,0875;0,01;0,175;sim;"melhora com evidência estatística";"";completa
 5106455;"Planalto da Serra";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;2,6;6;sim;sim;sim;42;0,00137;1;0,1333;0,0875;0,2056;sim;"melhora com evidência estatística";"";completa
 5106505;"Poconé";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;2,9;4,6;sim;sim;sim;41;0,00158;1;0,05833;0,03333;0,1;sim;"melhora com evidência estatística";"";completa
 5106752;"Pontes e Lacerda";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,6;6,2;sim;sim;sim;46;0,000442;1;0,1;0,06667;0,15;sim;"melhora com evidência estatística";"";completa
 5106828;"Porto Esperidião";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,6;5,5;sim;sim;sim;33;0,0122;1;0,05625;0,02;0,1167;sim;"melhora com evidência estatística";"";completa
 5106851;"Porto Estrela";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;10;2,9;5,3;sim;sim;sim;38;0,000892;1;0,15;0,1;0,21;sim;"melhora com evidência estatística";"";completa
-5107008;"Poxoréu";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,4;5,8;sim;sim;sim;27;0,0417;1;0,08571;0;0,175;não;"melhora descritiva";"";completa
+5107008;"Poxoréu";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,4;5,8;sim;sim;sim;27;0,0417;1;0,08571;0;0,175;sim;"melhora com evidência estatística";"";completa
 5107040;"Primavera do Leste";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,6;5,9;sim;sim;sim;46;0,000396;1;0,1;0,05;0,15;sim;"melhora com evidência estatística";"";completa
 5107107;"São José dos Quatro Marcos";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;4,1;5,8;sim;sim;sim;38;0,00358;1;0,0625;0,025;0,1214;sim;"melhora com evidência estatística";"";completa
 5107156;"Reserva do Cabaçal";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;10;3,3;5,2;sim;sim;sim;10;0,41;1;0,0125;-0,025;0,095;não;"melhora descritiva";"";completa
-5107206;"Rio Branco";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;4,5;5,9;sim;sim;sim;29;0,0293;1;0,06429;0,01667;0,11;não;"melhora descritiva";"";completa
+5107206;"Rio Branco";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;4,5;5,9;sim;sim;sim;29;0,0293;1;0,06429;0,01667;0,11;sim;"melhora com evidência estatística";"";completa
 5107263;"Santo Afonso";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;10;3,1;6,7;sim;sim;sim;37;0,00117;1;0,1333;0,05;0,1833;sim;"melhora com evidência estatística";"";completa
 5107297;"São José do Povo";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;10;2,4;6,5;sim;sim;sim;41;0,000347;1;0,1714;0,1333;0,25;sim;"melhora com evidência estatística";"";completa
 5107404;"São Pedro da Cipa";MT;ideb_ai;"IDEB, anos iniciais";2005;2025;11;3,1;5,6;sim;sim;sim;36;0,00628;1;0,1375;0,05;0,2083;sim;"melhora com evidência estatística";"";completa
@@ -292,20 +292,20 @@
 5002605;"Camapuã";MS;ideb_af;"IDEB, anos finais";2005;2025;11;3,1;4,7;sim;sim;sim;34;0,00937;1;0,0625;0,025;0,1167;sim;"melhora com evidência estatística";"";completa
 5002704;"Campo Grande";MS;ideb_af;"IDEB, anos finais";2005;2025;11;3,5;4,9;sim;sim;sim;42;0,00105;1;0,05;0,03125;0,08333;sim;"melhora com evidência estatística";"";completa
 5002803;"Caracol";MS;ideb_af;"IDEB, anos finais";2005;2025;11;3,5;4,8;sim;sim;sim;35;0,00725;1;0,07143;0,0375;0,12;sim;"melhora com evidência estatística";"";completa
-5003108;"Corguinho";MS;ideb_af;"IDEB, anos finais";2005;2025;10;3,6;4,9;sim;sim;sim;25;0,0318;1;0,08333;0,01667;0,1333;não;"melhora descritiva";"";completa
+5003108;"Corguinho";MS;ideb_af;"IDEB, anos finais";2005;2025;10;3,6;4,9;sim;sim;sim;25;0,0318;1;0,08333;0,01667;0,1333;sim;"melhora com evidência estatística";"";completa
 5003207;"Corumbá";MS;ideb_af;"IDEB, anos finais";2005;2025;11;2,7;4,4;sim;sim;sim;49;0,00017;1;0,1;0,075;0,12;sim;"melhora com evidência estatística";"";completa
 5003256;"Costa Rica";MS;ideb_af;"IDEB, anos finais";2005;2025;11;3,6;5,5;sim;sim;sim;43;0,00091;1;0,1;0,05;0,1417;sim;"melhora com evidência estatística";"";completa
 5003306;"Coxim";MS;ideb_af;"IDEB, anos finais";2005;2025;11;2,5;5,3;sim;sim;sim;45;0,000568;1;0,125;0,09375;0,15;sim;"melhora com evidência estatística";"";completa
 5003488;"Dois Irmãos do Buriti";MS;ideb_af;"IDEB, anos finais";2005;2025;11;2,8;4,3;sim;sim;sim;37;0,00481;1;0,05;0,01667;0,1;sim;"melhora com evidência estatística";"";completa
 5003900;"Figueirão";MS;ideb_af;"IDEB, anos finais";2005;2025;10;3,1;5;sim;sim;sim;20;0,0845;1;0,1071;0;0,2;não;"melhora descritiva";"";completa
-5004106;"Guia Lopes da Laguna";MS;ideb_af;"IDEB, anos finais";2005;2025;11;3,1;4,8;sim;sim;sim;27;0,04;1;0,05714;0;0,15;não;"melhora descritiva";"";completa
-5004908;"Jaraguari";MS;ideb_af;"IDEB, anos finais";2005;2025;8;3,4;5;sim;sim;;18;0,0291;1;0,1104;0;0,25;não;"melhora descritiva";"";completa
+5004106;"Guia Lopes da Laguna";MS;ideb_af;"IDEB, anos finais";2005;2025;11;3,1;4,8;sim;sim;sim;27;0,04;1;0,05714;0;0,15;sim;"melhora com evidência estatística";"";completa
+5004908;"Jaraguari";MS;ideb_af;"IDEB, anos finais";2005;2025;8;3,4;5;sim;sim;;18;0,0291;1;0,1104;0;0,25;sim;"melhora com evidência estatística";"";completa
 5005004;"Jardim";MS;ideb_af;"IDEB, anos finais";2005;2025;11;3,5;4,8;sim;sim;sim;37;0,00481;1;0,08333;0,03;0,125;sim;"melhora com evidência estatística";"";completa
 5005202;"Ladário";MS;ideb_af;"IDEB, anos finais";2005;2025;11;2,4;4,4;sim;sim;sim;43;0,00108;1;0,09444;0,06667;0,13;sim;"melhora com evidência estatística";"";completa
 5005400;"Maracaju";MS;ideb_af;"IDEB, anos finais";2005;2025;11;3,1;4,5;sim;sim;sim;44;0,000786;1;0,0625;0,05;0,0875;sim;"melhora com evidência estatística";"";completa
 5005608;"Miranda";MS;ideb_af;"IDEB, anos finais";2005;2025;10;2,8;3,8;sim;sim;sim;32;0,00501;1;0,04444;0,01667;0,075;sim;"melhora com evidência estatística";"";completa
 5005806;"Nioaque";MS;ideb_af;"IDEB, anos finais";2005;2023;9;3,3;4,4;sim;sim;sim;24;0,0165;1;0,08167;0,05;0,175;sim;"melhora com evidência estatística";"";completa
-5006408;"Pedro Gomes";MS;ideb_af;"IDEB, anos finais";2005;2025;9;3,6;4,5;sim;sim;sim;22;0,0286;1;0,05;0,0125;0,1;não;"melhora descritiva";"";completa
+5006408;"Pedro Gomes";MS;ideb_af;"IDEB, anos finais";2005;2025;9;3,6;4,5;sim;sim;sim;22;0,0286;1;0,05;0,0125;0,1;sim;"melhora com evidência estatística";"";completa
 5006606;"Ponta Porã";MS;ideb_af;"IDEB, anos finais";2005;2025;11;3,1;4,9;sim;sim;sim;47;0,000315;1;0,0875;0,05833;0,1;sim;"melhora com evidência estatística";"";completa
 5006903;"Porto Murtinho";MS;ideb_af;"IDEB, anos finais";2005;2025;11;3,3;4,7;sim;sim;sim;33;0,0115;1;0,04286;0,01875;0,08333;sim;"melhora com evidência estatística";"";completa
 5007109;"Ribas do Rio Pardo";MS;ideb_af;"IDEB, anos finais";2005;2025;10;3,3;4,5;sim;sim;sim;41;0,00031;1;0,06667;0,05556;0,1;sim;"melhora com evidência estatística";"";completa
@@ -315,10 +315,10 @@
 5007695;"São Gabriel do Oeste";MS;ideb_af;"IDEB, anos finais";2005;2025;11;3,6;5,1;sim;sim;sim;43;0,001;1;0,06667;0,04167;0,1;sim;"melhora com evidência estatística";"";completa
 5007901;"Sidrolândia";MS;ideb_af;"IDEB, anos finais";2005;2025;11;3,4;4,2;sim;sim;sim;21;0,114;1;0,04;-0,00625;0,075;não;"melhora descritiva";"";completa
 5007935;"Sonora";MS;ideb_af;"IDEB, anos finais";2005;2025;11;3,1;5;sim;sim;sim;42;0,00137;1;0,08333;0,05;0,1167;sim;"melhora com evidência estatística";"";completa
-5008008;"Terenos";MS;ideb_af;"IDEB, anos finais";2005;2025;11;3,5;4,6;sim;sim;sim;29;0,0283;1;0,07857;0,025;0,1375;não;"melhora descritiva";"";completa
+5008008;"Terenos";MS;ideb_af;"IDEB, anos finais";2005;2025;11;3,5;4,6;sim;sim;sim;29;0,0283;1;0,07857;0,025;0,1375;sim;"melhora com evidência estatística";"";completa
 5100102;"Acorizal";MT;ideb_af;"IDEB, anos finais";2005;2025;10;3,3;4,4;sim;sim;sim;34;0,00274;1;0,05;0,02;0,1;sim;"melhora com evidência estatística";"";completa
 5100300;"Alto Araguaia";MT;ideb_af;"IDEB, anos finais";2005;2025;11;2;5;sim;sim;sim;47;0,000315;1;0,075;0,05;0,1;sim;"melhora com evidência estatística";"";completa
-5100409;"Alto Garças";MT;ideb_af;"IDEB, anos finais";2005;2025;11;3,1;5,4;sim;sim;sim;29;0,027;1;0,075;0;0,115;não;"melhora descritiva";"";completa
+5100409;"Alto Garças";MT;ideb_af;"IDEB, anos finais";2005;2025;11;3,1;5,4;sim;sim;sim;29;0,027;1;0,075;0;0,115;sim;"melhora com evidência estatística";"";completa
 5100508;"Alto Paraguai";MT;ideb_af;"IDEB, anos finais";2005;2025;10;3,8;4,1;sim;sim;não;12;0,318;1;0,015;-0,01667;0,05;não;"melhora descritiva";"";completa
 5100607;"Alto Taquari";MT;ideb_af;"IDEB, anos finais";2005;2025;9;2,8;4,8;sim;sim;sim;24;0,0153;1;0,0675;0,025;0,15;sim;"melhora com evidência estatística";"";completa
 5101258;"Araputanga";MT;ideb_af;"IDEB, anos finais";2005;2025;11;3,4;5;sim;sim;sim;39;0,00292;1;0,05;0,02143;0,1;sim;"melhora com evidência estatística";"";completa
@@ -334,7 +334,7 @@
 5103452;"Denise";MT;ideb_af;"IDEB, anos finais";2005;2025;11;2,8;4,7;sim;sim;sim;37;0,00481;1;0,0625;0,025;0,1167;sim;"melhora com evidência estatística";"";completa
 5103502;"Diamantino";MT;ideb_af;"IDEB, anos finais";2005;2025;11;3,6;5,2;sim;sim;sim;44;0,000786;1;0,07;0,05;0,0875;sim;"melhora com evidência estatística";"";completa
 5103601;"Dom Aquino";MT;ideb_af;"IDEB, anos finais";2005;2025;11;3,7;5,3;sim;sim;sim;38;0,00338;1;0,05;0,02143;0,06875;sim;"melhora com evidência estatística";"";completa
-5103809;"Figueirópolis D'Oeste";MT;ideb_af;"IDEB, anos finais";2005;2025;10;2,2;5;sim;sim;sim;25;0,0305;1;0,1;0,03333;0,225;não;"melhora descritiva";"";completa
+5103809;"Figueirópolis D'Oeste";MT;ideb_af;"IDEB, anos finais";2005;2025;10;2,2;5;sim;sim;sim;25;0,0305;1;0,1;0,03333;0,225;sim;"melhora com evidência estatística";"";completa
 5103957;"Glória D'Oeste";MT;ideb_af;"IDEB, anos finais";2005;2025;11;3,1;5;sim;sim;sim;31;0,0178;1;0,05;0,00625;0,1;sim;"melhora com evidência estatística";"";completa
 5104203;"Guiratinga";MT;ideb_af;"IDEB, anos finais";2005;2025;11;3,1;4,9;sim;sim;sim;33;0,0115;1;0,05;0,008333;0,1;sim;"melhora com evidência estatística";"";completa
 5104500;"Indiavaí";MT;ideb_af;"IDEB, anos finais";2005;2025;9;2,1;4,7;sim;sim;sim;24;0,0138;1;0,06548;0,02;0,15;sim;"melhora com evidência estatística";"";completa
@@ -349,11 +349,11 @@
 5105903;"Nobres";MT;ideb_af;"IDEB, anos finais";2005;2025;11;3,2;5,1;sim;sim;sim;33;0,0122;1;0,075;0,03333;0,1;sim;"melhora com evidência estatística";"";completa
 5106000;"Nortelândia";MT;ideb_af;"IDEB, anos finais";2005;2025;11;2,8;5,3;sim;sim;sim;24;0,0725;1;0,05;-0,008333;0,1125;não;"melhora descritiva";"";completa
 5106109;"Nossa Senhora do Livramento";MT;ideb_af;"IDEB, anos finais";2005;2025;11;3,4;4,5;sim;sim;sim;42;0,00128;1;0,06667;0,05;0,07857;sim;"melhora com evidência estatística";"";completa
-5106208;"Nova Brasilândia";MT;ideb_af;"IDEB, anos finais";2007;2025;9;3,3;4,2;sim;sim;sim;21;0,0288;1;0,01771;0;0,05;não;"melhora descritiva";"";completa
+5106208;"Nova Brasilândia";MT;ideb_af;"IDEB, anos finais";2007;2025;9;3,3;4,2;sim;sim;sim;21;0,0288;1;0,01771;0;0,05;sim;"melhora com evidência estatística";"";completa
 5106232;"Nova Olímpia";MT;ideb_af;"IDEB, anos finais";2005;2025;11;2,7;5;sim;sim;sim;46;0,000407;1;0,06;0,025;0,1125;sim;"melhora com evidência estatística";"";completa
 5106372;"Pedra Preta";MT;ideb_af;"IDEB, anos finais";2005;2025;11;3,3;4,7;sim;sim;sim;44;0,000658;1;0,05;0,025;0,08;sim;"melhora com evidência estatística";"";completa
 5106455;"Planalto da Serra";MT;ideb_af;"IDEB, anos finais";2005;2025;10;2,5;4,5;sim;sim;sim;14;0,221;1;0,025;0;0,14;não;"melhora descritiva";"";completa
-5106505;"Poconé";MT;ideb_af;"IDEB, anos finais";2005;2025;11;3,1;4,2;sim;sim;sim;28;0,0303;1;0,03333;0;0,06;não;"melhora descritiva";"";completa
+5106505;"Poconé";MT;ideb_af;"IDEB, anos finais";2005;2025;11;3,1;4,2;sim;sim;sim;28;0,0303;1;0,03333;0;0,06;sim;"melhora com evidência estatística";"";completa
 5106752;"Pontes e Lacerda";MT;ideb_af;"IDEB, anos finais";2005;2025;11;2,9;4,8;sim;sim;sim;36;0,00462;1;0,05;0,007143;0,1125;sim;"melhora com evidência estatística";"";completa
 5106828;"Porto Esperidião";MT;ideb_af;"IDEB, anos finais";2005;2025;11;3,3;4,8;sim;sim;sim;39;0,00222;1;0,05;0,01;0,0875;sim;"melhora com evidência estatística";"";completa
 5106851;"Porto Estrela";MT;ideb_af;"IDEB, anos finais";2007;2025;10;3,6;4,5;sim;sim;sim;33;0,00391;1;0,05;0,03333;0,075;sim;"melhora com evidência estatística";"";completa
@@ -367,7 +367,7 @@
 5107404;"São Pedro da Cipa";MT;ideb_af;"IDEB, anos finais";2005;2025;11;2,7;5;sim;sim;sim;45;0,000568;1;0,1;0,05;0,125;sim;"melhora com evidência estatística";"";completa
 5107602;"Rondonópolis";MT;ideb_af;"IDEB, anos finais";2005;2025;11;3,1;5,1;sim;sim;sim;46;0,000407;1;0,05;0,03333;0,1;sim;"melhora com evidência estatística";"";completa
 5107701;"Rosário Oeste";MT;ideb_af;"IDEB, anos finais";2005;2025;11;2,5;4,2;sim;sim;sim;41;0,00173;1;0,05;0,02857;0,08333;sim;"melhora com evidência estatística";"";completa
-5107750;"Salto do Céu";MT;ideb_af;"IDEB, anos finais";2005;2025;11;2,5;5,4;sim;sim;sim;29;0,0251;1;0,08333;0;0,1625;não;"melhora descritiva";"";completa
+5107750;"Salto do Céu";MT;ideb_af;"IDEB, anos finais";2005;2025;11;2,5;5,4;sim;sim;sim;29;0,0251;1;0,08333;0;0,1625;sim;"melhora com evidência estatística";"";completa
 5107768;"Santa Rita do Trivelato";MT;ideb_af;"IDEB, anos finais";2005;2025;11;2,1;5,3;sim;sim;sim;33;0,0122;1;0,0875;0,03333;0,1667;sim;"melhora com evidência estatística";"";completa
 5107800;"Santo Antônio de Leverger";MT;ideb_af;"IDEB, anos finais";2005;2025;11;2,7;4,3;sim;sim;sim;43;0,001;1;0,075;0,04167;0,1;sim;"melhora com evidência estatística";"";completa
 5107958;"Tangará da Serra";MT;ideb_af;"IDEB, anos finais";2005;2025;11;3,4;5,3;sim;sim;sim;46;0,000364;1;0,08125;0,05;0,125;sim;"melhora com evidência estatística";"";completa
@@ -387,7 +387,7 @@
 5002704;"Campo Grande";MS;mort;"Mortalidade infantil";2006;2025;20;13,98;12,88;sim;sim;sim;-17;0,752;2,711;-0,0568;-0,415;0,3262;não;"melhora descritiva";"";completa
 5002803;"Caracol";MS;mort;"Mortalidade infantil";2007;2024;16;33,71;14,71;sim;sim;sim;-40;0,0791;1;-0,7765;-1,683;0,07875;não;"melhora descritiva";"";completa
 5003108;"Corguinho";MS;mort;"Mortalidade infantil";2006;2025;7;27,78;22,73;sim;sim;sim;;;;;;;sem teste;"melhora descritiva";"";completa
-5003207;"Corumbá";MS;mort;"Mortalidade infantil";2006;2025;20;26,49;16,71;sim;sim;sim;-79;0,0113;1;-0,408;-0,6257;-0,1218;sim;"melhora com evidência estatística";"";completa
+5003207;"Corumbá";MS;mort;"Mortalidade infantil";2006;2025;20;26,49;16,71;sim;sim;sim;-79;0,0113;1;-0,408;-0,6257;-0,1218;não;"melhora descritiva";"";completa
 5003256;"Costa Rica";MS;mort;"Mortalidade infantil";2006;2025;20;7,91;17,41;não;não;sim;0;1;1;0,01092;-0,3557;0,63;não;"estabilidade ou evidência insuficiente";"";completa
 5003306;"Coxim";MS;mort;"Mortalidade infantil";2006;2025;20;13,13;18,04;não;sim;sim;-62;0,0478;1;-0,4278;-0,8309;-0,016;não;"estabilidade ou evidência insuficiente";"";completa
 5003488;"Dois Irmãos do Buriti";MS;mort;"Mortalidade infantil";2006;2025;18;32,79;10,2;sim;sim;sim;-82;0,00214;1;-1,01;-1,657;-0,3033;sim;"melhora com evidência estatística";"";completa
@@ -400,7 +400,7 @@
 5005608;"Miranda";MS;mort;"Mortalidade infantil";2006;2025;20;16,39;10,99;sim;sim;sim;-34;0,284;1;-0,304;-0,7915;0,2386;não;"melhora descritiva";"";completa
 5005806;"Nioaque";MS;mort;"Mortalidade infantil";2006;2025;20;23,36;7,87;sim;não;não;12;0,721;1;0,1283;-0,8629;0,9519;não;"melhora descritiva";"";completa
 5006408;"Pedro Gomes";MS;mort;"Mortalidade infantil";2006;2024;11;9,8;14,71;não;não;não;17;0,213;1;0,2591;-0,1887;1,54;não;"estabilidade ou evidência insuficiente";"";completa
-5006606;"Ponta Porã";MS;mort;"Mortalidade infantil";2006;2025;20;20,93;11,45;sim;sim;sim;-72;0,0212;1;-0,3547;-0,7225;-0,08083;sim;"melhora com evidência estatística";"";completa
+5006606;"Ponta Porã";MS;mort;"Mortalidade infantil";2006;2025;20;20,93;11,45;sim;sim;sim;-72;0,0212;1;-0,3547;-0,7225;-0,08083;não;"melhora descritiva";"";completa
 5006903;"Porto Murtinho";MS;mort;"Mortalidade infantil";2006;2025;19;13,16;19,51;não;sim;não;-29;0,327;1;-0,335;-1,057;0,346;não;"estabilidade ou evidência insuficiente";"";completa
 5007109;"Ribas do Rio Pardo";MS;mort;"Mortalidade infantil";2006;2025;20;35,95;17,9;sim;sim;sim;-10;0,77;1;-0,1333;-1,02;0,385;não;"melhora descritiva";"";completa
 5007307;"Rio Negro";MS;mort;"Mortalidade infantil";2007;2024;8;51,28;20,83;sim;não;sim;-10;0,266;1;-0,9175;-2,213;0,2775;não;"melhora descritiva";"";completa
@@ -422,7 +422,7 @@
 5102504;"Cáceres";MT;mort;"Mortalidade infantil";2006;2025;20;18,26;25,5;não;não;não;-16;0,626;1;-0,05839;-0,3;0,3186;não;"estabilidade ou evidência insuficiente";"";completa
 5102637;"Campo Novo do Parecis";MT;mort;"Mortalidade infantil";2006;2025;20;21,46;15,42;sim;não;sim;4;0,922;1;0,01629;-0,4131;0,3673;não;"melhora descritiva";"";completa
 5102678;"Campo Verde";MT;mort;"Mortalidade infantil";2006;2025;19;20,2;9,27;sim;sim;sim;-91;0,00164;1;-0,4833;-0,895;-0,104;sim;"melhora com evidência estatística";"";completa
-5103007;"Chapada dos Guimarães";MT;mort;"Mortalidade infantil";2006;2025;20;34,93;12,88;sim;sim;sim;-84;0,00708;1;-1,007;-1,696;-0,3713;sim;"melhora com evidência estatística";"";completa
+5103007;"Chapada dos Guimarães";MT;mort;"Mortalidade infantil";2006;2025;20;34,93;12,88;sim;sim;sim;-84;0,00708;1;-1,007;-1,696;-0,3713;não;"melhora descritiva";"";completa
 5103403;"Cuiabá";MT;mort;"Mortalidade infantil";2006;2025;20;13,81;13,58;sim;sim;não;-66;0,035;1;-0,1385;-0,2922;-0,008235;não;"melhora descritiva";"";completa
 5103437;"Curvelândia";MT;mort;"Mortalidade infantil";2006;2023;10;12,5;16,95;não;não;não;21;0,0736;1;0,264;-0,12;0,4863;não;"estabilidade ou evidência insuficiente";"";completa
 5103452;"Denise";MT;mort;"Mortalidade infantil";2006;2025;15;20,55;10,53;sim;sim;sim;-21;0,322;1;-0,2506;-0,5722;0,13;não;"melhora descritiva";"";completa
@@ -450,9 +450,9 @@
 5106505;"Poconé";MT;mort;"Mortalidade infantil";2006;2025;20;24,73;18,74;sim;sim;sim;-24;0,456;1;-0,1132;-0,7775;0,3936;não;"melhora descritiva";"";completa
 5106752;"Pontes e Lacerda";MT;mort;"Mortalidade infantil";2006;2025;20;13,24;12,26;sim;sim;sim;-18;0,581;1;-0,06686;-0,4383;0,18;não;"melhora descritiva";"";completa
 5106828;"Porto Esperidião";MT;mort;"Mortalidade infantil";2006;2025;19;31,06;27,03;sim;não;sim;-45;0,123;1;-0,5086;-1,36;0,156;não;"melhora descritiva";"";completa
-5106851;"Porto Estrela";MT;mort;"Mortalidade infantil";2006;2024;10;17,24;30,3;não;não;não;28;0,0153;1;0,7571;0,178;1,362;sim;"deterioração";"";completa
+5106851;"Porto Estrela";MT;mort;"Mortalidade infantil";2006;2024;10;17,24;30,3;não;não;não;28;0,0153;1;0,7571;0,178;1,362;não;"estabilidade ou evidência insuficiente";"";completa
 5107008;"Poxoréu";MT;mort;"Mortalidade infantil";2006;2025;19;29,29;17,02;sim;sim;sim;-49;0,0931;1;-0,8137;-1,658;0,233;não;"melhora descritiva";"";completa
-5107040;"Primavera do Leste";MT;mort;"Mortalidade infantil";2006;2025;20;15,86;10,06;sim;sim;sim;-92;0,00315;1;-0,4935;-0,851;-0,2185;sim;"melhora com evidência estatística";"";completa
+5107040;"Primavera do Leste";MT;mort;"Mortalidade infantil";2006;2025;20;15,86;10,06;sim;sim;sim;-92;0,00315;1;-0,4935;-0,851;-0,2185;não;"melhora descritiva";"";completa
 5107107;"São José dos Quatro Marcos";MT;mort;"Mortalidade infantil";2006;2025;19;30,42;10,64;sim;não;sim;10;0,753;1;0,1606;-0,574;0,795;não;"melhora descritiva";"";completa
 5107156;"Reserva do Cabaçal";MT;mort;"Mortalidade infantil";2009;2025;5;26,32;30,3;não;não;não;;;;;;;sem teste;"estabilidade ou evidência insuficiente";"";completa
 5107206;"Rio Branco";MT;mort;"Mortalidade infantil";2006;2022;14;42,86;15,87;sim;sim;sim;-18;0,351;1;-0,385;-1,677;0,358;não;"melhora descritiva";"";completa
@@ -581,7 +581,7 @@
 5003488;"Dois Irmãos do Buriti";MS;ocup;"Pessoal ocupado";2006;2021;16;649;1437;sim;sim;sim;92;4,18e-05;1;38,11;25,57;47,4;sim;"melhora com evidência estatística";"";completa
 5003900;"Figueirão";MS;ocup;"Pessoal ocupado";2006;2021;16;155;539;sim;sim;sim;96;1,89e-05;1;27,89;20,14;34,67;sim;"melhora com evidência estatística";"";completa
 5004106;"Guia Lopes da Laguna";MS;ocup;"Pessoal ocupado";2006;2021;16;818;1386;sim;sim;sim;94;2,83e-05;1;35,59;25,75;43,1;sim;"melhora com evidência estatística";"";completa
-5004908;"Jaraguari";MS;ocup;"Pessoal ocupado";2006;2021;16;631;779;sim;sim;sim;50;0,0274;1;8,476;1,857;16,82;não;"melhora descritiva";"";completa
+5004908;"Jaraguari";MS;ocup;"Pessoal ocupado";2006;2021;16;631;779;sim;sim;sim;50;0,0274;1;8,476;1,857;16,82;sim;"melhora com evidência estatística";"";completa
 5005004;"Jardim";MS;ocup;"Pessoal ocupado";2006;2021;16;2580;4295;sim;sim;sim;102;5,43e-06;1;92;72,5;113,5;sim;"melhora com evidência estatística";"";completa
 5005202;"Ladário";MS;ocup;"Pessoal ocupado";2006;2021;16;2349;3711;sim;sim;sim;80;0,000375;1;91,79;52;123,3;sim;"melhora com evidência estatística";"";completa
 5005400;"Maracaju";MS;ocup;"Pessoal ocupado";2006;2021;16;5579;9734;sim;sim;sim;84;0,00782;1,974;260,8;75,11;429,7;sim;"melhora com evidência estatística";"";completa
@@ -651,7 +651,7 @@
 5107701;"Rosário Oeste";MT;ocup;"Pessoal ocupado";2006;2021;16;865;1509;sim;sim;sim;91;4,99e-05;1;38,22;26,33;49,17;sim;"melhora com evidência estatística";"";completa
 5107750;"Salto do Céu";MT;ocup;"Pessoal ocupado";2006;2021;16;241;443;sim;sim;sim;25;0,279;1;2,5;-2,909;10,17;não;"melhora descritiva";"";completa
 5107768;"Santa Rita do Trivelato";MT;ocup;"Pessoal ocupado";2006;2021;16;231;1150;sim;sim;sim;101;6,58e-06;1;56,29;44,25;68;sim;"melhora com evidência estatística";"";completa
-5107800;"Santo Antônio de Leverger";MT;ocup;"Pessoal ocupado";2006;2021;16;2374;1918;não;não;não;-54;0,0333;1,257;-55,06;-83,58;-10;não;"estabilidade ou evidência insuficiente";"";completa
+5107800;"Santo Antônio de Leverger";MT;ocup;"Pessoal ocupado";2006;2021;16;2374;1918;não;não;não;-54;0,0333;1,257;-55,06;-83,58;-10;sim;"deterioração";"";completa
 5107958;"Tangará da Serra";MT;ocup;"Pessoal ocupado";2006;2021;16;15225;28463;sim;sim;sim;110;9,23e-07;1;781,5;670,8;894,8;sim;"melhora com evidência estatística";"";completa
 5108105;"Tesouro";MT;ocup;"Pessoal ocupado";2006;2021;16;202;226;sim;sim;sim;10;0,685;1;0,775;-3,875;2,5;não;"melhora descritiva";"";completa
 5108352;"Vale de São Domingos";MT;ocup;"Pessoal ocupado";2006;2021;16;285;293;sim;não;sim;21;0,367;1;2,339;-2;8,5;não;"melhora descritiva";"";completa
@@ -666,10 +666,10 @@
 5002159;"Bodoquena";MS;sal;"Salário médio mensal";2006;2021;16;2,7;2,4;não;não;não;-58;0,00695;1;-0,03205;-0,05;0;sim;"deterioração";"";completa
 5002209;"Bonito";MS;sal;"Salário médio mensal";2006;2021;16;2,1;2,1;não;não;não;-1;1;1;0;-0,01429;0,01429;não;"estabilidade ou evidência insuficiente";"";completa
 5002605;"Camapuã";MS;sal;"Salário médio mensal";2006;2021;16;2,3;2,2;não;não;não;20;0,352;1;0;0;0,01429;não;"estabilidade ou evidência insuficiente";"";completa
-5002704;"Campo Grande";MS;sal;"Salário médio mensal";2006;2021;16;3,9;3,4;não;não;não;-63;0,0165;1,468;-0,03077;-0,05;0;sim;"deterioração";"";completa
+5002704;"Campo Grande";MS;sal;"Salário médio mensal";2006;2021;16;3,9;3,4;não;não;não;-63;0,0165;1,468;-0,03077;-0,05;0;não;"estabilidade ou evidência insuficiente";"";completa
 5002803;"Caracol";MS;sal;"Salário médio mensal";2006;2021;16;2,4;2,2;não;não;não;-27;0,401;2,07;-0,01429;-0,05;0,01667;não;"estabilidade ou evidência insuficiente";"";completa
 5003108;"Corguinho";MS;sal;"Salário médio mensal";2006;2021;16;1,9;1,8;não;não;não;7;0,749;1;0;0;0;não;"estabilidade ou evidência insuficiente";"";completa
-5003207;"Corumbá";MS;sal;"Salário médio mensal";2006;2021;16;3,1;2,8;não;não;não;-56;0,0114;1;-0,02404;-0,03636;0;sim;"deterioração";"";completa
+5003207;"Corumbá";MS;sal;"Salário médio mensal";2006;2021;16;3,1;2,8;não;não;não;-56;0,0114;1;-0,02404;-0,03636;0;não;"estabilidade ou evidência insuficiente";"";completa
 5003256;"Costa Rica";MS;sal;"Salário médio mensal";2006;2021;16;2,2;2,5;sim;sim;sim;24;0,429;1,758;0,01339;-0,03333;0,0625;não;"melhora descritiva";"";completa
 5003306;"Coxim";MS;sal;"Salário médio mensal";2006;2021;16;2,2;2,1;não;não;não;-27;0,166;1;0;-0,007692;0;não;"estabilidade ou evidência insuficiente";"";completa
 5003488;"Dois Irmãos do Buriti";MS;sal;"Salário médio mensal";2006;2021;16;2;2;não;sim;não;-27;0,223;1;-0,008712;-0,02857;0;não;"estabilidade ou evidência insuficiente";"";completa
@@ -691,18 +691,18 @@
 5007695;"São Gabriel do Oeste";MS;sal;"Salário médio mensal";2006;2021;16;2,5;2,5;não;não;não;24;0,241;1;0;0;0,01111;não;"estabilidade ou evidência insuficiente";"";completa
 5007901;"Sidrolândia";MS;sal;"Salário médio mensal";2006;2021;16;2;2;não;não;não;-40;0,0468;1;0;-0,01429;0;não;"estabilidade ou evidência insuficiente";"";completa
 5007935;"Sonora";MS;sal;"Salário médio mensal";2006;2021;16;2,2;2,7;sim;sim;sim;62;0,00496;1;0,02857;0,008333;0,04286;sim;"melhora com evidência estatística";"";completa
-5008008;"Terenos";MS;sal;"Salário médio mensal";2006;2021;16;2;2,1;sim;sim;sim;52;0,0183;1;0,02071;0;0,03333;sim;"melhora com evidência estatística";"";completa
+5008008;"Terenos";MS;sal;"Salário médio mensal";2006;2021;16;2;2,1;sim;sim;sim;52;0,0183;1;0,02071;0;0,03333;não;"melhora descritiva";"";completa
 5100102;"Acorizal";MT;sal;"Salário médio mensal";2006;2021;16;1,4;3,5;sim;sim;sim;94;2,49e-05;1;0,1667;0,1308;0,2;sim;"melhora com evidência estatística";"";completa
 5100300;"Alto Araguaia";MT;sal;"Salário médio mensal";2006;2021;16;2,4;2,5;sim;não;sim;-45;0,0384;1;-0,01429;-0,025;0;não;"melhora descritiva";"";completa
 5100409;"Alto Garças";MT;sal;"Salário médio mensal";2006;2021;16;2,9;3,2;sim;sim;sim;23;0,445;1,799;0,01125;-0,025;0,06667;não;"melhora descritiva";"";completa
-5100508;"Alto Paraguai";MT;sal;"Salário médio mensal";2006;2021;16;1,9;2,1;sim;sim;sim;50;0,0228;1;0,02;0;0,03333;sim;"melhora com evidência estatística";"";completa
+5100508;"Alto Paraguai";MT;sal;"Salário médio mensal";2006;2021;16;1,9;2,1;sim;sim;sim;50;0,0228;1;0,02;0;0,03333;não;"melhora descritiva";"";completa
 5100607;"Alto Taquari";MT;sal;"Salário médio mensal";2006;2021;16;3,2;3,1;não;não;não;-49;0,0259;1;-0,02;-0,0375;0;não;"estabilidade ou evidência insuficiente";"";completa
 5101258;"Araputanga";MT;sal;"Salário médio mensal";2006;2021;16;2,3;2,1;não;não;não;-71;0,00089;1;-0,01742;-0,02857;0;sim;"deterioração";"";completa
 5101308;"Arenápolis";MT;sal;"Salário médio mensal";2006;2021;16;1,9;2,2;sim;sim;sim;57;0,00602;1;0,01909;0;0,03333;sim;"melhora com evidência estatística";"";completa
 5101605;"Barão de Melgaço";MT;sal;"Salário médio mensal";2006;2021;16;1,6;2,3;sim;sim;sim;59;0,00805;1;0,04286;0,01818;0,06667;sim;"melhora com evidência estatística";"";completa
 5101704;"Barra do Bugres";MT;sal;"Salário médio mensal";2006;2021;16;2,3;2,5;sim;sim;sim;48;0,0626;1,367;0,01429;0;0,0375;não;"melhora descritiva";"";completa
 5102504;"Cáceres";MT;sal;"Salário médio mensal";2006;2021;16;2,8;3,4;sim;sim;sim;86;9,67e-05;1;0,03798;0,025;0,05;sim;"melhora com evidência estatística";"";completa
-5102637;"Campo Novo do Parecis";MT;sal;"Salário médio mensal";2006;2021;16;3,2;2,7;não;não;não;-69;0,0166;1,803;-0,03333;-0,06667;0;sim;"deterioração";"";completa
+5102637;"Campo Novo do Parecis";MT;sal;"Salário médio mensal";2006;2021;16;3,2;2,7;não;não;não;-69;0,0166;1,803;-0,03333;-0,06667;0;não;"estabilidade ou evidência insuficiente";"";completa
 5102678;"Campo Verde";MT;sal;"Salário médio mensal";2006;2021;16;2,5;2,6;sim;não;não;9;0,708;1;0;-0,01538;0,02222;não;"melhora descritiva";"";completa
 5103007;"Chapada dos Guimarães";MT;sal;"Salário médio mensal";2006;2021;16;2,2;2,3;sim;não;sim;-10;0,67;1;0;-0,03333;0,01429;não;"melhora descritiva";"";completa
 5103403;"Cuiabá";MT;sal;"Salário médio mensal";2006;2021;16;3,7;4;sim;sim;sim;70;0,0016;1;0,03333;0,01667;0,05;sim;"melhora com evidência estatística";"";completa
@@ -731,7 +731,7 @@
 5106455;"Planalto da Serra";MT;sal;"Salário médio mensal";2006;2021;16;2;2,5;sim;sim;sim;34;0,267;1,828;0,02929;-0,05556;0,1;não;"melhora descritiva";"";completa
 5106505;"Poconé";MT;sal;"Salário médio mensal";2006;2021;16;2,5;2,3;não;não;não;-34;0,124;1;-0,01292;-0,03333;0;não;"estabilidade ou evidência insuficiente";"";completa
 5106752;"Pontes e Lacerda";MT;sal;"Salário médio mensal";2006;2021;16;2,2;2,2;não;não;não;-30;0,167;1;-0,007418;-0,02222;0;não;"estabilidade ou evidência insuficiente";"";completa
-5106828;"Porto Esperidião";MT;sal;"Salário médio mensal";2006;2021;16;2,1;2,7;sim;sim;sim;54;0,0158;1;0,04143;0;0,06667;sim;"melhora com evidência estatística";"";completa
+5106828;"Porto Esperidião";MT;sal;"Salário médio mensal";2006;2021;16;2,1;2,7;sim;sim;sim;54;0,0158;1;0,04143;0;0,06667;não;"melhora descritiva";"";completa
 5106851;"Porto Estrela";MT;sal;"Salário médio mensal";2006;2021;16;2,1;2,4;sim;sim;sim;62;0,00431;1;0,02;0;0,03333;sim;"melhora com evidência estatística";"";completa
 5107008;"Poxoréu";MT;sal;"Salário médio mensal";2006;2021;16;2,2;2,1;não;sim;não;31;0,155;1;0,01339;0;0,03333;não;"estabilidade ou evidência insuficiente";"";completa
 5107040;"Primavera do Leste";MT;sal;"Salário médio mensal";2006;2021;16;2,6;2,4;não;não;não;7;0,766;1;0;0;0,009091;não;"estabilidade ou evidência insuficiente";"";completa
@@ -749,7 +749,7 @@
 5107958;"Tangará da Serra";MT;sal;"Salário médio mensal";2006;2021;16;2,3;2,3;não;não;não;9;0,683;1;0;0;0,007692;não;"estabilidade ou evidência insuficiente";"";completa
 5108105;"Tesouro";MT;sal;"Salário médio mensal";2006;2021;16;2;1,9;não;não;sim;23;0,308;1;0,01169;-0,006667;0,03333;não;"estabilidade ou evidência insuficiente";"";completa
 5108352;"Vale de São Domingos";MT;sal;"Salário médio mensal";2006;2021;16;2,2;2,4;sim;sim;sim;0;1;1;0;-0,02727;0,01667;não;"melhora descritiva";"";completa
-5108402;"Várzea Grande";MT;sal;"Salário médio mensal";2006;2021;16;2,4;2,2;não;não;não;-53;0,0131;1;-0,01292;-0,02143;0;sim;"deterioração";"";completa
+5108402;"Várzea Grande";MT;sal;"Salário médio mensal";2006;2021;16;2,4;2,2;não;não;não;-53;0,0131;1;-0,01292;-0,02143;0;não;"estabilidade ou evidência insuficiente";"";completa
 5108857;"Nova Marilândia";MT;sal;"Salário médio mensal";2006;2021;16;1,9;2,6;sim;sim;não;50;0,0253;1;0,04226;0;0,05;não;"melhora descritiva";"";completa
 5000252;"Alcinópolis";MS;boi;"Rebanho bovino";2004;2025;22;340320;296752;não;não;não;21;0,627;1,35;606,4;-2075;2899;não;"estabilidade ou evidência insuficiente";"";completa
 5000708;"Anastácio";MS;boi;"Rebanho bovino";2004;2025;22;308536;238034;não;não;não;-139;0,00204;1,592;-3012;-4453;-1486;sim;"deterioração";"";completa
@@ -758,7 +758,7 @@
 5001508;"Bandeirantes";MS;boi;"Rebanho bovino";2004;2025;22;272774;177174;não;não;não;-181;0,00039;2,048;-4432;-5526;-2619;sim;"deterioração";"";completa
 5002100;"Bela Vista";MS;boi;"Rebanho bovino";2004;2025;22;430568;352476;não;não;não;-83;0,145;2,519;-4081;-9408;1223;não;"estabilidade ou evidência insuficiente";"";completa
 5002159;"Bodoquena";MS;boi;"Rebanho bovino";2004;2025;22;179976;150476;não;não;não;-107;0,0028;1;-1002;-1461;-436,4;sim;"deterioração";"";completa
-5002209;"Bonito";MS;boi;"Rebanho bovino";2004;2025;22;388935;303598;não;não;não;-129;0,0257;2,618;-4003;-7234;-445,9;não;"estabilidade ou evidência insuficiente";"";completa
+5002209;"Bonito";MS;boi;"Rebanho bovino";2004;2025;22;388935;303598;não;não;não;-129;0,0257;2,618;-4003;-7234;-445,9;sim;"deterioração";"";completa
 5002605;"Camapuã";MS;boi;"Rebanho bovino";2004;2025;22;842080;502668;não;sim;não;-95;0,00803;1;-4361;-7262;-1080;sim;"deterioração";"";completa
 5002704;"Campo Grande";MS;boi;"Rebanho bovino";2004;2025;22;679274;406759;não;não;não;-195;0,00013;2,044;-1,187e+04;-1,455e+04;-8775;sim;"deterioração";"";completa
 5002803;"Caracol";MS;boi;"Rebanho bovino";2004;2025;22;263345;249410;não;não;não;-17;0,776;2,516;-285,4;-2958;2521;não;"estabilidade ou evidência insuficiente";"";completa
@@ -785,8 +785,8 @@
 5007695;"São Gabriel do Oeste";MS;boi;"Rebanho bovino";2004;2025;22;250398;204800;não;não;não;-73;0,0592;1,158;-993,5;-2242;135,9;não;"estabilidade ou evidência insuficiente";"";completa
 5007901;"Sidrolândia";MS;boi;"Rebanho bovino";2004;2025;22;397185;175467;não;não;não;-215;1,46e-05;1,938;-9854;-1,117e+04;-8278;sim;"deterioração";"";completa
 5007935;"Sonora";MS;boi;"Rebanho bovino";2004;2025;22;179087;184026;sim;sim;sim;73;0,233;2,898;2053;-1172;4069;não;"melhora descritiva";"";completa
-5008008;"Terenos";MS;boi;"Rebanho bovino";2004;2025;22;294298;238340;não;não;não;-109;0,0301;1,972;-2256;-3601;-217,8;não;"estabilidade ou evidência insuficiente";"";completa
-5100102;"Acorizal";MT;boi;"Rebanho bovino";2004;2025;22;42912;55160;sim;sim;sim;111;0,0278;1,989;719,4;98,5;1259;não;"melhora descritiva";"";completa
+5008008;"Terenos";MS;boi;"Rebanho bovino";2004;2025;22;294298;238340;não;não;não;-109;0,0301;1,972;-2256;-3601;-217,8;sim;"deterioração";"";completa
+5100102;"Acorizal";MT;boi;"Rebanho bovino";2004;2025;22;42912;55160;sim;sim;sim;111;0,0278;1,989;719,4;98,5;1259;sim;"melhora com evidência estatística";"";completa
 5100300;"Alto Araguaia";MT;boi;"Rebanho bovino";2004;2025;22;195175;136184;não;não;não;5;0,926;1,456;173,7;-1327;1455;não;"estabilidade ou evidência insuficiente";"";completa
 5100409;"Alto Garças";MT;boi;"Rebanho bovino";2004;2025;22;59733;84885;sim;sim;sim;169;2,17e-06;1;1823;1455;2174;sim;"melhora com evidência estatística";"";completa
 5100508;"Alto Paraguai";MT;boi;"Rebanho bovino";2004;2025;22;78517;98169;sim;sim;sim;139;0,00382;1,809;1602;728,6;2179;sim;"melhora com evidência estatística";"";completa
@@ -836,7 +836,7 @@
 5107297;"São José do Povo";MT;boi;"Rebanho bovino";2004;2025;22;66305;80596;sim;sim;sim;170;1,87e-06;1;1579;1224;1975;sim;"melhora com evidência estatística";"";completa
 5107404;"São Pedro da Cipa";MT;boi;"Rebanho bovino";2004;2025;22;18310;45303;sim;sim;sim;87;0,153;2,877;686;-192,5;2016;não;"melhora descritiva";"";completa
 5107602;"Rondonópolis";MT;boi;"Rebanho bovino";2004;2025;22;310484;372168;sim;sim;sim;157;1,09e-05;1;5282;3953;6711;sim;"melhora com evidência estatística";"";completa
-5107701;"Rosário Oeste";MT;boi;"Rebanho bovino";2004;2025;22;228658;250550;sim;sim;sim;113;0,0256;2,003;1964;408,7;3287;não;"melhora descritiva";"";completa
+5107701;"Rosário Oeste";MT;boi;"Rebanho bovino";2004;2025;22;228658;250550;sim;sim;sim;113;0,0256;2,003;1964;408,7;3287;sim;"melhora com evidência estatística";"";completa
 5107750;"Salto do Céu";MT;boi;"Rebanho bovino";2004;2025;22;151897;186662;sim;sim;sim;157;5,06e-05;1,178;4303;2960;5448;sim;"melhora com evidência estatística";"";completa
 5107768;"Santa Rita do Trivelato";MT;boi;"Rebanho bovino";2004;2025;22;27429;35936;sim;sim;sim;101;0,0233;1,545;606,3;231;1155;sim;"melhora com evidência estatística";"";completa
 5107800;"Santo Antônio de Leverger";MT;boi;"Rebanho bovino";2004;2025;22;412535;545700;sim;sim;sim;165;0,000527;1,78;8047;5514;1,067e+04;sim;"melhora com evidência estatística";"";completa
@@ -1022,7 +1022,7 @@
 5107206;"Rio Branco";MT;agua;"Gente atendida com água";2010;2022;13;89,68;100;sim;sim;sim;33;0,147;1,837;0,8964;-1,09;3,065;não;"melhora descritiva";"A população do cálculo mudou em 2022, quando entrou a do Censo.";só as que passaram
 5107263;"Santo Afonso";MT;agua;"Gente atendida com água";2012;2022;9;51,53;100;sim;sim;sim;19;0,0555;1;3,832;0;5,659;não;"melhora descritiva";"A população do cálculo mudou em 2022, quando entrou a do Censo.";só as que passaram
 5107297;"São José do Povo";MT;agua;"Gente atendida com água";;;0;;;;;;;;;;;;;"sem série no repositório";"A população do cálculo mudou em 2022, quando entrou a do Censo.";só as que passaram
-5107404;"São Pedro da Cipa";MT;agua;"Gente atendida com água";2011;2022;10;89,05;98,35;sim;sim;sim;26;0,0232;1;1,095;0,01;1,803;sim;"melhora com evidência estatística";"A população do cálculo mudou em 2022, quando entrou a do Censo.";só as que passaram
+5107404;"São Pedro da Cipa";MT;agua;"Gente atendida com água";2011;2022;10;89,05;98,35;sim;sim;sim;26;0,0232;1;1,095;0,01;1,803;não;"melhora descritiva";"A população do cálculo mudou em 2022, quando entrou a do Censo.";só as que passaram
 5107602;"Rondonópolis";MT;agua;"Gente atendida com água";2010;2022;13;97,58;100;sim;sim;sim;21;0,0495;1;0;0;0;não;"melhora descritiva";"A população do cálculo mudou em 2022, quando entrou a do Censo.";só as que passaram
 5107701;"Rosário Oeste";MT;agua;"Gente atendida com água";2012;2020;5;60,26;100;sim;sim;sim;;;;;;;sem teste;"melhora descritiva";"A população do cálculo mudou em 2022, quando entrou a do Censo.";só as que passaram
 5107750;"Salto do Céu";MT;agua;"Gente atendida com água";;;0;;;;;;;;;;;;;"sem série no repositório";"A população do cálculo mudou em 2022, quando entrou a do Censo.";só as que passaram
@@ -1130,7 +1130,7 @@
 5000252;"Alcinópolis";MS;trat;"Esgoto tratado";2017;2022;6;0,76;41,14;sim;sim;sim;;;;;;;sem teste;"melhora descritiva";"";só as que passaram
 5000708;"Anastácio";MS;trat;"Esgoto tratado";2010;2022;13;7,5;35,15;sim;sim;sim;74;0,00122;1,896;1,614;0,8075;2,68;sim;"melhora com evidência estatística";"";só as que passaram
 5000906;"Antônio João";MS;trat;"Esgoto tratado";2010;2022;13;0;22,75;sim;sim;sim;77;3,4e-06;1;0,97;0,8357;1,84;sim;"melhora com evidência estatística";"";só as que passaram
-5001102;"Aquidauana";MS;trat;"Esgoto tratado";2010;2022;13;11,25;16,4;sim;sim;sim;36;0,0327;1;0,3404;0,05;0,517;não;"melhora descritiva";"";só as que passaram
+5001102;"Aquidauana";MS;trat;"Esgoto tratado";2010;2022;13;11,25;16,4;sim;sim;sim;36;0,0327;1;0,3404;0,05;0,517;sim;"melhora com evidência estatística";"";só as que passaram
 5001508;"Bandeirantes";MS;trat;"Esgoto tratado";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
 5002100;"Bela Vista";MS;trat;"Esgoto tratado";2010;2022;11;18,49;27,55;sim;sim;sim;3;0,876;1;0,07;-0,215;0,7167;não;"melhora descritiva";"";só as que passaram
 5002159;"Bodoquena";MS;trat;"Esgoto tratado";2010;2022;13;20,1;57,46;sim;sim;sim;34;0,136;1,825;2,971;-1,24;7,78;não;"melhora descritiva";"";só as que passaram
@@ -1504,7 +1504,7 @@
 5108402;"Várzea Grande";MT;recic;"Recicláveis recuperados";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
 5108857;"Nova Marilândia";MT;recic;"Recicláveis recuperados";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
 5000252;"Alcinópolis";MS;leite;"Produção de leite";2010;2025;16;3676;1075;não;não;não;-84;0,00702;1,921;-185,3;-266,7;-59,43;sim;"deterioração";"";completa
-5000708;"Anastácio";MS;leite;"Produção de leite";2010;2025;16;4872;2308;não;não;não;-50;0,0274;1;-176,9;-253,8;-49;não;"estabilidade ou evidência insuficiente";"";completa
+5000708;"Anastácio";MS;leite;"Produção de leite";2010;2025;16;4872;2308;não;não;não;-50;0,0274;1;-176,9;-253,8;-49;sim;"deterioração";"";completa
 5000906;"Antônio João";MS;leite;"Produção de leite";2010;2025;16;1392;323;não;não;não;-112;0,000619;2,132;-77,71;-107,4;-30,17;sim;"deterioração";"";completa
 5001102;"Aquidauana";MS;leite;"Produção de leite";2010;2025;16;4463;922;não;não;não;-94;0,0036;2,077;-259,5;-368;-127;sim;"deterioração";"";completa
 5001508;"Bandeirantes";MS;leite;"Produção de leite";2010;2025;16;15632;3615;não;não;não;-84;0,0125;2,237;-950;-1689;-173,1;sim;"deterioração";"";completa
@@ -1590,7 +1590,7 @@
 5107602;"Rondonópolis";MT;leite;"Produção de leite";2010;2025;16;19127;6190;não;não;não;-96;1,89e-05;1;-918,1;-1099;-770;sim;"deterioração";"";completa
 5107701;"Rosário Oeste";MT;leite;"Produção de leite";2010;2025;16;3762;500;não;não;não;-88;8,97e-05;1;-65,47;-142,5;-33;sim;"deterioração";"";completa
 5107750;"Salto do Céu";MT;leite;"Produção de leite";2010;2025;16;8994;3801;não;não;não;-78;0,000527;1;-329,2;-496,5;-186;sim;"deterioração";"";completa
-5107768;"Santa Rita do Trivelato";MT;leite;"Produção de leite";2010;2025;16;367;89;não;não;não;-50;0,0271;1;-22,96;-35,57;-3;não;"estabilidade ou evidência insuficiente";"";completa
+5107768;"Santa Rita do Trivelato";MT;leite;"Produção de leite";2010;2025;16;367;89;não;não;não;-50;0,0271;1;-22,96;-35,57;-3;sim;"deterioração";"";completa
 5107800;"Santo Antônio de Leverger";MT;leite;"Produção de leite";2010;2025;16;1477;1127;não;não;não;-41;0,126;1,39;-32,7;-93,6;26,5;não;"estabilidade ou evidência insuficiente";"";completa
 5107958;"Tangará da Serra";MT;leite;"Produção de leite";2010;2025;16;7058;11261;sim;sim;sim;84;0,0076;1,959;301,4;20;855,6;sim;"melhora com evidência estatística";"";completa
 5108105;"Tesouro";MT;leite;"Produção de leite";2010;2025;16;1849;659;não;não;não;-89;0,00561;2,05;-80,65;-120;-44,5;sim;"deterioração";"";completa
@@ -1620,7 +1620,7 @@
 5005202;"Ladário";MS;mel;"Produção de mel";2010;2025;16;7000;360;não;não;não;-85;0,000149;1;-441,8;-603,6;-250;sim;"deterioração";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5005400;"Maracaju";MS;mel;"Produção de mel";2010;2025;16;6100;1810;não;não;não;-58;0,0103;1;-740;-1252;-236,7;sim;"deterioração";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5005608;"Miranda";MS;mel;"Produção de mel";2010;2025;16;4998;5148;sim;sim;sim;25;0,279;1;72,28;-150;150;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
-5005806;"Nioaque";MS;mel;"Produção de mel";2010;2025;16;9220;15903;sim;sim;sim;56;0,0133;1;283,6;45;666,7;sim;"melhora com evidência estatística";"Parte das séries parte de zero e pode refletir início de registro.";completa
+5005806;"Nioaque";MS;mel;"Produção de mel";2010;2025;16;9220;15903;sim;sim;sim;56;0,0133;1;283,6;45;666,7;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5006408;"Pedro Gomes";MS;mel;"Produção de mel";2010;2025;16;0;0;não;não;sim;11;0,652;1;13,56;-83,33;75;não;"estabilidade ou evidência insuficiente";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5006606;"Ponta Porã";MS;mel;"Produção de mel";2010;2025;16;4020;0;não;não;sim;-4;0,893;1;-18,09;-325;226,4;não;"estabilidade ou evidência insuficiente";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5006903;"Porto Murtinho";MS;mel;"Produção de mel";2010;2025;16;505;1950;sim;sim;sim;49;0,0305;1;157,6;40,91;497,8;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
@@ -1644,7 +1644,7 @@
 5102504;"Cáceres";MT;mel;"Produção de mel";2010;2025;16;12325;23875;sim;não;não;-49;0,0301;1;-500;-865;-130;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5102637;"Campo Novo do Parecis";MT;mel;"Produção de mel";2010;2025;16;8000;980;não;não;não;-45;0,162;2,024;-212,1;-1130;27;não;"estabilidade ou evidência insuficiente";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5102678;"Campo Verde";MT;mel;"Produção de mel";2010;2025;16;6160;9725;sim;sim;não;-35;0,125;1;-417,5;-686,4;51,67;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
-5103007;"Chapada dos Guimarães";MT;mel;"Produção de mel";2010;2025;16;350;13050;sim;sim;sim;73;0,0246;2,084;209,9;24;846,7;sim;"melhora com evidência estatística";"Parte das séries parte de zero e pode refletir início de registro.";completa
+5103007;"Chapada dos Guimarães";MT;mel;"Produção de mel";2010;2025;16;350;13050;sim;sim;sim;73;0,0246;2,084;209,9;24;846,7;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5103403;"Cuiabá";MT;mel;"Produção de mel";2010;2025;16;1000;9380;sim;sim;sim;-16;0,625;1,912;-30,42;-117,8;370;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5103437;"Curvelândia";MT;mel;"Produção de mel";2010;2025;16;0;1800;sim;sim;sim;42;0,0568;2,062;0;0;7,5;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5103452;"Denise";MT;mel;"Produção de mel";2010;2025;16;0;409;sim;sim;não;15;0,129;1;0;0;0;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
@@ -1660,7 +1660,7 @@
 5105002;"Jauru";MT;mel;"Produção de mel";2010;2025;16;0;1850;sim;sim;sim;49;0,0446;2,042;0;0;50;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5105200;"Juscimeira";MT;mel;"Produção de mel";2010;2025;16;0;1950;sim;sim;sim;27;0,238;1;18,51;-12,5;59,09;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5105234;"Lambari D'Oeste";MT;mel;"Produção de mel";2010;2025;16;0;0;não;não;não;-12;0,383;1;0;0;0;não;"estabilidade ou evidência insuficiente";"Parte das séries parte de zero e pode refletir início de registro.";completa
-5105507;"Vila Bela da Santíssima Trindade";MT;mel;"Produção de mel";2010;2025;16;1005;1000;não;não;não;-49;0,0234;1;-22,36;-66,67;0;sim;"deterioração";"Parte das séries parte de zero e pode refletir início de registro.";completa
+5105507;"Vila Bela da Santíssima Trindade";MT;mel;"Produção de mel";2010;2025;16;1005;1000;não;não;não;-49;0,0234;1;-22,36;-66,67;0;não;"estabilidade ou evidência insuficiente";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5105622;"Mirassol d'Oeste";MT;mel;"Produção de mel";2010;2025;16;2460;1775;não;sim;não;9;0,784;1,794;0;-131,9;168,8;não;"estabilidade ou evidência insuficiente";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5105903;"Nobres";MT;mel;"Produção de mel";2010;2025;16;0;850;sim;sim;sim;58;0,00444;1;47,17;0;70,83;sim;"melhora com evidência estatística";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5106000;"Nortelândia";MT;mel;"Produção de mel";2010;2025;16;690;750;sim;não;não;-50;0,0254;1;-60;-120;0;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
@@ -1670,7 +1670,7 @@
 5106372;"Pedra Preta";MT;mel;"Produção de mel";2010;2025;16;0;1875;sim;sim;sim;84;0,000117;1;22,25;13,89;65,33;sim;"melhora com evidência estatística";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5106455;"Planalto da Serra";MT;mel;"Produção de mel";2010;2025;16;220;2825;sim;sim;sim;16;0,497;1;15,83;-12;164,4;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5106505;"Poconé";MT;mel;"Produção de mel";2010;2025;16;12205;20950;sim;sim;sim;5;0,857;1;140,8;-511,4;1099;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
-5106752;"Pontes e Lacerda";MT;mel;"Produção de mel";2010;2025;16;3150;8000;sim;não;sim;51;0,0242;1;219,3;50;433,3;sim;"melhora com evidência estatística";"Parte das séries parte de zero e pode refletir início de registro.";completa
+5106752;"Pontes e Lacerda";MT;mel;"Produção de mel";2010;2025;16;3150;8000;sim;não;sim;51;0,0242;1;219,3;50;433,3;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5106828;"Porto Esperidião";MT;mel;"Produção de mel";2010;2025;16;7466;5250;não;não;não;-70;0,00185;1;-290,4;-426,6;-150;sim;"deterioração";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5106851;"Porto Estrela";MT;mel;"Produção de mel";2010;2025;16;1560;1380;não;sim;não;35;0,124;1;50;-16,25;102,5;não;"estabilidade ou evidência insuficiente";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5107008;"Poxoréu";MT;mel;"Produção de mel";2010;2025;16;1440;10350;sim;sim;sim;15;0,527;1;7,333;-6,667;255;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
@@ -1689,11 +1689,11 @@
 5107958;"Tangará da Serra";MT;mel;"Produção de mel";2010;2025;16;3455;14580;sim;sim;sim;4;0,893;1;44,75;-171;307,1;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5108105;"Tesouro";MT;mel;"Produção de mel";2010;2025;16;0;200;sim;sim;sim;36;0,101;2,031;0;0;13,33;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5108352;"Vale de São Domingos";MT;mel;"Produção de mel";2010;2025;16;1676;2025;sim;não;não;-1;1;1;0;-70,55;87,5;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
-5108402;"Várzea Grande";MT;mel;"Produção de mel";2010;2025;16;245;0;não;não;não;-36;0,0195;1;0;0;0;sim;"deterioração";"Parte das séries parte de zero e pode refletir início de registro.";completa
+5108402;"Várzea Grande";MT;mel;"Produção de mel";2010;2025;16;245;0;não;não;não;-36;0,0195;1;0;0;0;não;"estabilidade ou evidência insuficiente";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5108857;"Nova Marilândia";MT;mel;"Produção de mel";2010;2025;16;0;2050;sim;sim;sim;41;0,0371;1;0;0;84;não;"melhora descritiva";"Parte das séries parte de zero e pode refletir início de registro.";completa
 5000252;"Alcinópolis";MS;mand;"Produção de mandioca";2010;2025;16;180;510;sim;sim;sim;43;0,056;1;10,45;0;25;não;"melhora descritiva";"";completa
 5000708;"Anastácio";MS;mand;"Produção de mandioca";2010;2025;16;2250;1395;não;não;sim;24;0,298;1;30,82;-58,2;82,5;não;"estabilidade ou evidência insuficiente";"";completa
-5000906;"Antônio João";MS;mand;"Produção de mandioca";2010;2025;16;1120;1144;sim;sim;sim;51;0,0218;1;18,96;0;835,8;sim;"melhora com evidência estatística";"";completa
+5000906;"Antônio João";MS;mand;"Produção de mandioca";2010;2025;16;1120;1144;sim;sim;sim;51;0,0218;1;18,96;0;835,8;não;"melhora descritiva";"";completa
 5001102;"Aquidauana";MS;mand;"Produção de mandioca";2010;2025;16;2250;1395;não;não;sim;30;0,182;1;44,51;0;100;não;"estabilidade ou evidência insuficiente";"";completa
 5001508;"Bandeirantes";MS;mand;"Produção de mandioca";2010;2025;16;1200;2800;sim;sim;sim;30;0,189;1;55;-25;118,2;não;"melhora descritiva";"";completa
 5002100;"Bela Vista";MS;mand;"Produção de mandioca";2010;2025;16;1800;1743;não;não;sim;4;0,891;1;0;-112,7;395;não;"estabilidade ou evidência insuficiente";"";completa
@@ -1703,22 +1703,22 @@
 5002704;"Campo Grande";MS;mand;"Produção de mandioca";2010;2025;16;3600;1790;não;não;sim;32;0,156;1;243,1;-15;500;não;"estabilidade ou evidência insuficiente";"";completa
 5002803;"Caracol";MS;mand;"Produção de mandioca";2010;2025;16;1800;831;não;não;não;-32;0,15;1;-33,41;-75;0;não;"estabilidade ou evidência insuficiente";"";completa
 5003108;"Corguinho";MS;mand;"Produção de mandioca";2010;2025;16;1500;1360;não;não;não;-27;0,232;1;-33,59;-87,17;12,5;não;"estabilidade ou evidência insuficiente";"";completa
-5003207;"Corumbá";MS;mand;"Produção de mandioca";2010;2025;16;3000;240;não;não;não;-53;0,0185;1;-239,7;-460;-57,14;sim;"deterioração";"";completa
-5003256;"Costa Rica";MS;mand;"Produção de mandioca";2010;2025;16;750;1100;sim;sim;sim;45;0,0152;1;0;0;23,33;sim;"melhora com evidência estatística";"";completa
-5003306;"Coxim";MS;mand;"Produção de mandioca";2010;2025;16;1200;1600;sim;sim;sim;65;0,0189;1,861;27,27;0;42,86;sim;"melhora com evidência estatística";"";completa
+5003207;"Corumbá";MS;mand;"Produção de mandioca";2010;2025;16;3000;240;não;não;não;-53;0,0185;1;-239,7;-460;-57,14;não;"estabilidade ou evidência insuficiente";"";completa
+5003256;"Costa Rica";MS;mand;"Produção de mandioca";2010;2025;16;750;1100;sim;sim;sim;45;0,0152;1;0;0;23,33;não;"melhora descritiva";"";completa
+5003306;"Coxim";MS;mand;"Produção de mandioca";2010;2025;16;1200;1600;sim;sim;sim;65;0,0189;1,861;27,27;0;42,86;não;"melhora descritiva";"";completa
 5003488;"Dois Irmãos do Buriti";MS;mand;"Produção de mandioca";2010;2025;16;750;1275;sim;sim;sim;28;0,22;1;16,69;-11,25;42;não;"melhora descritiva";"";completa
 5003900;"Figueirão";MS;mand;"Produção de mandioca";2010;2025;16;150;60;não;não;não;-30;0,0834;1;0;0;0;não;"estabilidade ou evidência insuficiente";"";completa
 5004106;"Guia Lopes da Laguna";MS;mand;"Produção de mandioca";2010;2025;16;1800;1196;não;não;não;-44;0,0422;1;-1,548;-40,27;0;não;"estabilidade ou evidência insuficiente";"";completa
-5004908;"Jaraguari";MS;mand;"Produção de mandioca";2010;2025;16;5120;5160;sim;sim;sim;58;0,00972;1;347,7;36;750;sim;"melhora com evidência estatística";"";completa
+5004908;"Jaraguari";MS;mand;"Produção de mandioca";2010;2025;16;5120;5160;sim;sim;sim;58;0,00972;1;347,7;36;750;não;"melhora descritiva";"";completa
 5005004;"Jardim";MS;mand;"Produção de mandioca";2010;2025;16;1500;1232;não;sim;não;9;0,71;1;0;-20,2;36,4;não;"estabilidade ou evidência insuficiente";"";completa
-5005202;"Ladário";MS;mand;"Produção de mandioca";2010;2025;16;600;120;não;não;não;-64;0,0197;1,506;-40,58;-67;-8,333;sim;"deterioração";"";completa
-5005400;"Maracaju";MS;mand;"Produção de mandioca";2010;2025;16;1260;2400;sim;sim;sim;54;0,0156;1;54,77;6;111,1;sim;"melhora com evidência estatística";"";completa
+5005202;"Ladário";MS;mand;"Produção de mandioca";2010;2025;16;600;120;não;não;não;-64;0,0197;1,506;-40,58;-67;-8,333;não;"estabilidade ou evidência insuficiente";"";completa
+5005400;"Maracaju";MS;mand;"Produção de mandioca";2010;2025;16;1260;2400;sim;sim;sim;54;0,0156;1;54,77;6;111,1;não;"melhora descritiva";"";completa
 5005608;"Miranda";MS;mand;"Produção de mandioca";2010;2025;16;3450;450;não;não;não;-64;0,00396;1;-207,3;-281,2;-78,57;sim;"deterioração";"";completa
 5005806;"Nioaque";MS;mand;"Produção de mandioca";2010;2025;16;3000;2840;não;sim;não;11;0,651;1;17,8;-200;220,6;não;"estabilidade ou evidência insuficiente";"";completa
 5006408;"Pedro Gomes";MS;mand;"Produção de mandioca";2010;2025;16;1500;1050;não;não;não;-16;0,606;1,907;0;-56,25;37,5;não;"estabilidade ou evidência insuficiente";"";completa
-5006606;"Ponta Porã";MS;mand;"Produção de mandioca";2010;2025;16;19500;4800;não;não;não;-58;0,0103;1;-901;-1836;-173,9;sim;"deterioração";"";completa
+5006606;"Ponta Porã";MS;mand;"Produção de mandioca";2010;2025;16;19500;4800;não;não;não;-58;0,0103;1;-901;-1836;-173,9;não;"estabilidade ou evidência insuficiente";"";completa
 5006903;"Porto Murtinho";MS;mand;"Produção de mandioca";2010;2025;16;300;435;sim;não;sim;-32;0,234;1,424;-7,417;-32,25;12,5;não;"melhora descritiva";"";completa
-5007109;"Ribas do Rio Pardo";MS;mand;"Produção de mandioca";2010;2025;16;1600;1500;não;não;não;-57;0,00941;1;-45,81;-74,29;0;sim;"deterioração";"";completa
+5007109;"Ribas do Rio Pardo";MS;mand;"Produção de mandioca";2010;2025;16;1600;1500;não;não;não;-57;0,00941;1;-45,81;-74,29;0;não;"estabilidade ou evidência insuficiente";"";completa
 5007307;"Rio Negro";MS;mand;"Produção de mandioca";2010;2025;16;810;640;não;não;sim;1;1;1;0;-10;45;não;"estabilidade ou evidência insuficiente";"";completa
 5007406;"Rio Verde de Mato Grosso";MS;mand;"Produção de mandioca";2010;2025;16;1800;3000;sim;sim;sim;44;0,117;1,727;100;0;200;não;"melhora descritiva";"";completa
 5007505;"Rochedo";MS;mand;"Produção de mandioca";2010;2025;16;1500;2192;sim;sim;sim;30;0,186;1;49,71;-16,67;80,5;não;"melhora descritiva";"";completa
@@ -1739,7 +1739,7 @@
 5102637;"Campo Novo do Parecis";MT;mand;"Produção de mandioca";2010;2025;16;1500;534;não;não;não;-28;0,37;1,94;-27,8;-115;30,44;não;"estabilidade ou evidência insuficiente";"";completa
 5102678;"Campo Verde";MT;mand;"Produção de mandioca";2010;2025;16;2550;2800;sim;sim;não;31;0,171;1;19,27;-14,29;52;não;"melhora descritiva";"";completa
 5103007;"Chapada dos Guimarães";MT;mand;"Produção de mandioca";2010;2025;16;3900;1706;não;não;não;-3;0,949;2,061;0;-550;300;não;"estabilidade ou evidência insuficiente";"";completa
-5103403;"Cuiabá";MT;mand;"Produção de mandioca";2010;2025;16;4000;2950;não;não;não;-52;0,0109;1;-62,05;-100;0;sim;"deterioração";"";completa
+5103403;"Cuiabá";MT;mand;"Produção de mandioca";2010;2025;16;4000;2950;não;não;não;-52;0,0109;1;-62,05;-100;0;não;"estabilidade ou evidência insuficiente";"";completa
 5103437;"Curvelândia";MT;mand;"Produção de mandioca";2010;2025;16;1440;850;não;não;não;-74;0,000827;1;-48,42;-72;-22,86;sim;"deterioração";"";completa
 5103452;"Denise";MT;mand;"Produção de mandioca";2010;2025;16;900;689;não;sim;não;70;0,00169;1;46,89;23,9;60;sim;"estabilidade ou evidência insuficiente";"";completa
 5103502;"Diamantino";MT;mand;"Produção de mandioca";2010;2025;16;7500;4747;não;não;não;24;0,465;2,024;218,8;-300;315;não;"estabilidade ou evidência insuficiente";"";completa
@@ -1752,7 +1752,7 @@
 5104807;"Jaciara";MT;mand;"Produção de mandioca";2010;2025;16;510;750;sim;sim;sim;49;0,088;1,981;19,23;0;93,75;não;"melhora descritiva";"";completa
 5104906;"Jangada";MT;mand;"Produção de mandioca";2010;2025;16;2400;1651;não;não;não;-26;0,401;1,833;-28,57;-155,6;56,38;não;"estabilidade ou evidência insuficiente";"";completa
 5105002;"Jauru";MT;mand;"Produção de mandioca";2010;2025;16;1200;400;não;não;não;-43;0,17;2,036;-40,8;-93,75;0;não;"estabilidade ou evidência insuficiente";"";completa
-5105200;"Juscimeira";MT;mand;"Produção de mandioca";2010;2025;16;3485;3600;sim;sim;sim;75;0,0112;1,85;85,34;0;200,8;sim;"melhora com evidência estatística";"";completa
+5105200;"Juscimeira";MT;mand;"Produção de mandioca";2010;2025;16;3485;3600;sim;sim;sim;75;0,0112;1,85;85,34;0;200,8;não;"melhora descritiva";"";completa
 5105234;"Lambari D'Oeste";MT;mand;"Produção de mandioca";2010;2025;16;1200;438;não;não;não;-50;0,0266;1;-51,65;-91,43;-4;não;"estabilidade ou evidência insuficiente";"";completa
 5105507;"Vila Bela da Santíssima Trindade";MT;mand;"Produção de mandioca";2010;2025;16;1680;1300;não;não;sim;40;0,0771;1;79,25;0;114,8;não;"estabilidade ou evidência insuficiente";"";completa
 5105622;"Mirassol d'Oeste";MT;mand;"Produção de mandioca";2010;2025;16;1300;432;não;não;não;-61;0,0454;1,869;-86,72;-162,5;0;não;"estabilidade ou evidência insuficiente";"";completa
@@ -1779,11 +1779,11 @@
 5107701;"Rosário Oeste";MT;mand;"Produção de mandioca";2010;2025;16;35000;2767;não;sim;não;32;0,161;1;72,7;-115,7;257,4;não;"estabilidade ou evidência insuficiente";"";completa
 5107750;"Salto do Céu";MT;mand;"Produção de mandioca";2010;2025;16;520;288;não;não;sim;10;0,683;1;6,405;-33;20,62;não;"estabilidade ou evidência insuficiente";"";completa
 5107768;"Santa Rita do Trivelato";MT;mand;"Produção de mandioca";2010;2025;16;0;0;não;não;não;-7;0,635;1;0;0;0;não;"estabilidade ou evidência insuficiente";"";completa
-5107800;"Santo Antônio de Leverger";MT;mand;"Produção de mandioca";2010;2025;16;4200;6187;sim;sim;sim;53;0,0116;1;94,44;0;182,2;sim;"melhora com evidência estatística";"";completa
+5107800;"Santo Antônio de Leverger";MT;mand;"Produção de mandioca";2010;2025;16;4200;6187;sim;sim;sim;53;0,0116;1;94,44;0;182,2;não;"melhora descritiva";"";completa
 5107958;"Tangará da Serra";MT;mand;"Produção de mandioca";2010;2025;16;4000;8820;sim;sim;sim;8;0,75;1;5;-142,5;268,8;não;"melhora descritiva";"";completa
 5108105;"Tesouro";MT;mand;"Produção de mandioca";2010;2025;16;1200;1200;não;não;não;0;1;1;0;0;0;não;"estabilidade ou evidência insuficiente";"";completa
 5108352;"Vale de São Domingos";MT;mand;"Produção de mandioca";2010;2025;16;520;600;sim;não;sim;46;0,0396;1;24,92;0;40;não;"melhora descritiva";"";completa
-5108402;"Várzea Grande";MT;mand;"Produção de mandioca";2010;2025;16;3000;300;não;não;não;-73;0,0201;2,084;-71,67;-233,3;0;sim;"deterioração";"";completa
+5108402;"Várzea Grande";MT;mand;"Produção de mandioca";2010;2025;16;3000;300;não;não;não;-73;0,0201;2,084;-71,67;-233,3;0;não;"estabilidade ou evidência insuficiente";"";completa
 5108857;"Nova Marilândia";MT;mand;"Produção de mandioca";2010;2025;16;750;380;não;não;não;-39;0,0791;1;-18,38;-31,43;0;não;"estabilidade ou evidência insuficiente";"";completa
 5000252;"Alcinópolis";MS;peixe;"Peixe de cultivo";2017;2025;9;700;800;sim;não;sim;12;0,251;1;325;-100;725;não;"melhora descritiva";"";completa
 5000708;"Anastácio";MS;peixe;"Peixe de cultivo";2017;2017;1;1000;1000;;;;;;;;;;sem teste;"dados insuficientes";"";completa
@@ -1843,10 +1843,10 @@
 5104203;"Guiratinga";MT;peixe;"Peixe de cultivo";2013;2025;13;3000;119109;sim;sim;sim;44;0,00871;1;8595;241,4;1,395e+04;sim;"melhora com evidência estatística";"";completa
 5104500;"Indiavaí";MT;peixe;"Peixe de cultivo";2013;2025;13;69539;93752;sim;sim;não;31;0,0667;1;3459;-120;6775;não;"melhora descritiva";"";completa
 5104609;"Itiquira";MT;peixe;"Peixe de cultivo";2013;2025;13;1750;19144;sim;sim;sim;28;0,0995;1;1855;-146,3;6737;não;"melhora descritiva";"";completa
-5104807;"Jaciara";MT;peixe;"Peixe de cultivo";2013;2025;13;3800;516141;sim;sim;sim;40;0,0173;1;1,113e+04;383,3;3,338e+04;sim;"melhora com evidência estatística";"";completa
+5104807;"Jaciara";MT;peixe;"Peixe de cultivo";2013;2025;13;3800;516141;sim;sim;sim;40;0,0173;1;1,113e+04;383,3;3,338e+04;não;"melhora descritiva";"";completa
 5104906;"Jangada";MT;peixe;"Peixe de cultivo";2013;2025;13;7021596;217140;não;não;não;-10;0,583;1;-3393;-8,871e+04;2,242e+04;não;"estabilidade ou evidência insuficiente";"";completa
 5105002;"Jauru";MT;peixe;"Peixe de cultivo";2017;2025;9;40000;41805;sim;sim;não;-5;0,67;1;-1925;-5575;1001;não;"melhora descritiva";"";completa
-5105200;"Juscimeira";MT;peixe;"Peixe de cultivo";2013;2025;13;26670;1479189;sim;sim;sim;42;0,0124;1;5,703e+04;1,725e+04;1,113e+05;sim;"melhora com evidência estatística";"";completa
+5105200;"Juscimeira";MT;peixe;"Peixe de cultivo";2013;2025;13;26670;1479189;sim;sim;sim;42;0,0124;1;5,703e+04;1,725e+04;1,113e+05;não;"melhora descritiva";"";completa
 5105234;"Lambari D'Oeste";MT;peixe;"Peixe de cultivo";2014;2025;12;214650;27272;não;não;não;-30;0,0467;1;-5650;-1,962e+04;-416,6;não;"estabilidade ou evidência insuficiente";"";completa
 5105507;"Vila Bela da Santíssima Trindade";MT;peixe;"Peixe de cultivo";2013;2025;13;133200;48500;não;não;não;-26;0,26;1,896;-8445;-2,073e+04;1929;não;"estabilidade ou evidência insuficiente";"";completa
 5105622;"Mirassol d'Oeste";MT;peixe;"Peixe de cultivo";2013;2025;13;250077;237413;não;sim;não;-8;0,668;1;-2812;-1,417e+04;1,075e+04;não;"estabilidade ou evidência insuficiente";"";completa
@@ -1878,7 +1878,7 @@
 5108105;"Tesouro";MT;peixe;"Peixe de cultivo";2013;2025;13;104792;169865;sim;sim;não;-4;0,855;1;-824;-1,029e+04;4633;não;"melhora descritiva";"";completa
 5108352;"Vale de São Domingos";MT;peixe;"Peixe de cultivo";2013;2025;13;27400;43770;sim;sim;sim;29;0,087;1;1133;-646;2214;não;"melhora descritiva";"";completa
 5108402;"Várzea Grande";MT;peixe;"Peixe de cultivo";2013;2025;13;3112004;2008386;não;não;não;-14;0,575;1,997;-5,515e+04;-5,909e+05;9,6e+04;não;"estabilidade ou evidência insuficiente";"";completa
-5108857;"Nova Marilândia";MT;peixe;"Peixe de cultivo";2013;2025;13;4300;270757;sim;sim;sim;38;0,024;1;1,441e+04;2740;2,47e+04;sim;"melhora com evidência estatística";"";completa
+5108857;"Nova Marilândia";MT;peixe;"Peixe de cultivo";2013;2025;13;4300;270757;sim;sim;sim;38;0,024;1;1,441e+04;2740;2,47e+04;não;"melhora descritiva";"";completa
 5000252;"Alcinópolis";MS;pn;"Pré-natal com 7 consultas ou mais";2013;2025;5;71,54;87,82;sim;sim;sim;;;;;;;sem teste;"melhora descritiva";"";só as que passaram
 5000708;"Anastácio";MS;pn;"Pré-natal com 7 consultas ou mais";2013;2025;5;48,11;80;sim;sim;sim;;;;;;;sem teste;"melhora descritiva";"";só as que passaram
 5000906;"Antônio João";MS;pn;"Pré-natal com 7 consultas ou mais";2013;2025;5;55,89;75,54;sim;sim;sim;;;;;;;sem teste;"melhora descritiva";"";só as que passaram
@@ -2096,7 +2096,7 @@
 5006903;"Porto Murtinho";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
 5007109;"Ribas do Rio Pardo";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
 5007307;"Rio Negro";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5007406;"Rio Verde de Mato Grosso";MS;queim;"Área queimada";2016;2025;10;10521;233;sim;;;-29;0,0123;1;-1122;-1725;-517;sim;"melhora com evidência estatística";"";só as que passaram
+5007406;"Rio Verde de Mato Grosso";MS;queim;"Área queimada";2016;2025;10;10521;233;sim;;;-29;0,0123;1;-1122;-1725;-517;não;"melhora descritiva";"";só as que passaram
 5007505;"Rochedo";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
 5007695;"São Gabriel do Oeste";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
 5007901;"Sidrolândia";MS;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
@@ -2149,7 +2149,7 @@
 5107156;"Reserva do Cabaçal";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
 5107206;"Rio Branco";MT;queim;"Área queimada";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
 5107263;"Santo Afonso";MT;queim;"Área queimada";2016;2025;10;425;434;sim;;;-13;0,283;1;-7;-51;19;não;"melhora descritiva";"";só as que passaram
-5107297;"São José do Povo";MT;queim;"Área queimada";2016;2025;10;776;0;sim;;;-30;0,00921;1;-6;-98,83;-0,8571;sim;"melhora com evidência estatística";"";só as que passaram
+5107297;"São José do Povo";MT;queim;"Área queimada";2016;2025;10;776;0;sim;;;-30;0,00921;1;-6;-98,83;-0,8571;não;"melhora descritiva";"";só as que passaram
 5107404;"São Pedro da Cipa";MT;queim;"Área queimada";2016;2025;10;326;109;sim;;;-13;0,283;1;-11,25;-43,5;18,75;não;"melhora descritiva";"";só as que passaram
 5107602;"Rondonópolis";MT;queim;"Área queimada";2016;2025;10;1193;761;sim;;;1;1;1;9;-427,2;1138;não;"melhora descritiva";"";só as que passaram
 5107701;"Rosário Oeste";MT;queim;"Área queimada";2016;2025;10;21388;15869;sim;;;-3;0,858;1;-613,2;-1,26e+04;1,487e+04;não;"melhora descritiva";"";só as que passaram
@@ -2300,7 +2300,7 @@
 5101605;"Barão de Melgaço";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
 5101704;"Barra do Bugres";MT;asup;"Superfície de água";2016;2025;10;2577;2760;sim;;;8;0,53;1;20,33;-27,5;47,6;não;"melhora descritiva";"";só as que passaram
 5102504;"Cáceres";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5102637;"Campo Novo do Parecis";MT;asup;"Superfície de água";2016;2025;10;394;554;sim;;;36;0,00167;1;19,83;8;26;sim;"comparabilidade comprometida";"";só as que passaram
+5102637;"Campo Novo do Parecis";MT;asup;"Superfície de água";2016;2025;10;394;554;sim;;;36;0,00167;1;19,83;8;26;não;"comparabilidade comprometida";"";só as que passaram
 5102678;"Campo Verde";MT;asup;"Superfície de água";2016;2025;10;356;351;sim;;;1;1;1;0,1667;-8;5,4;não;"melhora descritiva";"";só as que passaram
 5103007;"Chapada dos Guimarães";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
 5103403;"Cuiabá";MT;asup;"Superfície de água";2016;2025;10;1658;1695;sim;;;11;0,371;1;4,25;-30,75;20;não;"melhora descritiva";"";só as que passaram
@@ -2344,11 +2344,11 @@
 5107750;"Salto do Céu";MT;asup;"Superfície de água";2016;2025;10;107;134;sim;;;7;0,589;1;0,6667;-1,25;5,333;não;"melhora descritiva";"";só as que passaram
 5107768;"Santa Rita do Trivelato";MT;asup;"Superfície de água";2016;2025;10;821;992;sim;;;25;0,0318;1;11,5;6;26;não;"comparabilidade comprometida";"";só as que passaram
 5107800;"Santo Antônio de Leverger";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5107958;"Tangará da Serra";MT;asup;"Superfície de água";2016;2025;10;1301;1569;sim;;;27;0,02;1;25,5;8;40,2;sim;"comparabilidade comprometida";"";só as que passaram
+5107958;"Tangará da Serra";MT;asup;"Superfície de água";2016;2025;10;1301;1569;sim;;;27;0,02;1;25,5;8;40,2;não;"comparabilidade comprometida";"";só as que passaram
 5108105;"Tesouro";MT;asup;"Superfície de água";2016;2025;10;971;1090;sim;;;7;0,592;1;18;-14,5;36,8;não;"comparabilidade comprometida";"";só as que passaram
 5108352;"Vale de São Domingos";MT;asup;"Superfície de água";2016;2025;10;394;402;sim;;;10;0,414;1;0,8889;-1,667;2,5;não;"melhora descritiva";"";só as que passaram
 5108402;"Várzea Grande";MT;asup;"Superfície de água";;;0;;;;;;;;;;;;;"sem série no repositório";"";só as que passaram
-5108857;"Nova Marilândia";MT;asup;"Superfície de água";2016;2025;10;71;95;sim;;;31;0,00729;1;2,2;1;3,333;sim;"melhora com evidência estatística";"";só as que passaram
+5108857;"Nova Marilândia";MT;asup;"Superfície de água";2016;2025;10;71;95;sim;;;31;0,00729;1;2,2;1;3,333;não;"melhora descritiva";"";só as que passaram
 5000252;"Alcinópolis";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
 5000708;"Anastácio";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
 5000906;"Antônio João";MS;vsec;"Vegetação em regeneração";;;0;;;;;;;;;;;;;"sem série no repositório";"Erros dos mapas anuais geram falsos eventos de regeneração.";só as que passaram
@@ -2847,7 +2847,7 @@
 5006606;"Ponta Porã";MS;creche;"Crianças na creche";2008;2025;18;473;2256;sim;sim;sim;123;3,82e-06;1;90,5;68,55;115;sim;"melhora com evidência estatística";"";completa
 5006903;"Porto Murtinho";MS;creche;"Crianças na creche";2008;2025;18;57;338;sim;sim;sim;106;0,00457;1,97;14,94;4,909;22,43;sim;"melhora com evidência estatística";"";completa
 5007109;"Ribas do Rio Pardo";MS;creche;"Crianças na creche";2008;2025;18;36;785;sim;sim;sim;131;8,47e-07;1;38,73;32;45,09;sim;"melhora com evidência estatística";"";completa
-5007307;"Rio Negro";MS;creche;"Crianças na creche";2008;2025;18;111;101;não;não;não;-58;0,0307;1;-2,429;-4,25;-0,3333;não;"estabilidade ou evidência insuficiente";"";completa
+5007307;"Rio Negro";MS;creche;"Crianças na creche";2008;2025;18;111;101;não;não;não;-58;0,0307;1;-2,429;-4,25;-0,3333;sim;"deterioração";"";completa
 5007406;"Rio Verde de Mato Grosso";MS;creche;"Crianças na creche";2008;2025;18;169;473;sim;sim;sim;128;1,48e-06;1;19,36;16,6;21,5;sim;"melhora com evidência estatística";"";completa
 5007505;"Rochedo";MS;creche;"Crianças na creche";2008;2025;18;37;113;sim;sim;sim;130;1,01e-06;1;5,333;4,5;6,5;sim;"melhora com evidência estatística";"";completa
 5007695;"São Gabriel do Oeste";MS;creche;"Crianças na creche";2008;2025;18;295;1058;sim;sim;sim;105;0,002;1,625;57;30,25;83;sim;"melhora com evidência estatística";"";completa
@@ -2872,7 +2872,7 @@
 5103452;"Denise";MT;creche;"Crianças na creche";2008;2025;18;86;142;sim;sim;sim;100;0,000175;1;7;4;8,667;sim;"melhora com evidência estatística";"";completa
 5103502;"Diamantino";MT;creche;"Crianças na creche";2008;2025;18;449;725;sim;sim;sim;100;0,00471;1,763;22,18;10,82;33,7;sim;"melhora com evidência estatística";"";completa
 5103601;"Dom Aquino";MT;creche;"Crianças na creche";2008;2025;18;133;165;sim;sim;sim;76;0,00447;1;2,667;0,7273;5,143;sim;"melhora com evidência estatística";"";completa
-5103809;"Figueirópolis D'Oeste";MT;creche;"Crianças na creche";2015;2025;11;52;61;sim;sim;sim;28;0,035;1;3,5;0,3333;5,5;não;"melhora descritiva";"";completa
+5103809;"Figueirópolis D'Oeste";MT;creche;"Crianças na creche";2015;2025;11;52;61;sim;sim;sim;28;0,035;1;3,5;0,3333;5,5;sim;"melhora com evidência estatística";"";completa
 5103957;"Glória D'Oeste";MT;creche;"Crianças na creche";2008;2025;18;60;70;sim;sim;sim;32;0,239;1;0,7333;-0,4;1,643;não;"melhora descritiva";"";completa
 5104203;"Guiratinga";MT;creche;"Crianças na creche";2008;2025;18;75;145;sim;sim;sim;77;0,00399;1;3;1;4,818;sim;"melhora com evidência estatística";"";completa
 5104500;"Indiavaí";MT;creche;"Crianças na creche";2008;2025;16;13;44;sim;sim;sim;46;0,0419;1;1,354;0;2,833;não;"melhora descritiva";"";completa
@@ -2920,8 +2920,8 @@
 5001508;"Bandeirantes";MS;pronaf;"Crédito do Pronaf";2013;2025;13;461375,27;1036974;não;;não;4;0,855;1;2,449e+04;-7,176e+04;1,544e+05;não;"estabilidade ou evidência insuficiente";"";completa
 5002100;"Bela Vista";MS;pronaf;"Crédito do Pronaf";2013;2025;13;2296355,7;1203790,5;não;;não;-56;0,000792;1;-2,154e+05;-3,169e+05;-1,265e+05;sim;"deterioração";"";completa
 5002159;"Bodoquena";MS;pronaf;"Crédito do Pronaf";2013;2025;13;4336650,5;2300277,2;sim;;sim;-22;0,347;1,854;-1,185e+05;-5,185e+05;1,303e+05;não;"melhora descritiva";"";completa
-5002209;"Bonito";MS;pronaf;"Crédito do Pronaf";2013;2025;13;4819682,9;1632700,6;não;;não;-46;0,00604;1;-2,493e+05;-3,988e+05;-1,031e+05;sim;"deterioração";"";completa
-5002605;"Camapuã";MS;pronaf;"Crédito do Pronaf";2013;2025;13;2581157,4;5931544,6;sim;;sim;44;0,00871;1;2,922e+05;1,205e+05;4,482e+05;sim;"melhora com evidência estatística";"";completa
+5002209;"Bonito";MS;pronaf;"Crédito do Pronaf";2013;2025;13;4819682,9;1632700,6;não;;não;-46;0,00604;1;-2,493e+05;-3,988e+05;-1,031e+05;não;"estabilidade ou evidência insuficiente";"";completa
+5002605;"Camapuã";MS;pronaf;"Crédito do Pronaf";2013;2025;13;2581157,4;5931544,6;sim;;sim;44;0,00871;1;2,922e+05;1,205e+05;4,482e+05;não;"melhora descritiva";"";completa
 5002704;"Campo Grande";MS;pronaf;"Crédito do Pronaf";2013;2025;13;2060351,8;4776764,8;sim;;sim;-2;0,951;1;-3,757e+04;-1,749e+05;2,198e+05;não;"melhora descritiva";"";completa
 5002803;"Caracol";MS;pronaf;"Crédito do Pronaf";2013;2025;13;1147323,8;665511,61;não;;sim;-10;0,583;1;-2,136e+04;-8,406e+04;3,984e+04;não;"estabilidade ou evidência insuficiente";"";completa
 5003108;"Corguinho";MS;pronaf;"Crédito do Pronaf";2013;2025;13;780321,85;3444200,1;sim;;sim;26;0,265;1,871;9,073e+04;-9,748e+04;2,786e+05;não;"melhora descritiva";"";completa
@@ -2934,9 +2934,9 @@
 5004908;"Jaraguari";MS;pronaf;"Crédito do Pronaf";2013;2025;13;2794852,7;3198875,1;sim;;sim;8;0,669;1;3,309e+04;-1,812e+05;1,86e+05;não;"melhora descritiva";"";completa
 5005004;"Jardim";MS;pronaf;"Crédito do Pronaf";2013;2025;13;3912896,2;2823310,4;não;;não;-10;0,583;1;-6,707e+04;-3,023e+05;1,532e+05;não;"estabilidade ou evidência insuficiente";"";completa
 5005202;"Ladário";MS;pronaf;"Crédito do Pronaf";2015;2025;6;102226,53;218057,84;;;;;;;;;;sem teste;"dados insuficientes";"";completa
-5005400;"Maracaju";MS;pronaf;"Crédito do Pronaf";2013;2025;13;3999465,8;4124513,3;sim;;não;-40;0,0173;1;-3,13e+05;-4,536e+05;-1,22e+05;sim;"melhora descritiva";"";completa
-5005608;"Miranda";MS;pronaf;"Crédito do Pronaf";2013;2025;13;2460072,4;1905184,3;não;;não;-44;0,00871;1;-1,668e+05;-3,047e+05;-5,464e+04;sim;"deterioração";"";completa
-5005806;"Nioaque";MS;pronaf;"Crédito do Pronaf";2013;2025;13;4027282,2;35873506;sim;;sim;40;0,0173;1;9,609e+05;3,053e+05;2,212e+06;sim;"melhora com evidência estatística";"";completa
+5005400;"Maracaju";MS;pronaf;"Crédito do Pronaf";2013;2025;13;3999465,8;4124513,3;sim;;não;-40;0,0173;1;-3,13e+05;-4,536e+05;-1,22e+05;não;"melhora descritiva";"";completa
+5005608;"Miranda";MS;pronaf;"Crédito do Pronaf";2013;2025;13;2460072,4;1905184,3;não;;não;-44;0,00871;1;-1,668e+05;-3,047e+05;-5,464e+04;não;"estabilidade ou evidência insuficiente";"";completa
+5005806;"Nioaque";MS;pronaf;"Crédito do Pronaf";2013;2025;13;4027282,2;35873506;sim;;sim;40;0,0173;1;9,609e+05;3,053e+05;2,212e+06;não;"melhora descritiva";"";completa
 5006408;"Pedro Gomes";MS;pronaf;"Crédito do Pronaf";2013;2025;13;3606260,5;2801618,9;sim;;sim;-22;0,2;1;-6,943e+04;-2,784e+05;5,389e+04;não;"melhora descritiva";"";completa
 5006606;"Ponta Porã";MS;pronaf;"Crédito do Pronaf";2013;2025;13;5243228,9;38868647;sim;;sim;54;0,00122;1;9,625e+05;4,857e+05;1,679e+06;sim;"melhora com evidência estatística";"";completa
 5006903;"Porto Murtinho";MS;pronaf;"Crédito do Pronaf";2013;2025;13;270302,02;74091,83;sim;;não;-22;0,2;1;-1,127e+04;-5,098e+04;7415;não;"melhora descritiva";"";completa
@@ -2951,15 +2951,15 @@
 5100102;"Acorizal";MT;pronaf;"Crédito do Pronaf";2013;2025;11;1136332,5;1069300;;;;-15;0,276;1;-4,707e+04;-1,246e+05;1,607e+04;não;"dados insuficientes";"";completa
 5100300;"Alto Araguaia";MT;pronaf;"Crédito do Pronaf";2013;2025;13;3137520,2;2580578,6;sim;;sim;-14;0,428;1;-7,459e+04;-2,87e+05;1,497e+05;não;"melhora descritiva";"";completa
 5100409;"Alto Garças";MT;pronaf;"Crédito do Pronaf";2013;2025;7;3990387,9;12000;;;;;;;;;;sem teste;"dados insuficientes";"";completa
-5100508;"Alto Paraguai";MT;pronaf;"Crédito do Pronaf";2013;2025;13;1612490;9719973;sim;;sim;40;0,0173;1;9,132e+05;1,306e+05;1,559e+06;sim;"melhora com evidência estatística";"";completa
+5100508;"Alto Paraguai";MT;pronaf;"Crédito do Pronaf";2013;2025;13;1612490;9719973;sim;;sim;40;0,0173;1;9,132e+05;1,306e+05;1,559e+06;não;"melhora descritiva";"";completa
 5100607;"Alto Taquari";MT;pronaf;"Crédito do Pronaf";2013;2024;10;521926,49;172841,72;;;;-19;0,107;1;-3,362e+04;-6,726e+04;8566;não;"dados insuficientes";"";completa
 5101258;"Araputanga";MT;pronaf;"Crédito do Pronaf";2013;2025;13;11738374;13556314;não;;sim;24;0,161;1;4,398e+05;-1,274e+05;1,025e+06;não;"estabilidade ou evidência insuficiente";"";completa
 5101308;"Arenápolis";MT;pronaf;"Crédito do Pronaf";2013;2025;13;6393813,6;1067034,1;não;;sim;-56;0,000792;1;-4,266e+05;-7,148e+05;-1,661e+05;sim;"deterioração";"";completa
 5101605;"Barão de Melgaço";MT;pronaf;"Crédito do Pronaf";2013;2025;13;6831025,2;687680,54;não;;não;-10;0,583;1;-4,497e+04;-5,82e+05;6,969e+04;não;"estabilidade ou evidência insuficiente";"";completa
 5101704;"Barra do Bugres";MT;pronaf;"Crédito do Pronaf";2013;2025;13;641391,75;4522920,8;não;;sim;30;0,0769;1;2,978e+05;-1,488e+04;5,985e+05;não;"estabilidade ou evidência insuficiente";"";completa
-5102504;"Cáceres";MT;pronaf;"Crédito do Pronaf";2013;2025;13;20483620;54773749;sim;;sim;40;0,0173;1;3,171e+06;1,018e+06;5,503e+06;sim;"melhora com evidência estatística";"";completa
+5102504;"Cáceres";MT;pronaf;"Crédito do Pronaf";2013;2025;13;20483620;54773749;sim;;sim;40;0,0173;1;3,171e+06;1,018e+06;5,503e+06;não;"melhora descritiva";"";completa
 5102637;"Campo Novo do Parecis";MT;pronaf;"Crédito do Pronaf";2013;2025;13;1392446,1;1350415;não;;sim;12;0,502;1;2,475e+04;-3,245e+04;1,301e+05;não;"estabilidade ou evidência insuficiente";"";completa
-5102678;"Campo Verde";MT;pronaf;"Crédito do Pronaf";2013;2025;13;6386647,3;12758836;sim;;sim;40;0,0173;1;5,846e+05;9,592e+04;9,768e+05;sim;"melhora com evidência estatística";"";completa
+5102678;"Campo Verde";MT;pronaf;"Crédito do Pronaf";2013;2025;13;6386647,3;12758836;sim;;sim;40;0,0173;1;5,846e+05;9,592e+04;9,768e+05;não;"melhora descritiva";"";completa
 5103007;"Chapada dos Guimarães";MT;pronaf;"Crédito do Pronaf";2013;2025;13;6223466,9;4731019,7;não;;sim;16;0,36;1;1,357e+05;-1,662e+05;4,584e+05;não;"estabilidade ou evidência insuficiente";"";completa
 5103403;"Cuiabá";MT;pronaf;"Crédito do Pronaf";2013;2025;13;1136775,8;888448,46;sim;;sim;10;0,583;1;1,983e+04;-4,147e+04;1,11e+05;não;"melhora descritiva";"";completa
 5103437;"Curvelândia";MT;pronaf;"Crédito do Pronaf";2013;2025;13;1781645,1;3142154;não;;sim;28;0,0995;1;3,031e+05;-1,13e+05;4,326e+05;não;"estabilidade ou evidência insuficiente";"";completa
@@ -2967,13 +2967,13 @@
 5103502;"Diamantino";MT;pronaf;"Crédito do Pronaf";2013;2025;13;9992267;4286010,3;sim;;sim;-8;0,763;1,997;-1,404e+05;-1,544e+06;8,416e+05;não;"melhora descritiva";"";completa
 5103601;"Dom Aquino";MT;pronaf;"Crédito do Pronaf";2013;2025;13;7065342,7;5043340,2;não;;sim;6;0,76;1;5,07e+04;-6,016e+05;3,241e+05;não;"estabilidade ou evidência insuficiente";"";completa
 5103809;"Figueirópolis D'Oeste";MT;pronaf;"Crédito do Pronaf";2013;2025;13;22393136;10756158;não;;sim;8;0,669;1;1,8e+05;-8,116e+05;2,181e+06;não;"estabilidade ou evidência insuficiente";"";completa
-5103957;"Glória D'Oeste";MT;pronaf;"Crédito do Pronaf";2013;2025;13;1816494,6;4695758,2;não;;sim;42;0,0124;1;4,893e+05;1,902e+05;7,629e+05;sim;"estabilidade ou evidência insuficiente";"";completa
+5103957;"Glória D'Oeste";MT;pronaf;"Crédito do Pronaf";2013;2025;13;1816494,6;4695758,2;não;;sim;42;0,0124;1;4,893e+05;1,902e+05;7,629e+05;não;"estabilidade ou evidência insuficiente";"";completa
 5104203;"Guiratinga";MT;pronaf;"Crédito do Pronaf";2013;2025;13;4133534,9;2006638,2;não;;sim;-32;0,0586;1;-1,714e+05;-4,193e+05;1,275e+04;não;"estabilidade ou evidência insuficiente";"";completa
-5104500;"Indiavaí";MT;pronaf;"Crédito do Pronaf";2013;2025;13;3632070,1;5478911,5;não;;sim;38;0,024;1;3,23e+05;5,468e+04;7,052e+05;sim;"estabilidade ou evidência insuficiente";"";completa
+5104500;"Indiavaí";MT;pronaf;"Crédito do Pronaf";2013;2025;13;3632070,1;5478911,5;não;;sim;38;0,024;1;3,23e+05;5,468e+04;7,052e+05;não;"estabilidade ou evidência insuficiente";"";completa
 5104609;"Itiquira";MT;pronaf;"Crédito do Pronaf";2013;2025;13;15528312;3670288,1;sim;;sim;-16;0,494;1,786;-2,497e+05;-1,732e+06;2,968e+05;não;"melhora descritiva";"";completa
-5104807;"Jaciara";MT;pronaf;"Crédito do Pronaf";2013;2025;13;1494283,8;3364285,1;sim;;sim;42;0,0124;1;1,22e+05;3,204e+04;2,322e+05;sim;"melhora com evidência estatística";"";completa
+5104807;"Jaciara";MT;pronaf;"Crédito do Pronaf";2013;2025;13;1494283,8;3364285,1;sim;;sim;42;0,0124;1;1,22e+05;3,204e+04;2,322e+05;não;"melhora descritiva";"";completa
 5104906;"Jangada";MT;pronaf;"Crédito do Pronaf";2013;2025;8;610971,41;3132631,6;;;;6;0,536;1;1,095e+05;-1,025e+05;4,335e+05;não;"dados insuficientes";"";completa
-5105002;"Jauru";MT;pronaf;"Crédito do Pronaf";2013;2025;13;18175803;29059594;não;;sim;42;0,0124;1;1,647e+06;3,527e+05;3,135e+06;sim;"estabilidade ou evidência insuficiente";"";completa
+5105002;"Jauru";MT;pronaf;"Crédito do Pronaf";2013;2025;13;18175803;29059594;não;;sim;42;0,0124;1;1,647e+06;3,527e+05;3,135e+06;não;"estabilidade ou evidência insuficiente";"";completa
 5105200;"Juscimeira";MT;pronaf;"Crédito do Pronaf";2013;2025;13;12779810;9979728,3;sim;;sim;0;1;1;-1594;-5,746e+05;3,375e+05;não;"melhora descritiva";"";completa
 5105234;"Lambari D'Oeste";MT;pronaf;"Crédito do Pronaf";2013;2025;13;5183846,8;7074024,7;não;;sim;28;0,0995;1;3,501e+05;-2,355e+04;6,749e+05;não;"estabilidade ou evidência insuficiente";"";completa
 5105507;"Vila Bela da Santíssima Trindade";MT;pronaf;"Crédito do Pronaf";2013;2025;13;15353097;34178038;não;;sim;36;0,0327;1;2,244e+06;1,154e+05;4,545e+06;não;"estabilidade ou evidência insuficiente";"";completa
@@ -2981,12 +2981,12 @@
 5105903;"Nobres";MT;pronaf;"Crédito do Pronaf";2013;2025;13;1135811,7;7685311,1;sim;;sim;14;0,428;1;1,969e+05;-3,724e+05;6,639e+05;não;"melhora descritiva";"";completa
 5106000;"Nortelândia";MT;pronaf;"Crédito do Pronaf";2013;2025;13;7065097,7;2178873,5;não;;não;-54;0,00122;1;-4,054e+05;-6,01e+05;-2,114e+05;sim;"deterioração";"";completa
 5106109;"Nossa Senhora do Livramento";MT;pronaf;"Crédito do Pronaf";2013;2025;13;4030712,3;1283069,9;não;;sim;-16;0,36;1;-6,307e+04;-3,328e+05;5,063e+04;não;"estabilidade ou evidência insuficiente";"";completa
-5106208;"Nova Brasilândia";MT;pronaf;"Crédito do Pronaf";2013;2025;13;2635116,9;5156367,4;não;;sim;44;0,00871;1;5,593e+05;2,101e+05;8,647e+05;sim;"estabilidade ou evidência insuficiente";"";completa
+5106208;"Nova Brasilândia";MT;pronaf;"Crédito do Pronaf";2013;2025;13;2635116,9;5156367,4;não;;sim;44;0,00871;1;5,593e+05;2,101e+05;8,647e+05;não;"estabilidade ou evidência insuficiente";"";completa
 5106232;"Nova Olímpia";MT;pronaf;"Crédito do Pronaf";2013;2025;13;2295130,5;3815079,5;sim;;sim;26;0,127;1;2,018e+05;-1,354e+05;4,164e+05;não;"melhora descritiva";"";completa
 5106372;"Pedra Preta";MT;pronaf;"Crédito do Pronaf";2013;2025;13;13592008;5586208,8;sim;;não;-22;0,2;1;-2,671e+05;-1,241e+06;1,355e+05;não;"melhora descritiva";"";completa
 5106455;"Planalto da Serra";MT;pronaf;"Crédito do Pronaf";2013;2025;13;157495,59;3127203,7;sim;;sim;60;0,000319;1;3,685e+05;2,481e+05;5,459e+05;sim;"melhora com evidência estatística";"";completa
 5106505;"Poconé";MT;pronaf;"Crédito do Pronaf";2013;2025;13;3833927,8;4161789,8;sim;;sim;4;0,894;1,879;1,003e+05;-4,547e+05;3,61e+05;não;"melhora descritiva";"";completa
-5106752;"Pontes e Lacerda";MT;pronaf;"Crédito do Pronaf";2013;2025;13;24543218;47703902;não;;sim;38;0,024;1;1,378e+06;1,528e+05;2,575e+06;sim;"estabilidade ou evidência insuficiente";"";completa
+5106752;"Pontes e Lacerda";MT;pronaf;"Crédito do Pronaf";2013;2025;13;24543218;47703902;não;;sim;38;0,024;1;1,378e+06;1,528e+05;2,575e+06;não;"estabilidade ou evidência insuficiente";"";completa
 5106828;"Porto Esperidião";MT;pronaf;"Crédito do Pronaf";2013;2025;13;27119479;21017327;não;;sim;10;0,583;1;7,893e+05;-1,194e+06;2,713e+06;não;"estabilidade ou evidência insuficiente";"";completa
 5106851;"Porto Estrela";MT;pronaf;"Crédito do Pronaf";2013;2025;13;950252,15;3375712,8;sim;;sim;26;0,127;1;1,218e+05;-5,663e+04;2,861e+05;não;"melhora descritiva";"";completa
 5107008;"Poxoréu";MT;pronaf;"Crédito do Pronaf";2013;2025;13;7955249,1;9514620,6;sim;;sim;-4;0,855;1;-1,023e+05;-6,666e+05;7,344e+05;não;"melhora descritiva";"";completa
@@ -3002,7 +3002,7 @@
 5107750;"Salto do Céu";MT;pronaf;"Crédito do Pronaf";2013;2025;13;12168122;18324632;sim;;sim;20;0,246;1;6,278e+05;-2,584e+05;1,274e+06;não;"melhora descritiva";"";completa
 5107768;"Santa Rita do Trivelato";MT;pronaf;"Crédito do Pronaf";2014;2024;4;231257,91;52000;;;;;;;;;;sem teste;"dados insuficientes";"";completa
 5107800;"Santo Antônio de Leverger";MT;pronaf;"Crédito do Pronaf";2013;2025;13;16730968;4053058,1;não;;sim;-32;0,0586;1;-5,003e+05;-1,507e+06;2968;não;"estabilidade ou evidência insuficiente";"";completa
-5107958;"Tangará da Serra";MT;pronaf;"Crédito do Pronaf";2013;2025;13;1979112,6;21511684;não;;sim;52;0,0153;1,646;2,097e+06;4,004e+05;3,577e+06;sim;"estabilidade ou evidência insuficiente";"";completa
+5107958;"Tangará da Serra";MT;pronaf;"Crédito do Pronaf";2013;2025;13;1979112,6;21511684;não;;sim;52;0,0153;1,646;2,097e+06;4,004e+05;3,577e+06;não;"estabilidade ou evidência insuficiente";"";completa
 5108105;"Tesouro";MT;pronaf;"Crédito do Pronaf";2013;2025;13;301385,81;487572;não;;sim;10;0,583;1;1,511e+04;-4,404e+04;9,047e+04;não;"estabilidade ou evidência insuficiente";"";completa
 5108352;"Vale de São Domingos";MT;pronaf;"Crédito do Pronaf";2013;2025;13;19762951;19516636;não;;sim;34;0,0441;1;1,085e+06;7918;2,037e+06;não;"estabilidade ou evidência insuficiente";"";completa
 5108402;"Várzea Grande";MT;pronaf;"Crédito do Pronaf";2013;2025;13;1013481,2;56000;sim;;sim;-6;0,76;1;-4499;-6,572e+04;7132;não;"melhora descritiva";"";completa

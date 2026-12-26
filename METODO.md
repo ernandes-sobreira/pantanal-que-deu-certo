@@ -35,7 +35,7 @@ Passar na regra não prova tendência. O programa `scripts/tendencias.py` testa 
 1. Teste de Mann-Kendall bilateral, com variância corrigida para empates e correção de continuidade (Mann, 1945; Kendall, 1938).
 2. Com 10 pontos ou mais, a variância é inflada pela autocorrelação dos postos da série sem tendência (Hamed e Rao, 1998). O fator nunca fica abaixo de 1, para a correção só tirar confiança.
 3. Inclinação de Sen, com intervalo de 95% (Sen, 1968).
-4. Correção de Benjamini e Hochberg a 5% sobre todas as séries testadas (Benjamini e Hochberg, 1995).
+4. Correção de Benjamini e Hochberg a 5%, com uma família de testes por indicador (Benjamini e Hochberg, 1995). Cada indicador responde a uma pergunta própria, e assim a entrada de uma fonte nova não muda o resultado dos outros.
 5. Sensibilidade: a regra é refeita sem o primeiro ano e sem o último ano da série.
 
 Séries com menos de 8 pontos não são testadas. É o caso dos quatro indicadores do Censo, com 2 pontos, e dos dois do SINASC, com 5 triênios.
@@ -59,7 +59,7 @@ O degrau da superfície de água é detectado assim: o menor valor de 2022 a 202
 - Tendência não prova causa. Nenhum teste daqui liga uma melhora a uma política.
 - As séries que entram na página já passaram numa regra de sinal. Isso favorece um pouco os valores baixos de p.
 - Com 8 a 12 pontos o teste tem pouco poder. Uma melhora real pode ficar como descritiva.
-- Em 14 indicadores o repositório só tem as séries que passaram. Neles a correção para muitos testes cobre só essas séries.
+- Nos indicadores em que o repositório só tem as séries que passaram, a correção para muitos testes cobre só essas séries.
 - O teste usa a série inteira guardada. Nos indicadores de médias, a regra olha só os últimos anos.
 
 ## 3. Casos

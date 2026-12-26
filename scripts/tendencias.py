@@ -8,7 +8,7 @@
 #  Só entra série com 8 pontos ou mais. Com 10 ou mais, a variância é inflada pela autocorrelação dos postos
 #  da série sem tendência (Hamed e Rao 1998), e o fator nunca fica abaixo de 1, para a correção só tirar confiança.
 #  Inclinação de Sen (1968) com intervalo de 95%.
-#  Benjamini e Hochberg (1995) a 5% sobre todas as séries testadas.
+#  Benjamini e Hochberg (1995) a 5%, com uma família de testes por indicador.
 #  Sensibilidade: a regra é refeita sem o primeiro ano e sem o último ano da série.
 import sys, os, re, csv, io, json, math
 from statistics import median, NormalDist
@@ -72,8 +72,20 @@ def pacote(arq, letras, seis=False):
 pacote("amb.txt", {"g": "fogo", "d": "desm"})
 pacote("snis/all.txt", {"t": "trat", "w": "agua", "e": "esg", "l": "lixo", "c": "selet", "k": "recic"}, seis=True)
 pacote("sinasc/all.txt", {"p": "pn", "a": "adol"})
-for a, k in (("fogo.txt", "queim"), ("pm.txt", "pm"), ("agua.txt", "asup"), ("vsec.txt", "vsec")):
-    pacote("mapb/" + a, {"q": "queim", "u": "pm", "w": "asup", "v": "vsec"})
+MAPB = os.path.exists(D + "/mapbiomas.csv")
+if MAPB:
+    # Série completa dos 94 municípios, com o mesmo arredondamento da página: hectares inteiros e MP2,5 com uma casa.
+    from decimal import Decimal, ROUND_HALF_UP
+    csvdados("mapbiomas.csv")
+    for k, casas in (("queim", 0), ("pm", 1), ("asup", 0), ("vsec", 0)):
+        ult = max(y for d in S[k].values() for y in d)
+        for i in list(S[k]):
+            d = {y: float(Decimal(repr(v)).quantize(Decimal(1).scaleb(-casas), rounding=ROUND_HALF_UP)) for y, v in S[k][i].items() if ult - 9 <= y <= ult}
+            S[k][i] = d
+    IND = [(k, n, r, b, m, 1 if k in ("queim", "pm", "asup", "vsec") else c) for k, n, r, b, m, c in IND]
+else:
+    for a, k in (("fogo.txt", "queim"), ("pm.txt", "pm"), ("agua.txt", "asup"), ("vsec.txt", "vsec")):
+        pacote("mapb/" + a, {"q": "queim", "u": "pm", "w": "asup", "v": "vsec"})
 pacote("censo/all.txt", {"z": "alfa", "x": "clixo", "w": "cagua", "e": "cesg"})
 
 def serie(k, d):
@@ -156,13 +168,17 @@ for ind in IND:
             o["S"], o["p"], o["sen"], o["lo"], o["up"], o["fator"] = mk(s)
         L.append(o)
 
-# Benjamini-Hochberg a 5% sobre todas as séries testadas
-T = sorted((o for o in L if "p" in o), key=lambda o: o["p"]); m = len(T); corte = 0
-for j, o in enumerate(T, 1):
-    if o["p"] <= 0.05 * j / m:
-        corte = j
-for j, o in enumerate(T, 1):
-    o["bh"] = j <= corte
+# Benjamini-Hochberg a 5%, uma família por indicador: as séries testadas daquele indicador.
+# Assim a entrada de uma fonte nova não muda o resultado dos outros indicadores.
+m = corte = 0
+for ind in IND:
+    T = sorted((o for o in L if o["k"] == ind[0] and "p" in o), key=lambda o: o["p"]); c = 0
+    for j, o in enumerate(T, 1):
+        if o["p"] <= 0.05 * j / len(T):
+            c = j
+    for j, o in enumerate(T, 1):
+        o["bh"] = j <= c
+    m += len(T); corte += c
 for o in L:
     if "classe" in o:
         continue
@@ -172,9 +188,10 @@ for o in L:
         o["classe"] = "dados insuficientes"
     elif o["k"] == "cesg" and o["passou"]:
         o["classe"] = "comparabilidade comprometida"
-    elif o["k"] == "asup" and o["passou"] and all(y in dict(serie(o["k"], S[o["k"]][o["i"]])) for y in range(2016, 2026)):
+    elif o["k"] == "asup" and o["passou"] and all(y in S[o["k"]][o["i"]] for y in range(2016, 2026)):
         dd = S[o["k"]][o["i"]]
-        degrau = min(dd[y] for y in range(2022, 2026)) > max(dd[y] for y in range(2016, 2021))
+        # degrau: de 2022 em diante, todos os anos acima do maior valor de 2016 a 2020
+        degrau = min(v for y, v in dd.items() if y >= 2022) > max(dd[y] for y in range(2016, 2021))
         o["degrau"] = degrau
         o["classe"] = "comparabilidade comprometida" if degrau else ("melhora com evidência estatística" if bom else "melhora descritiva")
     elif o["passou"]:
@@ -227,6 +244,6 @@ for ind in IND:
     for a, b in zip(res[0].split(";")[2:13], lin[2:13]):
         tot[a] = tot.get(a, 0) + b
 open(D + "/tendencias_resumo.csv", "w", encoding="utf-8").write("\ufeff" + "\r\n".join(res) + "\r\n")
-print("testadas", m, "significativas", corte, "| p de corte", ("%.4g" % T[corte - 1]["p"]) if corte else "-")
+print("testadas", m, "significativas", corte)
 print(json.dumps(tot, ensure_ascii=False))
 print({k[0]: sum(1 for o in L if o["k"] == k[0] and o.get("passou")) for k in IND})
