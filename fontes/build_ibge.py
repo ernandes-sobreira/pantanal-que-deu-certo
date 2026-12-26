@@ -46,8 +46,13 @@ def melhorou(k, d):
     dif = s[-1][1] - s[0][1]
     return dif < 0 if k == "mort" else dif > 0
 def seis(d):
+    # Até seis pontos: o primeiro, os dois últimos e três no meio. Os dois últimos pontos reais ficam sempre,
+    # para o selo de recuo sair igual na cópia salva e na leitura ao vivo.
     s = sorted(d.items()); n = len(s)
-    return [s[j] for j in sorted(set(rnd(i * (n - 1) / 5) for i in range(6)))]
+    if n <= 6:
+        return s
+    idx = {0, rnd((n - 2) / 4), rnd(2 * (n - 2) / 4), rnd(3 * (n - 2) / 4), n - 2, n - 1}
+    return [s[j] for j in sorted(idx)]
 
 # ibge.txt
 LET = [("a", "ideb_ai", 1), ("f", "ideb_af", 1), ("m", "mort", 2), ("p", "pib", 0), ("o", "ocup", 0), ("s", "sal", 1), ("b", "boi", 0), ("r", "rec", 0)]
