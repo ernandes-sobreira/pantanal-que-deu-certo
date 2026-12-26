@@ -1,11 +1,10 @@
-MT ERRO fetch failed | causa: UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: tabnet.datasus.gov.br:443, timeout: 10000ms)
-   GET https deftohtm.exe certo 37732 em 2213 ms
-   POST https tabcgi.exe falhou em 10487 ms: fetch failed | causa: UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: tabnet.datasus.gov.br:443, timeout: 10000ms)
-   POST https tabcgi.exe certo 14777 em 2147 ms
-   POST https tabcgi.exe falhou em 10486 ms: fetch failed | causa: UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: tabnet.datasus.gov.br:443, timeout: 10000ms)
-   POST https tabcgi.exe falhou em 10493 ms: fetch failed | causa: UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: tabnet.datasus.gov.br:443, timeout: 10000ms)
-   POST https tabcgi.exe falhou em 10492 ms: fetch failed | causa: UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: tabnet.datasus.gov.br:443, timeout: 10000ms)
-MS ERRO fetch failed | causa: UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: tabnet.datasus.gov.br:443, timeout: 10000ms)
-   GET https deftohtm.exe falhou em 10492 ms: fetch failed | causa: UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: tabnet.datasus.gov.br:443, timeout: 10000ms)
-   GET https deftohtm.exe falhou em 10494 ms: fetch failed | causa: UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: tabnet.datasus.gov.br:443, timeout: 10000ms)
-   GET https deftohtm.exe falhou em 10496 ms: fetch failed | causa: UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: tabnet.datasus.gov.br:443, timeout: 10000ms)
+MT origem https://tabnet.datasus.gov.br/cgi/
+MT campos 34 consultas SConsult_pré-natal = 5 | idade SIdade_da_mãe = 2,3
+MT municípios: total 142, cons7 142, adol 142 | anos 2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025
+MT comparação com a cópia salva: iguais 1, diferentes 534, maior diferença 23.21 (5107404 p2025 salvo 85.07 agora 61.86)
+   tentativas 4, certas 4 | GET https deftohtm.exe certo 37732 em 1495 ms ; POST https tabcgi.exe certo 14777 em 1788 ms ; POST https tabcgi.exe certo 14470 em 1980 ms ; POST https tabcgi.exe certo 13231 em 1088 ms
+MS origem http://tabnet.datasus.gov.br/cgi/
+MS campos 35 consultas SConsult_pré-natal = 5 | idade SIdade_da_mãe = 2,3
+MS municípios: total 79, cons7 79, adol 79 | anos 2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025
+MS comparação com a cópia salva: iguais 0, diferentes 345, maior diferença 21.77 (5006903 p2025 salvo 67.6 agora 45.83)
+   tentativas 5, certas 4 | GET https deftohtm.exe certo 34553 em 926 ms ; POST https tabcgi.exe certo 9458 em 1491 ms ; POST http tabcgi.exe certo 9315 em 1367 ms ; POST http tabcgi.exe certo 8587 em 797 ms
