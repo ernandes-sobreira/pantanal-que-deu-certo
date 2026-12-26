@@ -7,7 +7,7 @@ const BASE = 'https://tabnet.datasus.gov.br/cgi/';
 const latin1 = buf => new TextDecoder('latin1').decode(buf);
 const enc = s => [...String(s)].map(c => /[A-Za-z0-9_.\-*]/.test(c) ? c : c === ' ' ? '+' : '%' + (c.charCodeAt(0) < 256 ? c.charCodeAt(0) : 63).toString(16).toUpperCase().padStart(2, '0')).join('');
 const limpa = s => s.replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
-async function pede(url, opt = {}, vezes = 2) {
+async function pede(url, opt = {}, vezes = 7) {
   let erro;
   for (let i = 0; i < vezes; i++) {
     try {
