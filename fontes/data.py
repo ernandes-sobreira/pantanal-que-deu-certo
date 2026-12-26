@@ -8,13 +8,14 @@ def case(id, t, m, uf, reg, cats, ev, res, warn, src, dx=0, s=None):
 
 CASES = [
 case("kadiweu", "Brigadas indígenas Kadiwéu e manejo integrado do fogo", "Porto Murtinho", "MS", "Planície sul", ["amb", "soc"], 3,
- "Queda média de 53% na área queimada na Terra Indígena Kadiwéu com o manejo integrado do fogo. A comparação usa série de 18 anos, com e sem brigadas indígenas.",
- "A terra indígena fica no norte do município. O ponto está no centroide municipal.",
- [["Oliveira et al., Journal of Applied Ecology 59(5): 1279-1290, resumo em reportagem", "https://www.ecycle.com.br/projeto-noleedi-abre-caminho-para-uma-nova-maneira-de-lidar-com-o-fogo-no-pantanal/"],
+ "Queda média de 53% na área queimada na Terra Indígena Kadiwéu com o manejo do fogo feito pelas brigadas indígenas. O estudo compara 18 anos de registros, com e sem atuação das brigadas.",
+ "O estudo compara períodos, antes e depois das brigadas, que atuam desde 2009. A terra indígena fica no norte do município e o ponto está no centroide municipal.",
+ [["Oliveira et al. 2022, Journal of Applied Ecology 59: 1279-1290, resumo", "https://britishecologicalsociety.org/applied-ecology-resources/document/20220276473"],
+  ["eCycle, reportagem sobre o Projeto Noleedi", "https://www.ecycle.com.br/projeto-noleedi-abre-caminho-para-uma-nova-maneira-de-lidar-com-o-fogo-no-pantanal/"],
   ["Correio Braziliense, set. 2024", "https://www.correiobraziliense.com.br/brasil/2024/09/6933511-manejo-integrado-do-fogo-uma-estrategia-de-combate-aos-incendios.html"]]),
 case("arara", "Recuperação da arara-azul com ninhos artificiais", "Miranda", "MS", "Planície sul", ["amb"], 3,
  "População de arara-azul no Pantanal passou de 2.500 para 6.000 indivíduos entre 1990 e 2018, com ninhos artificiais e monitoramento do Instituto Arara Azul, sediado no Refúgio Ecológico Caiman.",
- "Depois dos incêndios recentes, o Instituto relata menos casais reprodutivos e pior sucesso reprodutivo.",
+ "A mesma fonte dos números informa que a população voltou a cair a partir de 2019. Depois dos incêndios, o Instituto relata menos casais reprodutivos e pior sucesso reprodutivo.",
  [["Pesquisa FAPESP, estudo sobre araras-azuis", "https://revistapesquisa.fapesp.br/estudo-confirma-existencia-de-araras-azuis-anas/"],
   ["Bem Paraná, números de 1990 a 2018", "https://www.bemparana.com.br/ciencia-meio-ambiente/cientistas-brasileiros-descobrem-araras-azuis-anas/"],
   ["Campo Grande News, efeito dos incêndios", "https://www.campograndenews.com.br/meio-ambiente/big-day-reune-registros-da-arara-azul-especie-ameacada-de-extincao"]]),
@@ -32,13 +33,14 @@ case("parna", "Ampliação do Parque Nacional do Pantanal Mato-grossense", "Poco
  [["Agência Gov, 22 mar. 2026", "https://agenciagov.ebc.com.br/noticias/202603/na-cop15-lula-e-marina-alertam-para-os-riscos-a-vida"],
   ["Senado, PDL 186/2026", "https://www25.senado.leg.br/web/atividade/materias/-/materia/173557"]], dx=0.14),
 case("taiama", "Ampliação da Estação Ecológica de Taiamã", "Cáceres", "MT", "Planície norte", ["gov", "amb"], 2,
- "Estação ampliada de 11.555 para cerca de 68.502 hectares pelo Decreto 12.887, de 23 de março de 2026.",
+ "O Decreto 12.887, de 23 de março de 2026, ampliou a estação em 56.959 hectares. A área total passou a ser de cerca de 68.502 hectares, em Cáceres e Poconé.",
  "Há projeto no Senado para sustar o decreto. Área protegida no papel ainda não é resultado ecológico.",
- [["Decreto 12.887/2026", "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12887-23-marco-2026-798843-publicacaooriginal-178571-pe.html"],
+ [["Decreto 12.887/2026, texto oficial", "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12887.htm"],
+  ["Decreto 12.887/2026, cópia da Câmara dos Deputados", "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-12887-23-marco-2026-798843-publicacaooriginal-178571-pe.html"],
   ["MPF Cáceres, nota técnica de ago. 2026", "https://www.mpf.mp.br/atuacao/ccr4/coordenacao/notas-tecnicas/prm-cac-mt-00003681-2026.pdf"]]),
 case("barraginhas", "Barraginhas no assentamento Rancho da Saudade", "Cáceres", "MT", "Planície norte", ["soc", "amb"], 2,
- "Projeto Plantando Água implantou 128 barraginhas para 42 famílias do assentamento, em duas etapas, 2011 e 2023. A tecnologia social está descrita em livro da Editora Unemat e em notas técnicas Incra e Unemat.",
- "Reportagem de 2023 cita 68 barraginhas e 23 quebra-molas na primeira etapa. Os indicadores de resultado precisam ser transcritos do livro.",
+ "A Nota Técnica Incra e Unemat 03/2024 registra o Plantando Água, com 128 barraginhas para 42 famílias do assentamento, em 2011 e 2023. A tecnologia social também está descrita em livro da Editora Unemat.",
+ "Reportagem de 2023 cita 68 barraginhas e 23 quebra-molas na primeira etapa e previa duas barraginhas por lote, para 20 famílias, na segunda. Essa soma não chega às 128 da nota técnica. Os indicadores de resultado precisam ser transcritos do livro.",
  [["Silva, Muniz e Oliveira Junior 2021, Editora Unemat", "https://cms.unemat.br/storage/arquivos/editora/gr45Y9eKUzX7iowVZQxwY1LypW7rU2c9SRcUtr4R.pdf"],
   ["Nota Técnica Incra e Unemat 03/2024", "https://cms.unemat.br/download/documentos/bloco-documento-arquivo/DzqlJkWQ5bgBD8inj0qrjV2Sb9w1t2dgjC1GrZbE/Nota-Tecnica-Incra-Unemat-03-2024-Implementacao-de-Tecnologias-Sociais-e-Educacao-Ambiental-em-Comunidades-do-Alto-Pantanal-Mato-Grossense.pdf"],
   ["Agência Gov, jul. 2023", "https://agenciagov.ebc.com.br/noticias/202307/projeto-de-gestao-de-aguas-recebe-recursos-para-segunda-etapa-em-mato-grosso"]], dx=0.14),
@@ -53,19 +55,18 @@ case("cabacal", "Recuperação de nascentes em Reserva do Cabaçal", "Reserva do
  [["Macedo et al., Cadernos de Agroecologia", "https://cadernos.aba-agroecologia.org.br/cadernos/article/download/9608/7166/34730"],
   ["WWF-Brasil, origem do Pacto das Cabeceiras", "https://wwfbr.awsassets.panda.org/downloads/pantanal___ativistas_lutam_para_preservar_as_planicies_alagadas_intactas_do_brasi.pdf"]]),
 case("bonito", "Conservação de solo nas bacias do Formoso e do Prata", "Bonito", "MS", "Cabeceiras", ["amb", "gov", "eco"], 1,
- "O Decreto 15.197, de março de 2019, passou a exigir projeto de manejo e conservação de solo e água nas bacias dos rios Formoso e da Prata. O governo estadual relata redução do turvamento, com o rio limpo em cerca de três dias após o evento observado.",
- "O resultado é relato do governo estadual. Vale conferir com as séries de turbidez das dissertações da UFMS.",
+ "O Decreto 15.197, de março de 2019, passou a exigir projeto técnico de manejo e conservação de solo e água antes de novas atividades agrícolas na região de Bonito e Jardim. A câmara técnica criada no mesmo mês, depois do turvamento dos rios Formoso e da Prata em 2018, analisou 256 projetos até 2022. Em janeiro de 2020 o secretário de Meio Ambiente de Bonito relatou que o rio levou cerca de três dias para limpar depois de uma chuva.",
+ "Os três dias são relato de um gestor, sem série de turbidez. Vale conferir com as dissertações da UFMS.",
  [["Semadesc MS, resultados da Câmara Técnica", "https://www.semadesc.ms.gov.br/?p=104945"],
   ["Imasul, histórico da Câmara Técnica", "https://www.imasul.ms.gov.br/?p=99674"]]),
 case("amolar", "Brigada Alto Pantanal na Serra do Amolar", "Corumbá", "MS", "Planície sul", ["amb", "soc"], 1,
- "Primeiro semestre de 2026 sem combate a incêndio ativo na Serra do Amolar, com 15 operações de prevenção e mais de 33 km de aceiros feitos com a comunidade.",
- "É balanço da própria instituição e cobre um semestre. A serra fica no norte do município.",
+ "De janeiro a 19 de junho de 2026 a brigada não precisou combater incêndio ativo na Serra do Amolar. No período fez 15 operações de prevenção e mais de 33 km de aceiros com a comunidade.",
+ "É balanço da própria instituição, divulgado em 19 de junho. Não ter combate não quer dizer que não houve fogo. A serra fica no norte do município.",
  [["Campo Grande News, 19 jun. 2026", "https://www.campograndenews.com.br/meio-ambiente/com-ajuda-da-comunidade-brigada-previne-incendios-na-serra-do-amolar"]]),
 case("bocaiuva", "Mulheres extrativistas da bocaiuva e rede CerraPan", "Corumbá", "MS", "Planície sul", ["soc", "eco"], 1,
- "Mulheres da comunidade Antônio Maria Coelho fornecem polpa fresca de bocaiuva para produção de picolés. A rede CerraPan reúne 8 grupos e cerca de 100 mulheres produtoras do Cerrado e do Pantanal.",
+ "A rede CerraPan reúne 8 grupos e cerca de 100 mulheres produtoras do Cerrado e do Pantanal. O catálogo da rede apresenta a comunidade tradicional Antônio Maria Coelho, fundada em 1890, e os doces e molhos feitos com a polpa da bocaiuva.",
  "As fontes consultadas não trazem valor de renda gerada.",
- [["Ecoa, Catálogo CerraPan 2021", "https://ecoa.org.br/wp-content/uploads/2022/04/Catalogo-Rev-Ecoa-Cerrapan-2021-vpaginas.pdf"],
-  ["Ecoa, notícias da CerraPan", "https://ecoa.org.br/tag/cerrapan/page/3"]], dx=0.14),
+ [["Ecoa, Catálogo CerraPan 2021", "https://ecoa.org.br/wp-content/uploads/2022/04/Catalogo-Rev-Ecoa-Cerrapan-2021-vpaginas.pdf"]], dx=0.14),
 ]
 
 def gen(id, t, m, reg, cats, ev, res, warn, src):
@@ -77,10 +78,10 @@ gen("desmat", "Desmatamento caiu quase pela metade em 2025", "Bioma Pantanal", "
  "O relatório não atribui a queda a uma ação específica.",
  [["O Povo e Agência Brasil, RAD 2025", "https://www.opovo.com.br/noticias/brasil/2026/05/27/desmatamento-no-brasil-registra-queda-de-206-em-2025.html"]]),
 gen("fogo", "Área queimada no menor nível da série", "Bioma Pantanal", "Bioma inteiro", ["amb"], 2,
- "Em 2025 o Pantanal teve 121 mil hectares queimados, a menor área em 41 anos de monitoramento do MapBiomas. Em 2026 a área queimada ficou 77,6% abaixo da média de 2012 a 2025.",
- "Chuva e prevenção atuam juntas. Nenhuma fonte consultada separa os dois efeitos.",
+ "Em 2025 o Pantanal teve 121 mil hectares queimados, a menor área em 41 anos de monitoramento do MapBiomas. Em setembro de 2026 o Boletim do Fogo do Ministério do Meio Ambiente apontava área queimada 77,6% abaixo da média de 2012 a 2025.",
+ "Chuva e prevenção atuam juntas, e nenhuma fonte consultada separa os dois efeitos. O número de 2026 é parcial, de setembro.",
  [["Campo Grande News, jul. 2026", "https://www.campograndenews.com.br/meio-ambiente/pantanal-tem-menor-area-queimada-em-41-anos"],
-  ["Correio do Estado, balanço de 2026", "https://correiodoestado.com.br/cidades/produtores-atribuem-queda-de-77-nos-incendios-do-pantanal-a-prevencao/473288/"]]),
+  ["Correio do Estado, boletim de set. 2026", "https://correiodoestado.com.br/cidades/produtores-atribuem-queda-de-77-nos-incendios-do-pantanal-a-prevencao/473288/"]]),
 gen("ucs", "Mais área em unidades de conservação federais", "Bioma Pantanal", "Bioma inteiro", ["gov"], 2,
  "A área do bioma protegida por unidades de conservação federais passou de 4,5% para 5,2% com as ampliações de março de 2026.",
  "Os decretos enfrentam pedido de sustação no Senado.",
@@ -100,7 +101,7 @@ gen("oncasfogo", "Onças-pintadas aumentaram em área protegida após o fogo de 
  "A reportagem consultada não informa a localização exata, por isso o caso não tem ponto no mapa.",
  [["Campo Grande News, jul. 2025", "https://www.campograndenews.com.br/meio-ambiente/pesquisa-mostra-forca-de-recuperacao-e-aumento-das-oncas-apos-incendios-e-seca"]]),
 gen("ariranha", "Ariranha voltou depois do fim da caça de peles", "Bioma Pantanal", "Bioma inteiro", ["amb"], 2,
- "A espécie quase foi extinta no Pantanal pela caça para o comércio de peles e depois se recuperou. Hoje o bioma abriga uma das populações mais importantes da espécie.",
+ "A espécie quase foi extinta no Pantanal pela caça para o comércio de peles e depois se recuperou. Segundo a Embrapa, o bioma abriga uma das populações mais importantes da espécie.",
  "A Embrapa atribui a recuperação ao período de cheias de 1974 a meados dos anos 1990. Não foi resultado de um programa.",
  [["Embrapa Pantanal, folder Ariranha", "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1064178/1/FOL185.pdf"]]),
 gen("sunsas", "Reserva municipal da Serra de Sunsás", "San Matías, Bolívia", "Bolívia", ["gov"], 2,
@@ -115,12 +116,12 @@ for g in GENERAL:
 
 CASES += [
 case("orla", "Requalificação da Orla da Baía de Cáceres", "Cáceres", "MT", "Planície norte", ["gov", "eco", "soc"], 2,
- "Investimento público de cerca de R$ 10 milhões do Governo de Mato Grosso em 860 metros da orla do rio Paraguai, na Avenida Dr. Sabino Vieira. As obras começaram em 28 de julho de 2025.",
+ "Investimento público de cerca de R$ 10 milhões do Governo de Mato Grosso na orla do rio Paraguai, na baía de Cáceres. As obras começaram em 28 de julho de 2025.",
  "A obra ainda não foi entregue. Em dezembro de 2026 parte da contenção cedeu depois das chuvas e o Ministério Público abriu apuração.",
  [["Prefeitura de Cáceres, início das obras", "https://www.caceres.mt.gov.br/Noticias/Obras-da-nova-orla-de-caceres-comecaram-hoje-28-e-vao-transformar-a-cidade-em-referencia-turistica-10472/"],
   ["Cenário MT, dez. 2026", "https://cenariomt.com.br/mato-grosso/desabamento-apos-chuvas-atinge-obra-de-r-10-milhoes-na-orla-de-caceres/"]], s="Orla de Cáceres"),
 case("pdcaceres", "Plano Diretor Participativo de Cáceres", "Cáceres", "MT", "Planície norte", ["gov"], 2,
- "A Lei 3.301, de 8 de agosto de 2024, instituiu o Plano Diretor Participativo de Desenvolvimento Sustentável do município. Ela sucede os planos de 1995 e de 2010.",
+ "A Lei 3.301, de 8 de agosto de 2024, instituiu o Plano Diretor Participativo de Desenvolvimento Sustentável do município.",
  "A Lei Complementar 240, de abril de 2025, revogou parte dos dispositivos do plano.",
  [["Câmara de Cáceres, Lei 3.301/2024", "https://sapl.caceres.mt.leg.br/norma/1375"],
   ["Expressão Notícias, abr. 2025", "https://www.expressaonoticias.com.br/camara-aprova-projeto-da-prefeitura-que-revoga-dispositivos-do-plano-diretor-de-caceres/"]], s="Plano Diretor de Cáceres"),
@@ -131,7 +132,7 @@ case("coletacaceres", "Coleta seletiva porta a porta com catadores", "Cáceres",
   ["Revista FT, Programa Cáceres Recicla", "https://revistaft.com.br/politicas-publicas-e-inclusao-socioprodutiva-de-catadores-as-de-materiais-reciclaveis/"]], s="Coleta seletiva em Cáceres"),
 case("orlamurtinho", "Orla do Rio em Porto Murtinho", "Porto Murtinho", "MS", "Planície sul", ["gov", "eco"], 2,
  "Investimento de R$ 5 milhões em espaço de 600 m2 com receptivo, pista de caminhada de 2 km e mirante para o rio Paraguai. A inauguração estava na agenda do governador em 6 de fevereiro de 2026.",
- "A obra atende ao turismo da Rota Bioceânica. Não há medida de resultado nas fontes.",
+ "As fontes mostram o início da obra e a inauguração na agenda do governador, não o registro da entrega. Não há medida de resultado.",
  [["Campo Grande News, início da obra", "https://www.campograndenews.com.br/cidades/interior/murtinho-comeca-obra-da-orla-do-rio-para-atender-turistas-da-rota-bioceanica"],
   ["Campo Grande News, inauguração", "https://www.campograndenews.com.br/politica/riedel-lanca-ramal-ferroviario-e-inaugura-orla-do-rio-paraguai"]], dx=0, s="Orla de Porto Murtinho"),
 case("banhados", "Lei que protege os banhados do Formoso e do Prata", "Bonito", "MS", "Cabeceiras", ["gov", "amb"], 2,
@@ -156,17 +157,18 @@ gen("diapantanal", "Dia do Pantanal, 12 de novembro", "Brasil e Mato Grosso do S
   ["Imasul, resolução do Conama", "https://www.imasul.ms.gov.br/?p=18966"],
   ["A Crítica, Semana do Pantanal", "https://acritica.net/meio-ambiente/semana-conscientizacao-valorizacao-pantanal-ms/"]]),
 gen("estatuto", "Estatuto do Pantanal", "Brasil", "Bioma inteiro", ["gov", "amb"], 2,
- "A Lei Federal 15.228, de 30 de setembro de 2025, trata do uso, da conservação, da proteção e da recuperação do bioma. É a primeira lei federal específica para o Pantanal, 37 anos depois da Constituição.",
+ "A Lei Federal 15.228, de 30 de setembro de 2025, trata do uso, da conservação, da proteção e da recuperação do bioma. A Constituição de 1988 previa uma lei para o uso do Pantanal. Em 2024 o Supremo reconheceu a falta dela e deu 18 meses ao Congresso.",
  "A lei foi sancionada com vetos. O efeito depende de regulamentação e de fiscalização.",
  [["Câmara dos Deputados, texto da lei", "https://www2.camara.leg.br/legin/fed/lei/2025/lei-15228-30-setembro-2025-798052-publicacaooriginal-176575-pl.html"],
-  ["Agência Senado, out. 2025", "https://www12.senado.leg.br/noticias/materias/2025/10/01/estatuto-do-pantanal-agora-e-lei"]]),
+  ["Agência Senado, out. 2025", "https://www12.senado.leg.br/noticias/materias/2025/10/01/estatuto-do-pantanal-agora-e-lei"],
+  ["Senado, acórdão da ADO 63, de 2024", "https://legis.senado.leg.br/norma/38630467"]]),
 gen("leims", "Lei do Pantanal de Mato Grosso do Sul", "Mato Grosso do Sul", "Planície sul", ["gov", "amb"], 2,
  "A Lei 6.160, de 18 de dezembro de 2023, regula a conservação e o uso sustentável de cerca de 9,7 milhões de hectares da planície e criou o Fundo Clima Pantanal. O decreto de regulamentação prevê embargo de propriedade com desmatamento irregular.",
  "A queda do desmatamento veio depois da lei, mas nenhuma fonte consultada isola o efeito dela.",
  [["Imasul, texto da Lei 6.160", "https://www.imasul.ms.gov.br/wp-content/uploads/2023/12/LEI-6160-2023-PANTANAL.pdf"],
   ["Campo Grande News, regulamentação", "https://www.campograndenews.com.br/meio-ambiente/lei-preve-embargo-de-fazenda-que-desmatar-em-ms"]]),
 gen("leimt", "Política de proteção da Bacia do Alto Paraguai em MT", "Mato Grosso", "Mato Grosso", ["gov", "amb"], 2,
- "A Lei 8.830, de 2008, estabelece a política estadual de gestão e proteção da Bacia do Alto Paraguai. O Supremo determinou que ela e a lei de Mato Grosso do Sul valessem até a edição da lei federal.",
+ "A Lei 8.830, de 2008, estabelece a política estadual de gestão e proteção da Bacia do Alto Paraguai. Em 2024 o Supremo mandou aplicar essa lei e a de Mato Grosso do Sul enquanto não houvesse lei federal para o Pantanal.",
  "Alteração feita em 2022 foi questionada na Justiça pelo Ministério Público estadual.",
  [["FAOLEX, Lei 8.830", "https://leap.unep.org/en/countries/br/national-legislation/law-no-8830-providing-state-policy-management-and-protection"],
   ["Senado, acórdão da ADO 63", "https://legis.senado.leg.br/norma/38630467"]]),
@@ -179,7 +181,7 @@ gen("ramsar", "Sítios Ramsar no Pantanal", "Pantanal de Mato Grosso", "Planíci
  "O reconhecimento internacional não traz recurso nem fiscalização por si só.",
  [["Ficha do sítio do Patrimônio Mundial", "https://yichuans.github.io/datasheet/output/site/pantanal-conservation-area"]]),
 gen("biosfera", "Reserva da Biosfera do Pantanal", "MT, MS e parte de Goiás", "Bioma inteiro", ["gov", "amb"], 2,
- "A Unesco manteve o título de Reserva da Biosfera do Pantanal depois da primeira revisão periódica. A reserva tem 264.176 km2 e é a terceira maior do mundo.",
+ "A Unesco manteve o título de Reserva da Biosfera do Pantanal depois da primeira revisão periódica. A reserva tem 264.176 km2 e era a terceira maior do mundo na época.",
  "O relatório da própria revisão registra que pouco se fez com o título entre 2000 e 2015.",
  [["O Eco, manutenção do título", "https://www.oeco.org.br/wp-content/uploads/wp-post-to-pdf-enhanced-cache/1/unesco-mantem-titulo-de-reserva-da-biosfera-ao-pantanal.pdf"]]),
 ]
@@ -195,15 +197,11 @@ gen("pnmif", "Política Nacional de Manejo Integrado do Fogo", "Brasil", "Bioma 
  "A Lei 14.944 foi sancionada em Corumbá em 31 de julho de 2024, diante de brigadistas do Pantanal. Ela organiza prevenção, queima prescrita e combate em todo o país.",
  "A lei é nacional. O efeito no Pantanal depende de brigadas e de orçamento.",
  [["Correio Braziliense, jul. 2024", "https://www.correiobraziliense.com.br/politica/2024/07/6910523-lula-sanciona-lei-que-endurece-controle-do-fogo-na-agricultura.html"]]),
-gen("lc841", "Áreas de preservação no entorno de reservatórios em MT", "Mato Grosso", "Mato Grosso", ["gov", "amb"], 2,
- "A Lei Complementar 841, de 23 de abril de 2026, obriga o empreendedor a adquirir ou indenizar as áreas de preservação permanente no entorno de reservatórios de energia ou de abastecimento. A supressão de vegetação nessas áreas segue restrita a casos de utilidade pública.",
- "A lei vale para todo o estado e é recente. Ainda não há balanço de aplicação.",
- [["Primeira Página, abr. 2026", "https://primeirapagina.com.br/meio-ambiente/mt-muda-lei-ambiental-e-redefine-regras-em-areas-protegidas/"]]),
 ]
 for g in GENERAL:
     if g["id"] == "leims":
-        g["res"] = "A Lei 6.160, de 18 de dezembro de 2023, regula o uso de cerca de 9,7 milhões de hectares da planície e criou o Fundo Clima Pantanal. O Ministério do Meio Ambiente apontou a lei como marco da queda de 77,2% no desmate entre agosto e novembro de 2024. Em Mato Grosso do Sul a parcela do desmate com licença passou de 31,6% em 2019 para 94,3% em 2025."
-        g["warn"] = "A atribuição é do governo. Nenhum estudo consultado isola o efeito da lei do efeito da chuva e do mercado."
+        g["res"] = "A Lei 6.160, de 18 de dezembro de 2023, regula o uso de cerca de 9,7 milhões de hectares da planície e criou o Fundo Estadual de Desenvolvimento Sustentável do Bioma Pantanal, chamado de Fundo Clima Pantanal. O Ministério do Meio Ambiente apontou a lei como marco da queda de 77,2% no desmate entre agosto e novembro de 2024. Em Mato Grosso do Sul a parcela do desmate com licença passou de 31,6% em 2019 para 94,3% em 2025."
+        g["warn"] = "A atribuição é do governo. Nenhum estudo consultado isola o efeito da lei do efeito da chuva e do mercado. O percentual com licença é do estado inteiro e mede legalidade, não conservação."
         g["src"] += [["Campo Grande News, queda de 77,2%", "https://www.campograndenews.com.br/meio-ambiente/pantanal-registra-queda-de-77-2-no-desmate-de-vegetacao-nativa"], ["A Crítica, desmate com licença", "https://acritica.net/meio-ambiente/menor-desmatamento-ms-pantanal-2026/"]]
     if g["id"] == "desmat":
         g["res"] += " Pelo Inpe, a queda foi de 65% entre agosto de 2024 e julho de 2025, com 291 km2 desmatados."
@@ -219,7 +217,7 @@ for x in CASES + GENERAL:
 for x in CASES:
     if x["id"] == "pdcaceres":
         x["cats"] = ["gov", "amb", "soc"]
-        x["res"] = "A Lei 3.301, de 8 de agosto de 2024, instituiu o Plano Diretor Participativo de Desenvolvimento Sustentável do município. Ela sucede os planos de 1995 e de 2010. Os trechos acima são compromissos escritos na lei."
+        x["res"] = "A Lei 3.301, de 8 de agosto de 2024, instituiu o Plano Diretor Participativo de Desenvolvimento Sustentável do município. Os trechos acima são compromissos escritos na lei."
         x["warn"] = "A Lei Complementar 240, de abril de 2025, revogou o Anexo V e os artigos 24 §2º, 48, 121 §3º, 124 IV, 129, 137 e 139. Nenhum trecho citado aqui foi revogado. Compromisso em lei ainda não é obra entregue."
         x["src"] = [["Lei 3.301/2024, texto integral", "https://sapl.caceres.mt.leg.br/media/sapl/public/normajuridica/2024/1375/lei_no_3.301_de_08_de_agosto_de_2024.pdf"], ["Lei Complementar 240/2025", "https://sapl.caceres.mt.leg.br/norma/1718"]] + x["src"]
         x["q"] = [
@@ -248,8 +246,8 @@ case("centrohist", "Centro histórico tombado pelo Iphan", "Cáceres", "MT", "Pl
  [["Levantamento dos imóveis do centro histórico, 2020", "https://core.ac.uk/download/524767056.pdf"],
   ["Estudo sobre a norma do centro tombado, 2021", "https://publicacoes.amigosdanatureza.org.br/index.php/rlaac_sustentabilidade/article/download/2858/2673/7471"]], s="Centro histórico"),
 case("fipe", "Festival Internacional de Pesca Esportiva", "Cáceres", "MT", "Planície norte", ["eco", "soc", "amb"], 2,
- "Em 2026 o festival chegou ao 43º torneio de pesca esportiva. O regulamento adota o pesque e solte, com o peixe medido e devolvido ao rio, e tem torneio infantojuvenil e de canoa a remo.",
- "As fontes consultadas não trazem o público nem o número de peixes devolvidos.",
+ "O regulamento de 2026 é o do 43º torneio de pesca esportiva. Ele adota o pesque e solte, com o peixe medido e devolvido ao rio, e prevê torneio infantojuvenil e de canoa a remo.",
+ "O regulamento mostra as regras, não o balanço do evento. As fontes não trazem o público nem o número de peixes devolvidos.",
  [["Regulamento geral do 43º torneio, 2026", "https://fipe.caceres.mt.gov.br/wp-content/uploads/2026/06/REGULAMENTO-GERAL-43-FIPE.pdf"],
   ["Regulamento de 2023", "https://fipe.caceres.mt.gov.br/wp-content/uploads/2023/08/Regulamento.pdf"]], s="Festival de Pesca"),
 case("zpe", "Zona de Processamento de Exportação de Cáceres", "Cáceres", "MT", "Planície norte", ["eco", "gov"], 2,
@@ -283,21 +281,21 @@ for x in _ucs:
 CASES += _ucs
 for x in CASES:
     if x["id"] == "parna":
-        x["res"] = "Parque criado em 1981 e ampliado pelo Decreto 12.886, de 23 de março de 2026. O cadastro do ICMBio registra 183.095 hectares em dezembro de 2026. A ampliação foi anunciada como de 135.922 para 183.182 hectares."
-        x["src"] = x["src"] + [_INDE]
+        x["res"] = "Parque criado em 1981 e ampliado pelo Decreto 12.886, de 23 de março de 2026, para uma área total aproximada de 183.095 hectares. É o mesmo número do cadastro do ICMBio em dezembro de 2026. A ampliação foi anunciada como de 135.922 para 183.182 hectares."
+        x["src"] = [["Decreto 12.886/2026, texto oficial", "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12886.htm"]] + x["src"] + [_INDE]
     if x["id"] == "taiama":
         x["src"] = x["src"] + [_INDE]
 
 _reg = {c["mun"]: c["reg"] for c in CASES}
 _b1 = [
 case("banhosj", "Banho de São João, patrimônio do Brasil", "Corumbá", "MS", _reg["Corumbá, MS"], ["soc", "gov"], 2,
- "O Iphan reconheceu o Banho de São João de Corumbá e Ladário como Patrimônio Cultural do Brasil em 19 de maio de 2021, por unanimidade. A festa já era patrimônio imaterial de Mato Grosso do Sul desde 2010, e em 2025 o dia 24 de junho virou feriado municipal.",
+ "O Iphan reconheceu o Banho de São João de Corumbá e Ladário como Patrimônio Cultural do Brasil em 19 de maio de 2021. A festa já era patrimônio imaterial de Mato Grosso do Sul desde 2010, e em 2025 o dia 24 de junho virou feriado municipal.",
  "O registro protege a celebração. Ele não mede público nem renda da festa.",
  [["Correio do Estado, reconhecimento pelo Iphan", "https://correiodoestado.com.br/noticia/detalhe/banho-de-sao-joao-de-corumba-e-reconhecido-como-patrimonio/386031/"],
   ["Campo Grande News, feriado municipal de 2025", "https://www.campograndenews.com.br/cidades/interior/com-devocao-e-festa-que-e-patrimonio-corumba-torna-sao-joao-feriado-municipal"]], s="Banho de São João"),
 case("carbono", "Ecoturismo com certificação carbono neutro", "Bonito", "MS", _reg["Bonito, MS"], ["amb", "eco", "gov"], 2,
- "Bonito recebeu em dezembro de 2022 a certificação de destino de ecoturismo carbono neutro, da Green Initiative. O inventário de 2021 mediu 9.486 toneladas de CO2 equivalente no turismo, e a certificação foi renovada em março de 2025.",
- "Carbono neutro aqui significa emissão compensada, não emissão zero. O título de primeiro do mundo é da própria certificadora.",
+ "Bonito foi certificado pela Green Initiative como destino de ecoturismo carbono neutro. O certificado do inventário de 2021, emitido em março de 2023 e válido por um ano, registra 9.486 toneladas de CO2 equivalente emitidas e 1.000 toneladas compensadas. A certificação foi renovada em março de 2025.",
+ "O certificado registra compensação de 1.000 das 9.486 toneladas inventariadas. A certificadora é uma empresa privada, e as fontes não trazem auditoria independente.",
  [["Agência Gov, certificação", "https://agenciagov.ebc.com.br/noticias/202308/bonito-ms-recebe-certificacao-de-sustentabilidade-reconhecida-pela-onu"],
   ["Green Initiative, certificado do inventário de 2021", "https://greeninitiative.eco/wp-content/uploads/2025/06/Carbon-Neutral-Certificate-2021.pdf"],
   ["Panrotas, renovação em 2025", "https://www.panrotas.com.br/destinos/eventos/2025/03/bonito-ms-recebe-profissionais-de-15-paises-para-discutir-destinos-inteligente_215532.html"]], s="Bonito carbono neutro"),
@@ -313,9 +311,10 @@ CASES += _b1
 _reg = {c["mun"]: c["reg"] for c in CASES}
 _b2 = [
 case("pontebio", "Ponte Internacional da Rota Bioceânica", "Porto Murtinho", "MS", _reg["Porto Murtinho, MS"], ["eco", "gov"], 2,
- "A ponte sobre o rio Paraguai liga Porto Murtinho a Carmelo Peralta, no Paraguai. Ela tem 1.294 metros de comprimento e vão central de 350 metros. Os dois lados se uniram em 15 de julho de 2026, e a conclusão da estrutura estava prevista para o fim de novembro.",
+ "A ponte sobre o rio Paraguai liga Porto Murtinho a Carmelo Peralta, no Paraguai. Ela tem 1.294 metros de comprimento. Os dois lados se uniram em 15 de julho de 2026, e a conclusão da estrutura estava prevista para o fim de novembro.",
  "O acesso brasileiro de 13,1 km estava com cerca de 40% da obra. A operação comercial plena pode ficar para 2028, e a travessia segue por balsa até lá.",
- [["Campo Grande News, união dos dois lados", "https://www.campograndenews.com.br/brasil/cidades/trecho-da-bioceanica-no-chaco-paraguaio-bate-40-e-comeca-a-receber-asfalto"],
+ [["A Crítica, união dos dois lados em 15 jul. 2026", "https://acritica.net/economia/beijo-das-aduelas-une-ponte-rota-bioceanica-porto-murtinho-carmelo-peralta/"],
+  ["Campo Grande News, comprimento da ponte", "https://www.campograndenews.com.br/brasil/cidades/trecho-da-bioceanica-no-chaco-paraguaio-bate-40-e-comeca-a-receber-asfalto"],
   ["Correio do Estado, nov. 2026", "https://correiodoestado.com.br/economia/2026/11/23/ponte-fica-pronta-mas-acesso-a-rota-bioceanica-segue-inacabado.html"],
   ["Correio do Estado, acesso em 40%", "https://correiodoestado.com.br/cidades/dnit-obras-ponte-rota-bioceanica/475817/"]], s="Ponte Bioceânica"),
 case("ceramica", "Cerâmica Terena, patrimônio de Mato Grosso do Sul", "Miranda", "MS", _reg["Miranda, MS"], ["soc", "eco", "gov"], 2,
@@ -327,7 +326,7 @@ case("ceramica", "Cerâmica Terena, patrimônio de Mato Grosso do Sul", "Miranda
 case("viola", "Viola de cocho, patrimônio do Brasil", "Cuiabá", "MT", "Cabeceiras", ["soc", "gov"], 2,
  "O modo de fazer a viola de cocho foi registrado pelo Iphan como Patrimônio Cultural do Brasil em janeiro de 2005 e teve o título revalidado em dezembro de 2021. O saber se concentra na Baixada Cuiabana e também aparece em Mato Grosso do Sul.",
  "Estudos apontam que a matéria-prima vem sendo comprometida pela devastação ambiental.",
- [["Agência Brasil, revalidação de 2021", "https://agenciabrasil.ebc.com.br/en/node/1431373"],
+ [["Iphan, cadastro do bem registrado", "https://bcr.iphan.gov.br/bens-culturais/modo-de-fazer-viola-de-cocho/"],
   ["Iphan, parecer de revalidação em Mato Grosso", "https://www.gov.br/iphan/pt-br/assuntos/noticias/aberta-consulta-publica-sobre-o-modo-artesanal-de-fazer-queijo-minas-e-o-modo-de-fazer-a-viola-de-cocho/ParecerTcnicoRevalidaoMododeFazerVioladeCochoMatoGrosso.pdf/@@download/file"]], s="Viola de cocho"),
 ]
 for x in _b2:
@@ -342,9 +341,10 @@ case("piraputanga", "Estrada Parque de Piraputanga", "Aquidauana", "MS", "Planí
   ["Campo Grande News, asfalto do último trecho", "https://www.campograndenews.com.br/cidades/interior/asfalto-entre-piraputanga-e-camisao-vai-impulsionar-ecoturismo-na-regiao"],
   ["Campo Grande News, projeto da ciclovia", "https://www.campograndenews.com.br/cidades/interior/estudo-para-ciclovia-interestadual-e-acesso-a-piraputanga-tera-r-1-1-milhao"]], s="Estrada Parque"),
 case("coopertan", "Coopertan, do lixão à cooperativa", "Tangará da Serra", "MT", "Cabeceiras", ["soc", "amb", "eco"], 2,
- "A Cooperativa de Produção de Material Reciclável de Tangará da Serra foi fundada em 2007 por pessoas que trabalhavam no lixão da cidade, com incubação de um núcleo universitário. Hoje ela opera a coleta seletiva com contrato com o município, e a maioria dos cooperados são mulheres.",
- "As fontes consultadas não trazem a série de toneladas recicladas por ano.",
- [["Trabalho Necessário, fundação em 2007", "https://periodicos.uff.br/trabalhonecessario/article/download/62526/37418/227770"],
+ "A Cooperativa de Produção de Material Reciclável de Tangará da Serra foi fundada em 2007 por pessoas que trabalhavam no lixão da cidade, com incubação de um núcleo universitário. Ela faz a coleta seletiva por contrato de 2022 com o serviço municipal de água e esgoto, prorrogado até 28 de outubro de 2026. Pesquisa de campo de 2022 contou 64 cooperados, 38 deles mulheres.",
+ "Não conferi se o contrato foi renovado depois de outubro de 2026. As fontes não trazem a série de toneladas recicladas por ano.",
+ [["Diário Oficial dos Municípios de MT, aditivo do contrato, jul. 2026", "https://amm.diariomunicipal.org/publicacao/1878294/"],
+  ["Trabalho Necessário, fundação em 2007", "https://periodicos.uff.br/trabalhonecessario/article/download/62526/37418/227770"],
   ["DRd, perfil dos cooperados", "https://www.periodicos.unc.br/index.php/drd/article/view/5599/2467"],
   ["O Social em Questão, coleta seletiva em Tangará e Cáceres", "https://www.redalyc.org/journal/5522/552277440007/552277440007.epub"]], s="Coopertan"),
 ]
@@ -355,7 +355,7 @@ CASES += _b3
 _b4 = [
 case("stoffel", "Parques de cerrado em Rondonópolis", "Rondonópolis", "MT", "Cabeceiras", ["amb", "gov"], 2,
  "O Parque Estadual Dom Osório Stoffel protege 6.422 hectares de cerrado ao sul do rio Vermelho e foi criado pelo Decreto 5.437, de 12 de novembro de 2002. Em dezembro de 2023 o município criou o Parque Natural Municipal Izabel Dias Goulart, pelo Decreto 11.826.",
- "Em 2014 os proprietários de terras dentro do parque estadual ainda eram chamados a apresentar documentos. A regularização fundiária não está descrita nas fontes.",
+ "Em 2014 os proprietários de terras dentro do parque estadual ainda eram chamados a apresentar documentos. A regularização fundiária não está descrita nas fontes. Os dados do parque estadual vêm da Wikipedia, e falta trocar essa fonte pelo decreto.",
  [["Wikipedia, com dados do Instituto Socioambiental", "https://en.wikipedia.org/wiki/Dom_Os%C3%B3rio_Stoffel_State_Park"],
   ["Decreto municipal 11.826/2023, no cadastro nacional", "https://cnuc-backend.mma.gov.br/api/v1/anexo/atolegal/42731"]], s="Parques de Rondonópolis"),
 case("pontinha", "Terraços no córrego Pontinha, bacia do Taquari", "Coxim", "MS", "Cabeceiras", ["amb", "eco", "gov"], 2,
@@ -380,7 +380,7 @@ case("taquariproj", "Projeto Taquari: cercas, terraços e cursos", "Coxim", "MS"
  "O balanço é de 2018 e do próprio governo estadual. As fontes não medem o efeito sobre o assoreamento do rio.",
  [["Imasul, balanço de outubro de 2018", "https://www.imasul.ms.gov.br/?p=17974"]], s="Projeto Taquari"),
 case("climapos", "Passeios de Jardim com selo Climate Positive", "Jardim", "MS", "Cabeceiras", ["amb", "eco"], 1,
- "O Recanto Ecológico Rio da Prata e a Lagoa Misteriosa receberam a certificação Climate Positive, da Green Initiative, a mesma entidade que certificou Bonito em 2022. O selo indica que o passeio compensa mais carbono do que emite.",
+ "O Recanto Ecológico Rio da Prata e a Lagoa Misteriosa receberam a certificação Climate Positive, da Green Initiative, a mesma entidade que certificou Bonito. O selo indica que o passeio compensa mais carbono do que emite.",
  "A fonte lida não informa o ano nem os números do inventário. O selo é de uma certificadora privada.",
  [["Mercado e Eventos, certificação dos passeios de Jardim", "https://www.mercadoeeventos.com.br/?p=528856"]], s="Climate Positive em Jardim"),
 case("lixozero", "Primeiro atrativo turístico Lixo Zero", "Bonito", "MS", "Cabeceiras", ["amb", "eco"], 1,
@@ -403,26 +403,26 @@ ONDE = {"viola": "Baixada Cuiabana · 10 municípios", "taquariproj": "Bacia do 
 for x in CASES:
     x["also"] = ALSO.get(x["id"], []); x["onde"] = ONDE.get(x["id"])
     if x["id"] == "viola":
-        x["res"] = "O modo de fazer a viola de cocho foi registrado pelo Iphan como Patrimônio Cultural do Brasil em janeiro de 2005 e teve o título revalidado em dezembro de 2021. O parecer do Iphan aponta maior presença em dez municípios da Baixada Cuiabana, e o saber também aparece em Mato Grosso do Sul."
+        x["res"] = "O modo de fazer a viola de cocho foi registrado pelo Iphan como Patrimônio Cultural do Brasil em janeiro de 2005 e teve o título revalidado em dezembro de 2021. Em março de 2025 o nome oficial passou a ser Modo de Fazer Viola-de-Cocho Associado ao Complexo Cultural do Cururu e do Siriri. O parecer do Iphan aponta maior presença em dez municípios da Baixada Cuiabana, e o saber também aparece em Mato Grosso do Sul."
 
 _PACTO = ["Alto Paraguai", "Araputanga", "Arenápolis", "Barra do Bugres", "Cáceres", "Curvelândia", "Denise", "Diamantino", "Figueirópolis D'Oeste", "Glória D'Oeste", "Indiavaí", "Jauru", "Lambari D'Oeste", "Mirassol d'Oeste", "Nortelândia", "Nova Marilândia", "Nova Olímpia", "Porto Esperidião", "Porto Estrela", "Rio Branco", "Santo Afonso", "São José dos Quatro Marcos", "Salto do Céu", "Tangará da Serra"]
 _MIRANDA = ["Terenos", "São Gabriel do Oeste", "Campo Grande", "Bandeirantes", "Dois Irmãos do Buriti", "Aquidauana", "Rochedo", "Maracaju", "Bodoquena", "Bonito", "Nioaque", "Sidrolândia", "Corguinho", "Jardim", "Corumbá", "Ponta Porã", "Rio Negro", "Guia Lopes da Laguna", "Porto Murtinho", "Anastácio"]
 _FOLHETO = ["WWF-Brasil, folheto do Pacto", "https://wwfbr.awsassets.panda.org/downloads/pacto_folheto.pdf"]
 _b6 = [
 case("pacto", "Pacto em Defesa das Cabeceiras do Pantanal", "Reserva do Cabaçal", "MT", "Cabeceiras", ["gov", "amb", "soc"], 2,
- "Aliança entre prefeituras, governo estadual, empresas e sociedade civil para proteger as nascentes dos rios Paraguai, Sepotuba, Cabaçal e Jauru. Os 25 prefeitos assinaram até setembro de 2015, e o total chegou a 48 signatários. O balanço do WWF registra 82 nascentes em recuperação em 16 municípios, contra a meta de 30, além de 747 km de rios com qualidade da água assegurada e 40 biofossas.",
- "O balanço é do próprio WWF e vai até 2017. Em 2023, o comitê do rio Jauru informou que só cinco das 100 nascentes mapeadas ali estavam em recuperação.",
+ "Aliança entre prefeituras, governo estadual, empresas e sociedade civil para proteger as nascentes dos rios Paraguai, Sepotuba, Cabaçal e Jauru. Os 25 prefeitos assinaram até setembro de 2015, e o total chegou a 48 signatários. O balanço do WWF de 2017 registra 82 nascentes em recuperação em 16 municípios, contra a meta de 30. O pacto também previa garantir a qualidade da água em 747 km de rios, e houve verba para instalar 40 biofossas.",
+ "O balanço é do próprio WWF e vai até 2017. Os 747 km são meta, e as fontes não confirmam a instalação das 40 biofossas. Em 2023, só cinco das 100 nascentes mapeadas na bacia do Jauru estavam em recuperação.",
  [_FOLHETO, ["WWF-UK, estudo de caso de 2017", "https://www.wwf.org.uk/sites/default/files/2017-08/170803_Pantanal-Pact_CS_external.pdf"],
-  ["IHU, set. 2023", "https://www.ihu.unisinos.br/632438"]], s="Pacto das Cabeceiras"),
+  ["IHU, set. 2023, nascentes do Jauru", "https://www.ihu.unisinos.br/632438"]], s="Pacto das Cabeceiras"),
 case("prodagua", "Nascentes e Produtor de Água em Mirassol d'Oeste", "Mirassol d'Oeste", "MT", "Cabeceiras", ["amb", "eco", "gov"], 2,
  "O folheto do Pacto das Cabeceiras registra 18 nascentes em recuperação em Mirassol d'Oeste. Ele também registra R$ 2,2 milhões para o projeto Produtor de Água, de pagamento por serviços ambientais, em Mirassol d'Oeste e Tangará da Serra, com a Agência Nacional de Águas, a Sema de Mato Grosso e o WWF-Brasil.",
- "O documento é de cerca de 2015 e não informa quantos produtores receberam pagamento.",
+ "O documento é de cerca de 2015 e não informa quantos produtores receberam pagamento. O valor é verba prevista.",
  [_FOLHETO, ["IHU, curso sobre o Produtor de Água", "https://www.ihu.unisinos.br/543019-os-beneficios-de-produzir-agua"]], s="Produtor de Água"),
 case("cbhmiranda", "Comitê da Bacia do Rio Miranda", "Miranda", "MS", _reg["Miranda, MS"], ["gov", "amb"], 2,
  "O comitê foi criado pela Resolução 002 do Conselho Estadual de Recursos Hídricos, de 23 de novembro de 2005. Ele reúne poder público, usuários de água e sociedade civil dos municípios da bacia. Em 2023 fez reuniões ordinárias e extraordinárias e aprovou o plano de trabalho e o relatório anual.",
- "O relatório de 2023 lista 21 municípios e uma ata de 2026 fala em 22. O relatório não cita plano de recursos hídricos nem enquadramento dos rios.",
+ "O relatório de 2023 lista 21 municípios e a ata de outubro de 2025 fala em 22. O relatório não cita plano de recursos hídricos nem enquadramento dos rios.",
  [["Imasul, relatório anual de 2023 do comitê", "https://www.imasul.ms.gov.br/wp-content/uploads/2024/03/Relatorio-Miranda-2023.pdf"],
-  ["Imasul, ata da 38ª reunião, 2026", "https://www.imasul.ms.gov.br/wp-content/uploads/2026/04/ATA-38a-REUNIAO-ORDINARIA-ASSINADA.pdf"]], s="Comitê do Miranda"),
+  ["Imasul, ata da 38ª reunião, out. 2025", "https://www.imasul.ms.gov.br/wp-content/uploads/2026/04/ATA-38a-REUNIAO-ORDINARIA-ASSINADA.pdf"]], s="Comitê do Miranda"),
 ]
 for x in _b6:
     x["n"] = 0; x["m"] = 1 if x["id"] in ("pacto", "prodagua") else 0
@@ -437,11 +437,11 @@ case("saolourenco", "Comitê da Bacia do Rio São Lourenço", "Rondonópolis", "
  [["Imprensa Oficial de MT, regimento interno do comitê", "https://iomat.mt.gov.br/legislacao/diario_oficial/download/92784"]], s="Comitê do São Lourenço"),
 case("cbhjauru", "Comitê da Bacia do Rio Jauru", "Jauru", "MT", "Cabeceiras", ["gov", "amb"], 2,
  "O comitê foi instituído pela Resolução 86 do conselho estadual de recursos hídricos, em 19 de setembro de 2016. Em 2023 fez o terceiro processo eleitoral, com 15 inscrições avaliadas. A bacia tem 11.697,72 km² e alcança 14 municípios, dois deles inteiros dentro dela.",
- "Pontes e Lacerda e Vale de São Domingos têm menos de 1% do território na bacia. O artigo traz 66% para Tangará da Serra, valor incompatível com a área total da bacia, e ele ficou fora da figura. Em 2023, só cinco das 100 nascentes mapeadas ali estavam em recuperação.",
+ "Pontes e Lacerda e Vale de São Domingos têm menos de 1% do território na bacia. O artigo traz 66% para Tangará da Serra, valor incompatível com a área total da bacia, e ele ficou fora da figura. O processo eleitoral de 2023 foi prorrogado por falta de representações. Naquele ano, só cinco das 100 nascentes mapeadas ali estavam em recuperação.",
  [["Imprensa Oficial de MT, edital do comitê, 2023", "https://iomat.mt.gov.br/legislacao/diario_oficial/download/27755"],
   ["Imprensa Oficial de MT, ata do processo eleitoral, 2023", "https://iomat.mt.gov.br/legislacao/diario_oficial/download/27750"],
   ["Miranda, Neves e Ramos, Caderno de Geografia, 2019", "https://doi.org/10.5752/p.2318-2962.2019v29n58p765"],
-  ["IHU, set. 2023", "https://www.ihu.unisinos.br/632438"]], s="Comitê do Jauru"),
+  ["IHU, set. 2023, nascentes do Jauru", "https://www.ihu.unisinos.br/632438"]], s="Comitê do Jauru"),
 case("etnoparesi", "Etnoturismo Haliti-Paresi", "Campo Novo do Parecis", "MT", "Cabeceiras", ["soc", "eco"], 1,
  "Oito aldeias Haliti-Paresi recebem visitantes com roteiros montados com o Sebrae e a prefeitura desde 2021. O registro do Sebrae aponta 2.570 turistas em 2022 e 10.100 em 2025. O faturamento passou de R$ 308,4 mil para R$ 2,02 milhões no período. Os postos de trabalho diretos de indígenas foram de 38 para 165. O método chegou depois a duas aldeias em Tangará da Serra e a seis aldeias Balatiponé em Barra do Bugres.",
  "Os números são declarados pelo próprio Sebrae. As aldeias ficam em afluentes do rio Juruena, fora da drenagem do Pantanal, ponto que ainda não conferi em fonte.",
@@ -492,3 +492,17 @@ for x in _b7:
     x["n"] = 0; x["m"] = 1 if x["id"] == "etnoparesi" else 0
     x["also"] = _A7.get(x["id"], []); x["onde"] = _O7.get(x["id"])
 CASES += _b7
+
+# Tipo de cada caso, pedido pela auditoria de dezembro de 2026.
+# i efeito medido em estudo; r resultado observado; a ação realizada; v investimento ou obra; p obra em andamento.
+# A LC 841/2026 de Mato Grosso saiu: a fonte não permite afirmar que ela ampliou a proteção (ver auditoria/matriz.csv).
+TIPO = dict(
+ kadiweu="i", arara="r", caiman="r", turismo="r", sesc="r", etnoparesi="r",
+ desmat="r", fogo="r", carne="r", oncasfogo="r", ariranha="r",
+ orlamurtinho="v", zpe="v", transpant="v", estrada21="v", psa="v",
+ orla="p", pontebio="p",
+)
+for x in CASES + GENERAL:
+    x["k"] = TIPO.get(x["id"], "a")
+    x["m"] = 1 if x["k"] in "ir" else 0
+assert set(TIPO) <= {x["id"] for x in CASES + GENERAL}

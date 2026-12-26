@@ -10,7 +10,7 @@ idx={(c["nome"],c["uf"]):c["id"] for c in cid}
 SHORT={"kadiweu":"Brigadas Kadiwéu","arara":"Arara-azul","caiman":"Onças da Caiman","turismo":"Turismo de onça","parna":"Parque Nacional ampliado","taiama":"Taiamã ampliada","barraginhas":"Barraginhas","sesc":"RPPN Sesc Pantanal","cabacal":"Nascentes do Cabaçal","bonito":"Rios de Bonito","amolar":"Brigada do Amolar","bocaiuva":"Mulheres da bocaiuva"}
 cases=[]
 for c in data.CASES:
-    n,uf=c["mun"].split(", ");d={k:c[k] for k in("id","t","mun","reg","cats","ev","res","warn","src","n","m")};d["q"]=c.get("q")
+    n,uf=c["mun"].split(", ");d={k:c[k] for k in("id","t","mun","reg","cats","ev","res","warn","src","n","m","k")};d["q"]=c.get("q")
     d["ibge"]=idx[(n,uf)];d["also"]=[idx[tuple(z.split(", "))] for z in c.get("also",[])];d["onde"]=c.get("onde");d["s"]=c.get("s") or SHORT[c["id"]];cases.append(d)
 css=open(A+"/atlas.css",encoding="utf-8").read()
 assert "<" not in css
@@ -38,6 +38,12 @@ censo=open(sys.argv[1]+"/censo.txt",encoding="utf-8").read().strip()
 assert re.fullmatch(r"[0-9zxwecf:,. \n]+",censo),"censo"
 t=t.replace("__CENSO__",censo)
 t=t.replace("__BASE__",j(base))
+cache=json.load(open(sys.argv[1]+"/cache.json",encoding="utf-8"))
+assert list(cache)==["5102504"] and set(cache["5102504"])>={"ideb_ai","pib","rec","boi"},"cache"
+t=t.replace("__CACHE__",j(cache))
+tend=json.load(open(sys.argv[1]+"/tend.json",encoding="utf-8"))
+assert len(tend)==94 and all(re.fullmatch(r"\d{7}",k) for k in tend),"tend"
+t=t.replace("__TEND__",j(tend))
 import hashlib
 aud={}
 for f in ("amb.txt","ibge.txt","snis/all.txt","prod/all.txt","sinasc/all.txt","mapb/fogo.txt","mapb/pm.txt","mapb/agua.txt","mapb/vsec.txt","censo/all.txt","creche/all.txt","pronaf/all.txt"):
