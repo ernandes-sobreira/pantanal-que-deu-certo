@@ -7,6 +7,9 @@ const DEF = { MT: 'sinasc/cnv/nvmt.def', MS: 'sinasc/cnv/nvms.def' };
 // Os dados são públicos, e a leitura é conferida contra a cópia anterior e pelos testes.
 const BASES = ['https://tabnet.datasus.gov.br/cgi/', 'http://tabnet.datasus.gov.br/cgi/'];
 export let origem = null;
+// Notas da página do TabNet que falam de dado preliminar ou de revisão. A rotina grava no registro.
+export const notas = {};
+const achaNotas = html => { const x = limpa(html.replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&[a-z]+;/gi, c => ({ '&aacute;': 'á', '&atilde;': 'ã', '&ccedil;': 'ç', '&eacute;': 'é', '&ecirc;': 'ê', '&iacute;': 'í', '&oacute;': 'ó', '&otilde;': 'õ', '&uacute;': 'ú', '&nbsp;': ' ' })[c.toLowerCase()] || c)); const o = []; for (const m of x.matchAll(/[^.]{0,220}(prelimin|sujeit|revis|atualizad)[^.]{0,220}\./gi)) o.push(m[0].trim()); return [...new Set(o)].slice(0, 8); };
 const latin1 = buf => new TextDecoder('latin1').decode(buf);
 const enc = s => [...String(s)].map(c => /[A-Za-z0-9_.\-*]/.test(c) ? c : c === ' ' ? '+' : '%' + (c.charCodeAt(0) < 256 ? c.charCodeAt(0) : 63).toString(16).toUpperCase().padStart(2, '0')).join('');
 const limpa = s => s.replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
@@ -78,7 +81,7 @@ export function tabela(html) {
 // Devolve {total, cons7, adol, anos, escolhas}
 export async function sinascEstado(uf, de) {
   const html = await pede('deftohtm.exe?' + DEF[uf]);
-  const F = formulario(html);
+  const F = formulario(html); notas[uf] = achaNotas(html);
   const cCons = Object.keys(F).find(n => /^S.*Cons/i.test(n)), cIdade = Object.keys(F).find(n => /^SIdade_da_m/i.test(n));
   if (!cCons || !cIdade || !F.Arquivos) throw new Error('campos de consultas, de idade da mãe ou de anos não achados: ' + Object.keys(F).join(' ').slice(0, 300));
   const v7 = F[cCons].opcoes.filter(o => /7\s*(ou|e)\s*mais|sete/i.test(o[1])).map(o => o[0]);
@@ -88,7 +91,7 @@ export async function sinascEstado(uf, de) {
   const anos = []; for (let y = de; tem.includes(y); y++) anos.push(y);
   if (anos.length < 15) throw new Error('o formulário oferece poucos anos a partir de ' + de + ': ' + tem.join(' '));
   const h = { 'content-type': 'application/x-www-form-urlencoded' };
-  const manda = async filtros => tabela(await pede('tabcgi.exe?' + DEF[uf], { method: 'POST', headers: h, body: corpo(F, anos, filtros) }));
+  const manda = async filtros => { const x = await pede('tabcgi.exe?' + DEF[uf], { method: 'POST', headers: h, body: corpo(F, anos, filtros) }); for (const n of achaNotas(x)) if (!notas[uf].includes(n)) notas[uf].push(n); return tabela(x); };
   const total = await manda({});
   const cons7 = await manda({ [cCons]: v7 });
   const adol = await manda({ [cIdade]: vAd });
