@@ -1,5 +1,2 @@
-Mudanças desde a rotina anterior, em 2026-12-26
-pn: series_no_repositorio foi de 87 para 94
-pn: melhora_com_evidencia_estatistica foi de 0 para 53
-adol: series_no_repositorio foi de 89 para 94
-adol: melhora_com_evidencia_estatistica foi de 0 para 73
+Mudanças desde a rotina anterior, em 2026-12-27
+nenhuma
