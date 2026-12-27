@@ -11,7 +11,7 @@ const latin1 = buf => new TextDecoder('latin1').decode(buf);
 const enc = s => [...String(s)].map(c => /[A-Za-z0-9_.\-*]/.test(c) ? c : c === ' ' ? '+' : '%' + (c.charCodeAt(0) < 256 ? c.charCodeAt(0) : 63).toString(16).toUpperCase().padStart(2, '0')).join('');
 const limpa = s => s.replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
 export const passos = [];
-async function pede(caminho, opt = {}, vezes = 14) {
+async function pede(caminho, opt = {}, vezes = 8) {
   let erro;
   for (let i = 0; i < vezes; i++) {
     for (const base of (origem === BASES[1] ? [BASES[1], BASES[0]] : BASES)) {
@@ -52,7 +52,6 @@ export function corpo(F, anos, filtros = {}) {
   const arq = F.Arquivos.opcoes.filter(o => anos.some(a => new RegExp('(^|\\D)' + String(a).slice(2) + '\\.dbf$', 'i').test(o[0]) || o[1].trim() === String(a)));
   if (arq.length !== anos.length) throw new Error('achei ' + arq.length + ' arquivos para ' + anos.length + ' anos');
   for (const o of arq) p.push('Arquivos=' + enc(o[0]));
-  tabela.arquivos = arq.map(o => o[0] + '~' + o[1]).join(',').slice(0, 330);
   for (const nome of Object.keys(F)) {
     if (!/^S/.test(nome)) continue;
     for (const v of (filtros[nome] || ['TODAS_AS_CATEGORIAS__'])) p.push(enc(nome) + '=' + enc(v));
@@ -68,7 +67,6 @@ export function tabela(html) {
   const L = pre[1].replace(/&#?[a-z0-9]+;/gi, '_').split(/\r?\n/).map(l => l.trim()).filter(Boolean);
   const cab = L.findIndex(l => /^"?Munic/i.test(l)); if (cab < 0) throw new Error('tabela sem cabeçalho: ' + L.slice(0, 3).join(' | ').slice(0, 200));
   const col = L[cab].split(';').map(c => c.replace(/"/g, '').trim()); const T = {};
-  tabela.bruto = L[cab].slice(0, 260) + ' || ' + (L.find(l => /^"?(510250|500320)/.test(l)) || '').slice(0, 260) + ' || arquivos ' + (tabela.arquivos || '');
   for (const l of L.slice(cab + 1)) {
     const c = l.split(';'); const m = /^"?(\d{6})\s/.exec(c[0]); if (!m) continue;
     const o = T[m[1]] = {};
@@ -76,19 +74,48 @@ export function tabela(html) {
   }
   return T;
 }
-// Lê as três tabelas de um estado. Devolve {total, cons7, adol, escolhas}
-export async function sinascEstado(uf, anos) {
+// Lê as três tabelas de um estado, de um ano inicial até o último ano que o formulário oferece.
+// Devolve {total, cons7, adol, anos, escolhas}
+export async function sinascEstado(uf, de) {
   const html = await pede('deftohtm.exe?' + DEF[uf]);
   const F = formulario(html);
   const cCons = Object.keys(F).find(n => /^S.*Cons/i.test(n)), cIdade = Object.keys(F).find(n => /^SIdade_da_m/i.test(n));
-  if (!cCons || !cIdade) throw new Error('campos de consultas ou de idade da mãe não achados: ' + Object.keys(F).filter(n => /^S/.test(n)).join(' ').slice(0, 300));
+  if (!cCons || !cIdade || !F.Arquivos) throw new Error('campos de consultas, de idade da mãe ou de anos não achados: ' + Object.keys(F).join(' ').slice(0, 300));
   const v7 = F[cCons].opcoes.filter(o => /7\s*(ou|e)\s*mais|sete/i.test(o[1])).map(o => o[0]);
   const vAd = F[cIdade].opcoes.filter(o => /^(10 a 14|15 a 19)/i.test(o[1])).map(o => o[0]);
   if (v7.length !== 1 || vAd.length !== 2) throw new Error('opções inesperadas: consultas ' + JSON.stringify(F[cCons].opcoes) + ' idade ' + JSON.stringify(F[cIdade].opcoes.slice(0, 8)));
+  const tem = F.Arquivos.opcoes.map(o => +o[1].trim()).filter(y => y >= de && y < 2100).sort((a, b) => a - b);
+  const anos = []; for (let y = de; tem.includes(y); y++) anos.push(y);
+  if (anos.length < 15) throw new Error('o formulário oferece poucos anos a partir de ' + de + ': ' + tem.join(' '));
   const h = { 'content-type': 'application/x-www-form-urlencoded' };
   const manda = async filtros => tabela(await pede('tabcgi.exe?' + DEF[uf], { method: 'POST', headers: h, body: corpo(F, anos, filtros) }));
   const total = await manda({});
   const cons7 = await manda({ [cCons]: v7 });
   const adol = await manda({ [cIdade]: vAd });
-  return { total, cons7, adol, escolhas: { cCons, v7, cIdade, vAd, campos: Object.keys(F).length }, F };
+  return { total, cons7, adol, anos, escolhas: { cCons, v7, cIdade, vAd, campos: Object.keys(F).length } };
+}
+// Lê os dois estados e devolve as contagens anuais dos municípios pedidos.
+// S = {nasc, nasc_pn7, nasc_adol}, cada uma {código de 7 dígitos: {ano: nascidos vivos}}. Ano sem nascimento na tabela vale zero.
+export const SINASC = {
+  nasc: 'nascidos vivos por município de residência da mãe',
+  nasc_pn7: 'nascidos vivos de mães com sete consultas de pré-natal ou mais',
+  nasc_adol: 'nascidos vivos de mães de 10 a 19 anos',
+};
+export async function sinasc(cidades, de = 2011) {
+  const S = { nasc: {}, nasc_pn7: {}, nasc_adol: {} }; let anos = null;
+  for (const uf of ['MT', 'MS']) {
+    const r = await sinascEstado(uf, de);
+    if (anos && anos.join() !== r.anos.join()) throw new Error('os dois estados não têm os mesmos anos: ' + anos.join(' ') + ' e ' + r.anos.join(' '));
+    anos = r.anos;
+    for (const c of cidades.filter(c => c.uf === uf)) {
+      const k = c.id.slice(0, 6), t = r.total[k];
+      if (!t) throw new Error('município sem linha na tabela de nascidos vivos: ' + c.id);
+      for (const [nome, tab] of [['nasc', r.total], ['nasc_pn7', r.cons7], ['nasc_adol', r.adol]]) {
+        const o = S[nome][c.id] = {};
+        for (const y of anos) o[y] = (tab[k] || {})[y] ?? 0;
+      }
+      for (const y of anos) if (S.nasc_pn7[c.id][y] > t[y] || S.nasc_adol[c.id][y] > t[y]) throw new Error('parte maior que o total em ' + c.id + ' ' + y);
+    }
+  }
+  return { S, anos };
 }
