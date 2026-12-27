@@ -24,6 +24,12 @@ A regra é descritiva. Existem três formas.
 
 PIB per capita, receitas e Pronaf são corrigidos pelo IPCA médio de cada ano (IBGE, tabela 1737), a preços do último ano da série. O IPCA mede preços ao consumidor e não é o deflator oficial do PIB.
 
+### SINASC
+
+O arquivo `dados/sinasc.csv` guarda três contagens por município e ano: nascidos vivos, nascidos vivos de mães com sete consultas de pré-natal ou mais, e nascidos vivos de mães de 10 a 19 anos. A consulta é por município de residência da mãe e ano do nascimento. As contagens são somadas de três em três anos a partir de 2011, e a página só usa triênios fechados. O formulário do TabNet oferece também o ano em curso, ainda incompleto, e a rotina deixa esse ano de fora. O Ministério da Saúde pode revisar os anos mais recentes, e a revisão aparece em `dados/mudancas.txt` quando muda o número de séries.
+
+A primeira leitura pela rotina, em 26 de dezembro de 2026, refez a cópia anterior sem nenhuma diferença, nas 176 séries que passam na regra.
+
 ### Zero e dado ausente
 
 Nas tabelas do IBGE o traço quer dizer zero e entra como zero em leite, mel e mandioca. Reticências e X querem dizer dado não disponível ou sigiloso, e o ano fica fora da série. No peixe de cultivo o valor é a soma de 18 espécies, e o ano só vale zero quando todas trazem traço.
@@ -38,7 +44,9 @@ Passar na regra não prova tendência. O programa `scripts/tendencias.py` testa 
 4. Correção de Benjamini e Hochberg a 5%, com uma família de testes por indicador (Benjamini e Hochberg, 1995). Cada indicador responde a uma pergunta própria, e assim a entrada de uma fonte nova não muda o resultado dos outros.
 5. Sensibilidade: a regra é refeita sem o primeiro ano e sem o último ano da série.
 
-Séries com menos de 8 pontos não são testadas. É o caso dos quatro indicadores do Censo, com 2 pontos, e dos dois do SINASC, com 5 triênios.
+Séries com menos de 8 pontos não são testadas. É o caso dos quatro indicadores do Censo, com 2 pontos.
+
+Nos dois indicadores do SINASC a regra compara triênios, e o teste usa a taxa de cada ano, de 2011 ao último ano do último triênio fechado. A coluna `pontos_no_teste` de `dados/tendencias.csv` diz quantos pontos entraram no teste de cada série.
 
 Cada série recebe uma classe.
 
@@ -80,8 +88,8 @@ Meta não é resultado. Quando a fonte traz uma meta, o texto diz que é meta.
 
 A rotina mensal (`.github/workflows/atualiza.yml`) faz, nesta ordem:
 
-1. `scripts/atualiza.mjs` lê o IBGE, o Banco Central e o MapBiomas e grava as séries completas em `dados/`.
-2. `fontes/build_ibge.py` e `fontes/build_mapb.py` refazem as cópias salvas do IBGE e do MapBiomas a partir de `dados/`. Assim a página mostra o mesmo com ou sem a leitura ao vivo.
+1. `scripts/atualiza.mjs` lê o IBGE, o Banco Central, o MapBiomas e o SINASC e grava as séries completas em `dados/`. O leitor do SINASC está em `scripts/sinasc.mjs`.
+2. `fontes/build_ibge.py`, `fontes/build_mapb.py` e `fontes/build_sinasc.py` refazem as cópias salvas do IBGE, do MapBiomas e do SINASC a partir de `dados/`. Assim a página mostra o mesmo com ou sem a leitura ao vivo.
 3. `fontes/build_packs.py` monta os pacotes das demais fontes.
 4. `scripts/tendencias.py` roda o teste de tendência.
 5. `fontes/gen3.py` monta a página.
@@ -91,6 +99,7 @@ O que os testes conferem:
 
 - Cabeçalho, município, ano e faixa possível de cada valor em `dados/`, e linhas duplicadas.
 - Número mínimo de municípios por indicador.
+- No SINASC, contagens inteiras e nenhuma parte maior que o total de nascidos vivos.
 - Porcentagens entre 0 e 100 e anos em ordem nas cópias salvas.
 - A regra refeita em `tendencias.py` dá a mesma contagem, indicador por indicador, que os pacotes que a página carrega.
 - A tabela de tendências tem 3.008 linhas, classes conhecidas e p entre 0 e 1.

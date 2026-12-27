@@ -17,7 +17,8 @@ ANO = datetime.date.today().year
 FAIXA = {"ideb_ai": (0, 10), "ideb_af": (0, 10), "mort": (0, 1000), "sal": (0, 60), "pm": (0, 500)}
 MINIMO = {"peixe": 80, "pronaf": 85, "queim": 90, "pm": 90, "asup": 90, "vsec": 90}
 vistos = {}
-ARQS = ["ibge_pesquisas.csv", "ibge_agregados.csv", "pronaf.csv"] + (["mapbiomas.csv"] if os.path.exists(D + "/mapbiomas.csv") else [])
+ARQS = ["ibge_pesquisas.csv", "ibge_agregados.csv", "pronaf.csv"] + [a for a in ("mapbiomas.csv", "sinasc.csv") if os.path.exists(D + "/" + a)]
+nasc = {}
 for arq in ARQS:
     t = open(D + "/" + arq, "rb").read().decode("utf-8-sig")
     L = list(csv.reader(io.StringIO(t), delimiter=";"))
@@ -37,6 +38,11 @@ for arq in ARQS:
             falhas.append(arq + ": valor não numérico " + str(ch)); continue
         a, b = FAIXA.get(k, (0, float("inf")))
         confere(math.isfinite(x) and a <= x <= b, arq + ": valor fora da faixa possível " + str(ch) + " = " + v)
+        if k.startswith("nasc"):
+            confere(x == int(x), arq + ": contagem de nascimentos com fração " + str(ch)); nasc[ch] = x
+for (cod, k, ano), x in nasc.items():
+    if k != "nasc":
+        confere(x <= nasc.get((cod, "nasc", ano), -1), "sinasc.csv: parte maior que o total de nascidos vivos em " + cod + " " + k + " " + ano)
         confere(fonte.strip() != "", arq + ": linha sem fonte " + str(ch))
         vistos.setdefault(k, set()).add(cod)
 for k, m in vistos.items():
@@ -84,7 +90,7 @@ for r in L:
     confere(r["classe"] in CL, "classe desconhecida: " + r["classe"])
     if r["mann_kendall_p"]:
         confere(0 <= float(r["mann_kendall_p"].replace(",", ".")) <= 1, "p fora de 0 a 1 em " + r["codigo_ibge"] + " " + r["indicador"])
-        confere(int(r["pontos"]) >= 8, "teste em série curta: " + r["codigo_ibge"] + " " + r["indicador"])
+        confere(int(r["pontos_no_teste"] or 0) >= 8, "teste em série curta: " + r["codigo_ibge"] + " " + r["indicador"])
 
 # 5. Casos: identificadores únicos, tipo, fontes e texto
 spec = importlib.util.spec_from_file_location("data", F + "/data.py"); data = importlib.util.module_from_spec(spec); spec.loader.exec_module(data)
@@ -109,6 +115,8 @@ if os.path.exists(p):
 FIXOS = ["amb.txt", "snis/all.txt", "sinasc/all.txt", "mapb/fogo.txt", "mapb/pm.txt", "mapb/agua.txt", "mapb/vsec.txt", "censo/all.txt", "prodes/all.txt"]
 if os.path.exists(D + "/mapbiomas.csv"):
     FIXOS = [f for f in FIXOS if not f.startswith("mapb/")]
+if os.path.exists(D + "/sinasc.csv"):
+    FIXOS = [f for f in FIXOS if not f.startswith("sinasc/")]
 agora = {f: hashlib.sha256(open(F + "/" + f, "rb").read()).hexdigest() for f in FIXOS}
 reg = D + "/arquivos_fixos.json"
 if "--registra" in sys.argv or not os.path.exists(reg):

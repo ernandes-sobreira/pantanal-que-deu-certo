@@ -1,8 +1,9 @@
-// Rotina mensal: lê o IBGE e o Banco Central, grava as séries completas dos 94 municípios em dados/
+// Rotina mensal: lê o IBGE, o Banco Central, o MapBiomas e o SINASC, grava as séries completas dos 94 municípios em dados/
 // e atualiza os arquivos de fontes/ que a montagem da página usa. Roda com Node 20, sem dependências.
 // Uma fonte que falha não derruba as outras: o arquivo antigo fica como está e o erro vai para dados/log.txt.
 import fs from 'node:fs';
 import { ibgePesquisas, ibgeAgregado, AGREGADOS, ipcaMedias, pronafMunicipio, linhasCreche, linhasPronaf, MAPBIOMAS, mapbTerritorio, mapbSerie } from './lib.mjs';
+import { sinasc, SINASC, origem, passos } from './sinasc.mjs';
 
 const F = 'fontes', D = 'dados';
 const log = [], diz = t => { log.push(t); console.log(t); };
@@ -114,6 +115,17 @@ await fonte('mapbiomas', async () => {
   for (const k of Object.keys(MAPBIOMAS)) guarda('mapbiomas.csv', k, S[k], MAPBIOMAS[k].nome + ', API da plataforma MapBiomas Brasil');
   for (const f of ['mapb/fogo.txt', 'mapb/pm.txt', 'mapb/agua.txt', 'mapb/vsec.txt']) lido[f] = dia;
   return n;
+});
+
+// SINASC: nascidos vivos por ano nos 94 municípios, de 2011 ao último ano fechado. O ano em curso fica de fora.
+await fonte('sinasc', async () => {
+  let r;
+  try { r = await sinasc(cidades, 2011, ano - 1); }
+  catch (e) { throw new Error(String(e.message || e).slice(0, 200) + ' | ' + passos.slice(-2).join(' ; ').slice(0, 260)); }
+  for (const k of Object.keys(SINASC)) guarda('sinasc.csv', k, r.S[k], 'Ministério da Saúde, SINASC, TabNet do DATASUS, ' + SINASC[k]);
+  lido['sinasc/all.txt'] = dia;
+  diz('       sinasc: anos de ' + r.anos[0] + ' a ' + r.anos[r.anos.length - 1] + ', lidos por ' + origem);
+  return 3 * ids.length;
 });
 
 fs.mkdirSync(D, { recursive: true });

@@ -12,6 +12,7 @@ on:
     paths:
       - 'scripts/atualiza.mjs'
       - 'scripts/lib.mjs'
+      - 'scripts/sinasc.mjs'
       - 'scripts/tendencias.py'
       - 'scripts/testes.py'
       - '.github/workflows/atualiza.yml'
@@ -39,6 +40,7 @@ jobs:
           cd fontes
           python3 build_ibge.py . atlas ../dados
           python3 -I build_mapb.py . atlas ../dados
+          python3 -I build_sinasc.py . atlas ../dados
           python3 build_packs.py . atlas
           python3 -I ../scripts/tendencias.py ..
           python3 gen3.py . atlas

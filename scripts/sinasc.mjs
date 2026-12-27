@@ -7,9 +7,6 @@ const DEF = { MT: 'sinasc/cnv/nvmt.def', MS: 'sinasc/cnv/nvms.def' };
 // Os dados são públicos, e a leitura é conferida contra a cópia anterior e pelos testes.
 const BASES = ['https://tabnet.datasus.gov.br/cgi/', 'http://tabnet.datasus.gov.br/cgi/'];
 export let origem = null;
-// Notas da página do TabNet que falam de dado preliminar ou de revisão. A rotina grava no registro.
-export const notas = {};
-const achaNotas = html => { const x = limpa(html.replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&[a-z]+;/gi, c => ({ '&aacute;': 'á', '&atilde;': 'ã', '&ccedil;': 'ç', '&eacute;': 'é', '&ecirc;': 'ê', '&iacute;': 'í', '&oacute;': 'ó', '&otilde;': 'õ', '&uacute;': 'ú', '&nbsp;': ' ' })[c.toLowerCase()] || c)); const o = []; for (const m of x.matchAll(/[^.]{0,220}(prelimin|sujeit|revis|atualizad)[^.]{0,220}\./gi)) o.push(m[0].trim()); return [...new Set(o)].slice(0, 8); };
 const latin1 = buf => new TextDecoder('latin1').decode(buf);
 const enc = s => [...String(s)].map(c => /[A-Za-z0-9_.\-*]/.test(c) ? c : c === ' ' ? '+' : '%' + (c.charCodeAt(0) < 256 ? c.charCodeAt(0) : 63).toString(16).toUpperCase().padStart(2, '0')).join('');
 const limpa = s => s.replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
@@ -77,21 +74,21 @@ export function tabela(html) {
   }
   return T;
 }
-// Lê as três tabelas de um estado, de um ano inicial até o último ano que o formulário oferece.
+// Lê as três tabelas de um estado, de um ano inicial até um ano final, se o formulário oferecer todos.
 // Devolve {total, cons7, adol, anos, escolhas}
-export async function sinascEstado(uf, de) {
+export async function sinascEstado(uf, de, ate) {
   const html = await pede('deftohtm.exe?' + DEF[uf]);
-  const F = formulario(html); notas[uf] = achaNotas(html);
+  const F = formulario(html);
   const cCons = Object.keys(F).find(n => /^S.*Cons/i.test(n)), cIdade = Object.keys(F).find(n => /^SIdade_da_m/i.test(n));
   if (!cCons || !cIdade || !F.Arquivos) throw new Error('campos de consultas, de idade da mãe ou de anos não achados: ' + Object.keys(F).join(' ').slice(0, 300));
   const v7 = F[cCons].opcoes.filter(o => /7\s*(ou|e)\s*mais|sete/i.test(o[1])).map(o => o[0]);
   const vAd = F[cIdade].opcoes.filter(o => /^(10 a 14|15 a 19)/i.test(o[1])).map(o => o[0]);
   if (v7.length !== 1 || vAd.length !== 2) throw new Error('opções inesperadas: consultas ' + JSON.stringify(F[cCons].opcoes) + ' idade ' + JSON.stringify(F[cIdade].opcoes.slice(0, 8)));
   const tem = F.Arquivos.opcoes.map(o => +o[1].trim()).filter(y => y >= de && y < 2100).sort((a, b) => a - b);
-  const anos = []; for (let y = de; tem.includes(y); y++) anos.push(y);
+  const anos = []; for (let y = de; y <= ate && tem.includes(y); y++) anos.push(y);
   if (anos.length < 15) throw new Error('o formulário oferece poucos anos a partir de ' + de + ': ' + tem.join(' '));
   const h = { 'content-type': 'application/x-www-form-urlencoded' };
-  const manda = async filtros => { const x = await pede('tabcgi.exe?' + DEF[uf], { method: 'POST', headers: h, body: corpo(F, anos, filtros) }); for (const n of achaNotas(x)) if (!notas[uf].includes(n)) notas[uf].push(n); return tabela(x); };
+  const manda = async filtros => tabela(await pede('tabcgi.exe?' + DEF[uf], { method: 'POST', headers: h, body: corpo(F, anos, filtros) }));
   const total = await manda({});
   const cons7 = await manda({ [cCons]: v7 });
   const adol = await manda({ [cIdade]: vAd });
@@ -99,15 +96,16 @@ export async function sinascEstado(uf, de) {
 }
 // Lê os dois estados e devolve as contagens anuais dos municípios pedidos.
 // S = {nasc, nasc_pn7, nasc_adol}, cada uma {código de 7 dígitos: {ano: nascidos vivos}}. Ano sem nascimento na tabela vale zero.
+// O formulário oferece o ano em curso, ainda incompleto. Por isso quem chama diz o último ano que quer.
 export const SINASC = {
   nasc: 'nascidos vivos por município de residência da mãe',
   nasc_pn7: 'nascidos vivos de mães com sete consultas de pré-natal ou mais',
   nasc_adol: 'nascidos vivos de mães de 10 a 19 anos',
 };
-export async function sinasc(cidades, de = 2011) {
+export async function sinasc(cidades, de, ate) {
   const S = { nasc: {}, nasc_pn7: {}, nasc_adol: {} }; let anos = null;
   for (const uf of ['MT', 'MS']) {
-    const r = await sinascEstado(uf, de);
+    const r = await sinascEstado(uf, de, ate);
     if (anos && anos.join() !== r.anos.join()) throw new Error('os dois estados não têm os mesmos anos: ' + anos.join(' ') + ' e ' + r.anos.join(' '));
     anos = r.anos;
     for (const c of cidades.filter(c => c.uf === uf)) {

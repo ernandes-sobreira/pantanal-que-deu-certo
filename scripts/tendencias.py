@@ -71,7 +71,32 @@ def pacote(arq, letras, seis=False):
                 S[letras[s[0]]][i] = {2000 + int(q.split(":")[0]): float(q.split(":")[1]) for q in s[1:].split(",")}
 pacote("amb.txt", {"g": "fogo", "d": "desm"})
 pacote("snis/all.txt", {"t": "trat", "w": "agua", "e": "esg", "l": "lixo", "c": "selet", "k": "recic"}, seis=True)
-pacote("sinasc/all.txt", {"p": "pn", "a": "adol"})
+# SINASC: com dados/sinasc.csv a regra usa os triênios dos 94 municípios, e o teste usa a taxa de cada ano.
+ANUAL = {}
+SIN = os.path.exists(D + "/sinasc.csv")
+if SIN:
+    from decimal import Decimal, ROUND_HALF_UP
+    N = {"nasc": {}, "nasc_pn7": {}, "nasc_adol": {}}
+    for r in csv.DictReader(io.StringIO(open(D + "/sinasc.csv", "rb").read().decode("utf-8-sig")), delimiter=";"):
+        if r["indicador"] in N:
+            N[r["indicador"]].setdefault(r["codigo_ibge"], {})[int(r["ano"])] = int(r["valor"])
+    fim = 2013 + 3 * ((max(y for d in N["nasc"].values() for y in d) - 2013) // 3)
+    for k, parte in (("pn", "nasc_pn7"), ("adol", "nasc_adol")):
+        for i in ids:
+            t, q = N["nasc"].get(i), N[parte].get(i)
+            if not t or not q:
+                continue
+            d = {}
+            for z in range(2013, fim + 1, 3):
+                den = sum(t[y] for y in (z - 2, z - 1, z))
+                if den:
+                    d[z] = float((Decimal(100 * sum(q[y] for y in (z - 2, z - 1, z))) / Decimal(den)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+            if len(d) == (fim - 2010) // 3:
+                S[k][i] = d
+                ANUAL[(k, i)] = [(y, 100 * q[y] / t[y]) for y in range(2011, fim + 1) if t[y] > 0]
+    IND = [(k, n, r, b, m, 1 if k in ("pn", "adol") else c) for k, n, r, b, m, c in IND]
+else:
+    pacote("sinasc/all.txt", {"p": "pn", "a": "adol"})
 MAPB = os.path.exists(D + "/mapbiomas.csv")
 if MAPB:
     # Série completa dos 94 municípios, com o mesmo arredondamento da página: hectares inteiros e MP2,5 com uma casa.
@@ -164,8 +189,9 @@ for ind in IND:
             o["sem_primeiro"] = regra(ind, s[1:]); o["sem_ultimo"] = regra(ind, s[:-1])
         elif rg[0] == "med":
             o["sem_ultimo"] = regra(ind, s[:-1])
-        if len(s) >= 8:
-            o["S"], o["p"], o["sen"], o["lo"], o["up"], o["fator"] = mk(s)
+        st = ANUAL.get((k, i), s)   # no SINASC o teste usa a taxa de cada ano, e a regra usa os triênios
+        if len(st) >= 8:
+            o["S"], o["p"], o["sen"], o["lo"], o["up"], o["fator"] = mk(st); o["nt"] = len(st)
         L.append(o)
 
 # Benjamini-Hochberg a 5%, uma família por indicador: as séries testadas daquele indicador.
@@ -203,7 +229,7 @@ num = lambda v, c=4: "" if v is None else (("%." + str(c) + "g") % v).replace(".
 sn = lambda b: "" if b is None else ("sim" if b else "não")
 cab = ["codigo_ibge", "municipio", "uf", "indicador", "nome", "primeiro_ano", "ultimo_ano", "pontos", "primeiro_valor", "ultimo_valor",
        "passou_na_regra", "regra_sem_primeiro_ano", "regra_sem_ultimo_ano", "mann_kendall_S", "mann_kendall_p", "fator_autocorrelacao",
-       "sen_por_ano", "sen_ic95_inferior", "sen_ic95_superior", "significativo_bh_5", "classe", "alerta", "serie_no_repositorio"]
+       "sen_por_ano", "sen_ic95_inferior", "sen_ic95_superior", "significativo_bh_5", "classe", "alerta", "serie_no_repositorio", "pontos_no_teste"]
 out = [";".join(cab)]
 for o in L:
     c = CID[o["i"]]
@@ -212,7 +238,7 @@ for o in L:
         sn(o.get("passou")) if o["n"] else "", sn(o.get("sem_primeiro")), sn(o.get("sem_ultimo")),
         str(o["S"]) if "S" in o else "", num(o.get("p"), 3), num(o.get("fator"), 4), num(o.get("sen")), num(o.get("lo")), num(o.get("up")),
         (sn(o["bh"]) if "bh" in o else ("sem teste" if o["n"] else "")), '"' + o["classe"] + '"',
-        '"' + ALERTA.get(o["k"], "") + '"', "completa" if o["completa"] else "só as que passaram"]))
+        '"' + ALERTA.get(o["k"], "") + '"', "completa" if o["completa"] else "só as que passaram", str(o.get("nt", ""))]))
 open(D + "/tendencias.csv", "w", encoding="utf-8").write("\ufeff" + "\r\n".join(out) + "\r\n")
 
 # O que a página mostra: só as séries que passaram. [classe, p, Sen por ano, pontos, sem primeiro ano, sem último ano]

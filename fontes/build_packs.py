@@ -32,7 +32,8 @@ out=[]
 for l in open(B+"/sinasc/all.txt",encoding="utf-8").read().strip().split("\n"):
     p=l.split(" ");assert re.fullmatch(r"m\d{7}",p[0]) and p[0][1:] in ids,l
     for s in p[1:]:
-        assert re.fullmatch(r"[pa]13:\d+(\.\d+)?,16:\d+(\.\d+)?,19:\d+(\.\d+)?,22:\d+(\.\d+)?,25:\d+(\.\d+)?",s),s
+        assert re.fullmatch(r"[pa]\d\d:\d+(\.\d+)?(,\d\d:\d+(\.\d+)?){4,}",s),s
+        ys=[int(q.split(":")[0]) for q in s[1:].split(",")];assert ys==list(range(13,13+3*len(ys),3)),s
         v=[float(q.split(":")[1]) for q in s[1:].split(",")]
         assert all(0<=x<=100 for x in v) and ((v[-1]-v[0]>=1) if s[0]=="p" else (v[0]-v[-1]>=1)),s
     out.append(p[0][1:]+" "+" ".join(p[1:]))
