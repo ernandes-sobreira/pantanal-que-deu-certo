@@ -52,6 +52,7 @@ export function corpo(F, anos, filtros = {}) {
   const arq = F.Arquivos.opcoes.filter(o => anos.some(a => new RegExp('(^|\\D)' + String(a).slice(2) + '\\.dbf$', 'i').test(o[0]) || o[1].trim() === String(a)));
   if (arq.length !== anos.length) throw new Error('achei ' + arq.length + ' arquivos para ' + anos.length + ' anos');
   for (const o of arq) p.push('Arquivos=' + enc(o[0]));
+  tabela.arquivos = arq.map(o => o[0] + '~' + o[1]).join(',').slice(0, 330);
   for (const nome of Object.keys(F)) {
     if (!/^S/.test(nome)) continue;
     for (const v of (filtros[nome] || ['TODAS_AS_CATEGORIAS__'])) p.push(enc(nome) + '=' + enc(v));
@@ -66,6 +67,7 @@ export function tabela(html) {
   const L = pre[1].split(/\r?\n/).map(l => l.trim()).filter(Boolean);
   const cab = L.findIndex(l => /^"?Munic/i.test(l)); if (cab < 0) throw new Error('tabela sem cabeçalho: ' + L.slice(0, 3).join(' | ').slice(0, 200));
   const col = L[cab].split(';').map(c => c.replace(/"/g, '').trim()); const T = {};
+  tabela.bruto = L[cab].slice(0, 260) + ' || ' + (L.find(l => /^"?(510250|500320)/.test(l)) || '').slice(0, 260) + ' || arquivos ' + (tabela.arquivos || '');
   for (const l of L.slice(cab + 1)) {
     const c = l.split(';'); const m = /^"?(\d{6})\s/.exec(c[0]); if (!m) continue;
     const o = T[m[1]] = {};
