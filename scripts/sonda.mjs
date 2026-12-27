@@ -19,19 +19,21 @@ for (const uf of ['MT', 'MS']) {
     { const c = uf === 'MT' ? '510250' : '500320'; const f = t => [2011, 2012, 2013, 2023, 2024, 2025].map(y => y + ':' + (t[c] || {})[y]).join(' ');
       diz('   ' + c + ' total ' + f(r.total) + ' | cons7 ' + f(r.cons7) + ' | adol ' + f(r.adol) + ' | salvo ' + JSON.stringify(salvo[Object.keys(salvo).find(i => i.startsWith(c))] || {})); }
     diz('   bruto: ' + tabela.bruto);
-    let ig = 0, dif = 0, pior = '', mx = 0;
-    for (const id in salvo) {
-      const c = id.slice(0, 6); if (!r.total[c]) continue;
-      for (const [letra, tab] of [['p', r.cons7], ['a', r.adol]]) {
-        const s = salvo[id][letra]; if (!s) continue;
-        for (const fim of Object.keys(s).map(Number)) {
-          let n = 0, d = 0; for (let y = fim - 2; y <= fim; y++) { n += (tab[c] || {})[y] || 0; d += r.total[c][y] || 0; }
-          const v = d ? Math.round(n / d * 10000) / 100 : null;
-          if (v === s[fim]) ig++; else { dif++; const e = Math.abs((v ?? 0) - s[fim]); if (e > mx) { mx = e; pior = id + ' ' + letra + fim + ' salvo ' + s[fim] + ' agora ' + v; } }
+    for (const [nome, desl] of [['triênio termina no ano do rótulo', 0], ['triênio termina um ano antes do rótulo', 1]]) {
+      let ig = 0, dif = 0, pior = '', mx = 0;
+      for (const id in salvo) {
+        const c = id.slice(0, 6); if (!r.total[c]) continue;
+        for (const [letra, tab] of [['p', r.cons7], ['a', r.adol]]) {
+          const s = salvo[id][letra]; if (!s) continue;
+          for (const rot of Object.keys(s).map(Number)) {
+            const fim = rot - desl; let n = 0, d = 0; for (let y = fim - 2; y <= fim; y++) { n += (tab[c] || {})[y] || 0; d += r.total[c][y] || 0; }
+            const v = d ? Math.round(n / d * 10000) / 100 : null;
+            if (v === s[rot]) ig++; else { dif++; const e = Math.abs((v ?? 0) - s[rot]); if (e > mx) { mx = e; pior = id + ' ' + letra + rot + ' salvo ' + s[rot] + ' agora ' + v; } }
+          }
         }
       }
+      diz(uf + ' ' + nome + ': iguais ' + ig + ', diferentes ' + dif + (dif ? ', maior diferença ' + mx.toFixed(2) + ' (' + pior + ')' : ''));
     }
-    diz(uf + ' comparação com a cópia salva: iguais ' + ig + ', diferentes ' + dif + (dif ? ', maior diferença ' + mx.toFixed(2) + ' (' + pior + ')' : ''));
   } catch (e) { diz(uf + ' ERRO ' + String(e.message || e).slice(0, 900)); }
   { const P = passos.splice(0); diz('   tentativas ' + P.length + ', certas ' + P.filter(p => / certo /.test(p)).length + ' | ' + P.filter(p => / certo /.test(p)).map(p => p.slice(0, 60)).join(' ; ')); }
 }

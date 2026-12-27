@@ -64,7 +64,8 @@ export function corpo(F, anos, filtros = {}) {
 export function tabela(html) {
   const pre = /<pre[^>]*>([\s\S]*?)<\/pre>/i.exec(html);
   if (!pre) throw new Error('resposta sem tabela: ' + limpa(html.replace(/<[^>]+>/g, ' ')).slice(0, 200));
-  const L = pre[1].split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+  // As entidades do HTML, como &iacute;, trazem ponto e vírgula, que é o separador da tabela. Saem antes da leitura.
+  const L = pre[1].replace(/&#?[a-z0-9]+;/gi, '_').split(/\r?\n/).map(l => l.trim()).filter(Boolean);
   const cab = L.findIndex(l => /^"?Munic/i.test(l)); if (cab < 0) throw new Error('tabela sem cabeçalho: ' + L.slice(0, 3).join(' | ').slice(0, 200));
   const col = L[cab].split(';').map(c => c.replace(/"/g, '').trim()); const T = {};
   tabela.bruto = L[cab].slice(0, 260) + ' || ' + (L.find(l => /^"?(510250|500320)/.test(l)) || '').slice(0, 260) + ' || arquivos ' + (tabela.arquivos || '');
