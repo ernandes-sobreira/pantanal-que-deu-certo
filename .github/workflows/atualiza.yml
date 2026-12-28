@@ -15,6 +15,8 @@ on:
       - 'scripts/sinasc.mjs'
       - 'scripts/tendencias.py'
       - 'scripts/testes.py'
+      - 'scripts/gera.sh'
+      - 'scripts/publica.py'
       - '.github/workflows/atualiza.yml'
 
 permissions:
@@ -26,30 +28,20 @@ concurrency:
 
 jobs:
   atualiza:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Lê as fontes
-        run: node scripts/atualiza.mjs
-      - name: Refaz a página
-        run: |
-          cd fontes
-          python3 build_ibge.py . atlas ../dados
-          python3 -I build_mapb.py . atlas ../dados
-          python3 -I build_sinasc.py . atlas ../dados
-          python3 build_packs.py . atlas
-          python3 -I ../scripts/tendencias.py ..
-          python3 gen3.py . atlas
-          python3 -I ../scripts/testes.py ..
-          cp index.html ../index.html
-      - name: Registra a mudança
+      - name: Testa a publicação em repositórios locais
+        run: python3 -I tests/test_publica.py -v
+      - name: Lê, reconstrói, testa e publica sobre a main
         run: |
           git config user.name "rotina-pantanal"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A index.html dados fontes
-          git diff --cached --quiet || git commit -m "Atualiza os dados em $(date -u +%F)"
-          git push
+          python3 -I scripts/publica.py
